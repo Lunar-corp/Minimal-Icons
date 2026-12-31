@@ -49,6 +49,6 @@ node scripts/icons.mjs
 
 Un orbe est un anneau de 10 px de rayon que son élément traverse ou brise. L'étoile de `orb-light` est celle de Lucide, et la flamme de `orb-fire` part de la sienne (licence ISC).
 
-Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `box`, `circle-dashed`, `cloud-lightning`, `cone`, `diamond`, `dices`, `eye`, `file`, `ghost`, `heart`, `hourglass`, `house`, `lock`, `lock-keyhole-open`, `message-square`, `percent`, `rotate-cw`, `shield`, `skull`, `sprout`, `square-terminal` et `virus`. Les petits signes ajoutés (coche, plus, flèche) suivent la place de `image-plus`.
+Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `box`, `chevrons-up`, `circle-dashed`, `cloud-lightning`, `cone`, `diamond`, `dices`, `eighth-note`, `eye`, `file`, `flame`, `ghost`, `heart`, `hourglass`, `house`, `lock`, `lock-keyhole-open`, `message-square`, `percent`, `rotate-cw`, `shield`, `skull`, `snowflake`, `sprout`, `square-terminal`, `tornado` et `virus`. Les petits signes ajoutés (coche, plus, flèche) suivent la place de `image-plus`.
 
 Pour utiliser une de ces icônes dans l'app, copier son fichier dans `client/app/assets/icons` : `potion-mana.svg` devient `<Icon name="mrp:potion-mana" />`.
