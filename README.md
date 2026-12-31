@@ -8,6 +8,17 @@ Les icônes dessinées pour [Minimal Roleplay](https://minimalroleplay.com), au 
 
 - `docs/icons/app/` : les icônes utilisées dans l'app, copiées depuis `client/app/assets/icons`. Ne pas les modifier ici, la prochaine copie les écraserait.
 - `docs/icons/elements/` : huit orbes élémentaires pour la magie (feu, glace, foudre, eau, air, terre, lumière, ténèbres). L'app ne les utilise pas encore.
+- Dix familles pour le jeu de rôle, tous genres confondus. L'app ne les utilise pas encore :
+  - `docs/icons/dice/` : les dés, et les résultats d'un jet sur un même d20 dont le contour change.
+  - `docs/icons/conditions/` : les états, sur un même visage dont le contour change.
+  - `docs/icons/skills/` : les compétences.
+  - `docs/icons/classes/` : les classes, une même tête reconnue à ce qu'elle porte.
+  - `docs/icons/magic/` : les sorts, qui sortent d'un même cercle tracé au sol.
+  - `docs/icons/weapons/` : les armes et les armures.
+  - `docs/icons/items/` : les objets.
+  - `docs/icons/creatures/` : les créatures.
+  - `docs/icons/places/` : les lieux.
+  - `docs/icons/vehicles/` : les véhicules.
 - `docs/icons/reserve/` : les dessins d'avant la 1.0, convertis au même format. L'app ne les utilise pas aujourd'hui.
 - `docs/mrp.json` : toutes les icônes dans un seul fichier, au format Iconify, préfixe `mrp`. Il est généré.
 - `docs/` : le site, servi tel quel par GitHub Pages.
@@ -37,5 +48,7 @@ node scripts/icons.mjs
 - Pour un nouveau dessin, les [règles de Lucide](https://lucide.dev/contribute/icons/design-principles) : 1 px de marge, 2 px d'espace entre deux formes, bouts et angles arrondis, un poids proche du cercle et du carré de Lucide. Le skill `draw-icon` (`.claude/skills/`) les donne à Claude, avec un outil qui mesure et montre les icônes : `node .claude/skills/draw-icon/scripts/check.mjs docs/icons/elements --out planche.png`.
 
 Un orbe est un anneau de 10 px de rayon que son élément traverse ou brise. L'étoile de `orb-light` est celle de Lucide, et la flamme de `orb-fire` part de la sienne (licence ISC).
+
+Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `box`, `cloud-lightning`, `cone`, `file`, `ghost`, `heart`, `hourglass`, `house`, `lock-keyhole-open`, `skull`, `sprout` et `square-terminal`.
 
 Pour utiliser une de ces icônes dans l'app, copier son fichier dans `client/app/assets/icons` : `potion-mana.svg` devient `<Icon name="mrp:potion-mana" />`.

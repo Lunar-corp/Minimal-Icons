@@ -10,7 +10,11 @@ const SITE = join(import.meta.dirname, '../docs');
 const ICONS = join(SITE, 'icons');
 const OUTPUT = join(SITE, 'mrp.json');
 // One folder of docs/icons and one section of the page each.
-const GROUPS = ['app', 'elements', 'reserve'];
+const GROUPS = [
+  'app', 'elements',
+  'dice', 'conditions', 'skills', 'classes', 'magic', 'weapons', 'items', 'creatures', 'places', 'vehicles',
+  'reserve',
+];
 const APP_DIR = 'client/app/assets/icons';
 // Other companies' marks: the app shows them, they are not ours to hand out.
 const LOGOS = ['apple', 'discord', 'google', 'kickstarter', 'revolut'];

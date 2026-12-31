@@ -66,6 +66,81 @@
       "width": 24,
       "height": 24
     },
+    "die-crown": {
+      "body": "<path d=\"M6.414 7.414L7.004 8.004A1 1 0 0 0 8.612 7.731L11.099 2.569A1 1 0 0 1 12.901 2.569L15.388 7.731A1 1 0 0 0 16.996 8.004L17.586 7.414A2 2 0 0 1 21 8.828L21 16A2 2 0 0 1 20 17.73L13 21.73A2 2 0 0 1 11 21.73L4 17.73A2 2 0 0 1 3 16L3 8.828A2 2 0 0 1 6.414 7.414z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M3.3 17 6 15.54Q7 15 8 15h8q1 0 2 .54L20.7 17\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "die-d20": {
+      "body": "<path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 6l-5 9h10z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 2v4\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M3.3 17 7 15\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M20.7 17 17 15\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "die-skull": {
+      "body": "<path d=\"M15 22A1 1 0 0 0 16 21L16 18.582A1 1 0 0 1 16.506 17.713L20 15.73A2 2 0 0 0 21 14L21 8A2 2 0 0 0 20 6.27L13 2.27A2 2 0 0 0 11 2.27L4 6.27A2 2 0 0 0 3 8L3 14A2 2 0 0 0 4 15.73L7.494 17.713A1 1 0 0 1 8 18.582L8 21A1 1 0 0 0 9 22L15 22z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <circle cx=\"9\" cy=\"11\" r=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <circle cx=\"15\" cy=\"11\" r=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"m12.5 16-.5-1-.5 1z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "face-burning": {
+      "body": "<path d=\"M4 14A8 8 0 0 0 20 14Q20 10.5 17 8Q14.325 5.771 13.638 2.509A.6 .6 0 0 0 12.743 2.118Q9.402 4.112 9.043 7.232A.6 .6 0 0 1 8.177 7.7Q7.351 7.284 6.894 6.497A.6 .6 0 0 0 5.857 6.496Q4 9.691 4 14z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M9 12v1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M15 12v1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M10 17.25a2.5 2.5 0 0 1 4 0\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "face-charmed": {
+      "body": "<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M9 9v1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M15 9v1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M14 14a3 3 0 0 1-4 0\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "lock-terminal-open": {
+      "body": "<rect width=\"18\" height=\"12\" x=\"3\" y=\"10\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M7 10V7a5 5 0 0 1 9.33-2.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"m7 18 2-2-2-2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M13 18h4\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "class-gunslinger": {
+      "body": "<path d=\"M2 8a16 16 0 0 0 20 0\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M6.5 10.5 7.4 4a2 2 0 0 1 3.2-1.3 2.4 2.4 0 0 0 2.8 0A2 2 0 0 1 16.6 4l.9 6.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M18 15.5L7.124 15.5A1 1 0 0 0 6.155 16.749Q6.895 19.626 11.15 21.624A2 2 0 0 0 12.85 21.624Q18 19.206 18 15.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"m18 15.5 3.5-1.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"m18 15.5 3.5 3\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "spell-growth": {
+      "body": "<path d=\"M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M5 17.114A9 3 0 1 0 19 17.114\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "spell-lightning": {
+      "body": "<path d=\"m14 2-5 8h7l-5 8\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M7 16.506A9 3 0 1 0 17 16.506\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "spell-summoning": {
+      "body": "<path d=\"M6 15v-3a6 6 0 0 1 12 0v3\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M7.757 7.757A4 4 0 0 1 6.5 2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M16.243 7.757A4 4 0 0 0 17.5 2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M10 12v1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M14 12v1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M3.4 18.116A9 3 0 1 0 20.6 18.116\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "spell-time": {
+      "body": "<path d=\"M6 2h12\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8 2v3.172a2 2 0 0 0 .586 1.414L12 10l3.414-3.414A2 2 0 0 0 16 5.172V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 10l3.414 3.414A2 2 0 0 1 16 14.828V16a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-1.172a2 2 0 0 1 .586-1.414z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M4 17.626A9 3 0 1 0 20 17.626\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "halberd": {
+      "body": "<path d=\"M13 2v20\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M13 6.5H9.8a2 2 0 0 1-1.5-.7L7 4.3a1 1 0 0 0-1.7.3 12 12 0 0 0 0 8.8 1 1 0 0 0 1.7.3l1.3-1.5a2 2 0 0 1 1.5-.7H13\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M13 9h2a4 4 0 0 1 4 4\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "jerrycan": {
+      "body": "<path d=\"M6 22a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 12v8a2 2 0 0 1-2 2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M6 6V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"m17 8 4-4\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"m9 12 6 6\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"m15 12-6 6\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "tavern": {
+      "body": "<path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8 11h6a1 1 0 0 1 1 1v7a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-7a1 1 0 0 1 1-1z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M15 13h1a3 3 0 0 1 0 6h-1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "submarine": {
+      "body": "<path d=\"M11 11h6a5 5 0 0 1 0 10h-6a5 5 0 0 1 0-10z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M10 11V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M13 7V4a1 1 0 0 1 1-1h2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M6 16H2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M2 13v6\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M10 16h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M14 16h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M18 16h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
     "editor-end": {
       "body": "<line x1=\"12\" y1=\"7\" x2=\"12\" y2=\"2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <rect x=\"8\" y=\"8\" width=\"8\" height=\"8\" rx=\"1.96\" ry=\"1.96\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
       "width": 24,
@@ -214,6 +289,40 @@
       "orb-light",
       "orb-lightning",
       "orb-water"
+    ],
+    "dice": [
+      "die-crown",
+      "die-d20",
+      "die-skull"
+    ],
+    "conditions": [
+      "face-burning",
+      "face-charmed"
+    ],
+    "skills": [
+      "lock-terminal-open"
+    ],
+    "classes": [
+      "class-gunslinger"
+    ],
+    "magic": [
+      "spell-growth",
+      "spell-lightning",
+      "spell-summoning",
+      "spell-time"
+    ],
+    "weapons": [
+      "halberd"
+    ],
+    "items": [
+      "jerrycan"
+    ],
+    "creatures": [],
+    "places": [
+      "tavern"
+    ],
+    "vehicles": [
+      "submarine"
     ],
     "reserve": [
       "editor-end",

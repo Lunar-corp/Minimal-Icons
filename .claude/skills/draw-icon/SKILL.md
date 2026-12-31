@@ -21,16 +21,20 @@ ring is whole, what is inside stays within a radius of 6. A series shares one id
 
 ## 2. The rules
 
-From https://lucide.dev/contribute/icons/design-principles (read it when a case is not covered here).
+From https://lucide.dev/contribute/icons/design-principles (read it when a case is not covered here). The team wants it followed to
+the letter: every rule kept, or the reason said when the icon is shown.
 
 - 24 × 24, strokes of 2, centred, round caps and joins. Ink at least 1 px from the edge: paths stay between 2 and 22.
 - At least 2 px of visible space between separate shapes, so 4 between their paths. Inside a shape too, where possible: a 2 px circle
   should fit.
+- A shape that passes behind another stops 2 px before it, once its corner has started to turn. Never an abrupt cut.
 - Right angles rounded by 2, by 1 on shapes under 8 px, by about 2.41 between two diagonals. Acute tips a little. Corners where
   several lines meet stay sharp.
 - The weight of Lucide's `circle` and `square`, few details, visually centred.
 - Arcs and quadratic curves before cubic ones. Points on whole pixels when the shape allows it.
-- A shape that Lucide already has (star, flame, bolt) is reused as it is, not redrawn from memory. Keep the README's credit up to date.
+- A shape that Lucide already has (star, flame, bolt) is reused as it is, not redrawn from memory: same path, same place, same
+  direction, changed only where the idea needs it. A small sign added to an icon (plus, check, arrow, lock) goes where Lucide puts it,
+  at its size: see `image-plus`. Keep the README's credit up to date.
 - Name in American English, kebab-case, for what is seen: `<family>-<variant>`, never a number to tell two versions apart.
 
 When two of these conflict, being recognized at 16 px wins. The app draws every stroke at 1.5: never count on two weights.
@@ -52,7 +56,8 @@ export default {
 node <this skill>/scripts/check.mjs sketches.mjs lucide:flame,circle --out sheet.png
 ```
 
-It takes sketches, SVG files, folders and Lucide's icons together. `to fix` names what breaks a rule. `weight` is the inked area:
+It takes sketches, SVG files, folders and Lucide's icons together. `to fix` names what breaks a rule, with the place of each sharp
+corner and of each closed space that is too small. `weight` is the inked area:
 Lucide's go from about 105 to 215. `tight` is the space a 2 px circle cannot reach: compare it with a Lucide icon of the same kind,
 since every tip has some.
 
@@ -61,6 +66,10 @@ Then open the picture, because numbers do not say whether it looks like anything
 - At 16 px, what would someone who was not told see? If the answer is something else, change the idea, not the coordinates.
 - Blurred, is it as grey as the circle and the square beside it, without a dark spot?
 - Next to the rest of its family and to Lucide's icons, does it stand out?
+
+For a series, try the shared idea on five or six of its icons before drawing the others, side by side at 16 px. Spells coming out of an
+open book all looked like the book. A d20 made small to leave room for something else lost its facets: keep the shared shape at full
+size, and let its outline change.
 
 ## 4. What a drawing can say by accident
 

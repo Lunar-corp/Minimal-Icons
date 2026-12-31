@@ -137,6 +137,50 @@ async function inPage(icons, circle, square) {
       picture.data.set(narrow ? [255, 66, 69, 255] : ink[i] ? [255, 255, 255, 255] : [31, 35, 54, 255], i * 4);
     }
     draw.putImageData(picture, 0, 0);
+
+    // Closed spaces where a 2-pixel circle does not fit.
+    const toInk = distance(ink);
+    const seen = new Uint8Array(N * N);
+    const closed = [];
+    for (let i = 0; i < N * N; i++) {
+      if (ink[i] || seen[i]) continue;
+      let [size, x, y, free] = [0, 0, 0, 0];
+      seen[i] = 1;
+      for (const stack = [i]; stack.length;) {
+        const p = stack.pop();
+        size++; x += p % N; y += Math.floor(p / N); free = Math.max(free, toInk[p]);
+        for (const d of [1, -1, N, -N]) if (p + d >= 0 && p + d < N * N && !ink[p + d] && !seen[p + d]) { seen[p + d] = 1; stack.push(p + d); }
+      }
+      if (free < (PX * 0.93) ** 2 && size > PX) closed.push([x / size / PX - PAD, y / size / PX - PAD]);
+    }
+
+    // Corners left sharp: a sudden turn where no other line passes. Lucide keeps the ones of an open zigzag (chevron, bolt).
+    const holder = Object.assign(document.createElement('div'), { innerHTML: svg(body, 24, 2) });
+    document.body.append(holder);
+    const lines = [...holder.querySelectorAll('svg > *')].flatMap((shape) => {
+      const [length, runs] = [shape.getTotalLength(), [[]]];
+      for (let i = 0; i <= length / 0.02; i++) {
+        const { x, y } = shape.getPointAtLength(i * 0.02);
+        const last = runs.at(-1).at(-1);
+        if (last && Math.hypot(x - last[0], y - last[1]) > 0.1) runs.push([]);
+        runs.at(-1).push([x, y]);
+      }
+      return runs.filter((run) => run.length > 20);
+    });
+    holder.remove();
+    const corners = [];
+    const angle = (a, b, c, d) => Math.abs(Math.atan2((b[0] - a[0]) * (d[1] - c[1]) - (b[1] - a[1]) * (d[0] - c[0]), (b[0] - a[0]) * (d[0] - c[0]) + (b[1] - a[1]) * (d[1] - c[1]))) * 180 / Math.PI;
+    for (const line of lines) {
+      const loop = Math.hypot(line[0][0] - line.at(-1)[0], line[0][1] - line.at(-1)[1]) < 0.05;
+      const at = (i) => line[loop ? (i + line.length) % line.length : Math.max(0, Math.min(line.length - 1, i))];
+      for (let i = loop ? 0 : 8; i < line.length - (loop ? 0 : 8); i++) {
+        if (angle(at(i - 3), at(i - 1), at(i + 1), at(i + 3)) < 20 || corners.some((c) => Math.hypot(c[0] - line[i][0], c[1] - line[i][1]) < 0.5)) continue;
+        const straight = [[-3, -13, -23], [3, 13, 23]].every(([a, b, c]) => angle(at(i + a), at(i + b), at(i + b), at(i + c)) < 3);
+        const inside = 180 - angle(at(i - 8), at(i - 3), at(i + 3), at(i + 8));
+        const crossed = lines.some((other) => other !== line && other.some((p) => Math.hypot(p[0] - line[i][0], p[1] - line[i][1]) < 0.35));
+        if (!crossed && !(straight && !loop && inside > 40)) corners.push(line[i]);
+      }
+    }
     draw.strokeStyle = '#ffffff20';
     for (let i = 0; i <= 24; i++) { draw.strokeRect((i + PAD) * PX, PAD * PX, 0, 24 * PX); draw.strokeRect(PAD * PX, (i + PAD) * PX, 24 * PX, 0); }
     draw.strokeStyle = '#ef466f';
@@ -147,6 +191,7 @@ async function inPage(icons, circle, square) {
       weight: Math.round(count / PX ** 2),
       gap: parts > 1 ? Math.sqrt(gap) / PX : null,
       tight: tight / PX ** 2,
+      closed, corners,
     };
     const card = document.createElement('div');
     const small = [24, 20, 18, 16].map((size) => svg(body, size, 1.5)).join('');
@@ -182,10 +227,13 @@ if (!found) throw new Error('Chrome drew nothing: a shape is probably malformed'
 
 let failed = false;
 const table = {};
-for (const [name, { margin, weight, gap, tight }] of Object.entries(JSON.parse(atob(found[1])))) {
+const places = (points) => points.map(([x, y]) => `${+x.toFixed(1)},${+y.toFixed(1)}`).join(' ');
+for (const [name, { margin, weight, gap, tight, closed, corners }] of Object.entries(JSON.parse(atob(found[1])))) {
   const wrong = [...(faults[name] ?? [])];
   if (margin < 0.95) wrong.push('margin under 1');
   if (gap !== null && gap < 1.95) wrong.push('gap under 2');
+  if (closed.length) wrong.push(`closed space under 2 at ${places(closed)}`);
+  if (corners.length) wrong.push(`sharp corner at ${places(corners)}`);
   if (weight < 105 || weight > 215) wrong.push(weight < 105 ? 'light' : 'heavy');
   if (wrong.length && !name.startsWith('lucide:')) failed = true;
   table[name] = { margin: +margin.toFixed(2), weight, gap: gap && +gap.toFixed(2), tight: +tight.toFixed(1), 'to fix': wrong.join(', ') };
