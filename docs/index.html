@@ -1,83 +1,36 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
   <head>
-    <link href="./reset.css" rel="stylesheet" />
-    <link href="./style.css" rel="stylesheet" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Minimal Icons</title>
+    <meta name="description" content="Les icônes dessinées pour Minimal Roleplay." />
+    <link rel="icon" href="./icons/app/d20.svg" />
+    <link rel="stylesheet" href="./style.css" />
   </head>
-
   <body>
-    <link ref src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-
-    <div id="app">
-      <header>
-        <img src="./img/minimal-icons.png"/>
-
-        <div class="settings">
-          <input type="number" v-model="size"/>
-          <input type="number" v-model="stroke"/>
-          <input type="color" v-model="color"/>
-        </div>
-      </header>
-
-      <div id="icons">
-        <svg v-for="icon in icons" 
-        class="icon"
-        v-html="icon" 
-        xmlns="http://www.w3.org/2000/svg" 
-        :width="size" 
-        :height="size" 
-        viewBox="0 0 24 24" 
-        fill="none" 
-        :stroke="color" 
-        :stroke-width="stroke" 
-        stroke-linecap="round" 
-        stroke-linejoin="round">
-        </svg>
-      </div>
-      
-
-      
-
-    </div>
-
-    <script>
-      const { createApp, ref } = Vue;
-
-      createApp({
-        setup() {
-          const size = ref(24);
-          const color = ref('#FFFFFF');
-          const stroke = ref(1.5);
-          const icons = ref([]);
-
-          handleResponse = async (response) => {
-            const svgString = await response.text()
-            const contenuSVG = svgString.match(/<svg[^>]*>([\s\S]*?)<\/svg>/)[1];
-            icons.value.push(contenuSVG);
-          }
-
-          fetch('./icons/potion-empty.svg').then(response => handleResponse(response));
-          fetch('./icons/potion-low.svg').then(response => handleResponse(response));
-          fetch('./icons/potion-medium.svg').then(response => handleResponse(response));
-          fetch('./icons/potion-full.svg').then(response => handleResponse(response));
-          fetch('./icons/potion-life.svg').then(response => handleResponse(response));
-          fetch('./icons/potion-mana.svg').then(response => handleResponse(response));
-          fetch('./icons/potion-poison.svg').then(response => handleResponse(response));
-
-          fetch('./icons/heart.svg').then(response => handleResponse(response));
-          fetch('./icons/shield.svg').then(response => handleResponse(response));
-
-          return {
-            size,
-            icons,
-            color,
-            stroke,
-          };
-        },
-      }).mount("#app");
-
-      
-    </script>
+    <header>
+      <h1><img src="./img/minimal-icons.png" width="490" height="140" alt="Minimal Icons" /></h1>
+      <form class="settings">
+        <label class="search">Chercher <input type="search" name="search" placeholder="potion" autocomplete="off" /></label>
+        <label>Taille <input type="number" name="size" value="24" min="12" max="96" /></label>
+        <label>Trait <input type="number" name="stroke" value="1.5" min="0.5" max="3" step="0.25" /></label>
+        <label>Couleur <input type="color" name="colour" value="#ffffff" /></label>
+      </form>
+    </header>
+    <main>
+      <section data-group="app">
+        <h2>Dans l’application</h2>
+        <ul></ul>
+      </section>
+      <section data-group="reserve">
+        <h2>En réserve</h2>
+        <p>Dessinées avant la 1.0, au même format, pas utilisées aujourd’hui.</p>
+        <ul></ul>
+      </section>
+      <p id="empty" hidden>Aucune icône à ce nom.</p>
+    </main>
+    <p id="status" role="status"></p>
+    <script type="module" src="./main.js"></script>
   </body>
 </html>
