@@ -1,4 +1,5 @@
-const { prefix, icons, categories } = await fetch('./mrp.json').then((r) => r.json());
+// The same ?v= as this script: scripts/icons.mjs changes it with the content.
+const { prefix, icons, categories } = await fetch(`./mrp.json${new URL(import.meta.url).search}`).then((r) => r.json());
 const form = document.querySelector('form');
 const status = document.querySelector('#status');
 let timer;

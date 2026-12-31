@@ -2,16 +2,22 @@
 // node scripts/icons.mjs --sync <app> [ref]   first copies the app's icons into docs/icons/app
 //                                             <app>: a clone of the Minimal Roleplay repository
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const ICONS = join(import.meta.dirname, '../docs/icons');
-const OUTPUT = join(import.meta.dirname, '../docs/mrp.json');
+const SITE = join(import.meta.dirname, '../docs');
+const ICONS = join(SITE, 'icons');
+const OUTPUT = join(SITE, 'mrp.json');
+// One folder of docs/icons and one section of the page each.
+const GROUPS = ['app', 'elements', 'reserve'];
 const APP_DIR = 'client/app/assets/icons';
 // Other companies' marks: the app shows them, they are not ours to hand out.
 const LOGOS = ['apple', 'discord', 'google', 'kickstarter', 'revolut'];
 
-const list = (group) => readdirSync(join(ICONS, group)).filter((f) => f.endsWith('.svg')).sort();
+// A folder whose icons have all reached the app is gone from the repository.
+const list = (group) => (existsSync(join(ICONS, group)) ? readdirSync(join(ICONS, group)) : [])
+  .filter((f) => f.endsWith('.svg')).sort();
 
 function sync(app, ref) {
   const git = (...args) => execFileSync('git', ['-C', app, ...args], { encoding: 'utf8' });
@@ -23,8 +29,8 @@ function sync(app, ref) {
   for (const f of list('app')) rmSync(join(ICONS, 'app', f));
   for (const [f, svg] of contents) {
     writeFileSync(join(ICONS, 'app', f), svg);
-    // An icon that reaches the app leaves the reserve.
-    if (existsSync(join(ICONS, 'reserve', f))) rmSync(join(ICONS, 'reserve', f));
+    // An icon that reaches the app leaves the folder it was waiting in.
+    for (const group of GROUPS.slice(1)) rmSync(join(ICONS, group, f), { force: true });
   }
   console.log(`${files.length} icons copied from ${ref}`);
 }
@@ -44,17 +50,27 @@ function read(group, file) {
 
 function build() {
   const icons = {};
-  const categories = { app: [], reserve: [] };
-  for (const group of Object.keys(categories)) {
+  const categories = {};
+  for (const group of GROUPS) {
+    categories[group] = [];
     for (const file of list(group)) {
       const name = file.slice(0, -4);
-      if (icons[name]) throw new Error(`${name} is in both folders`);
+      if (icons[name]) throw new Error(`${name} is in two folders`);
       icons[name] = read(group, file);
       categories[group].push(name);
     }
   }
-  writeFileSync(OUTPUT, `${JSON.stringify({ prefix: 'mrp', icons, categories }, null, 2)}\n`);
-  console.log(`docs/mrp.json: ${categories.app.length} in the app, ${categories.reserve.length} in reserve`);
+  const json = `${JSON.stringify({ prefix: 'mrp', icons, categories }, null, 2)}\n`;
+  writeFileSync(OUTPUT, json);
+
+  // Cloudflare keeps scripts, styles and JSON for four hours: new content needs a new address.
+  const hash = createHash('sha256').update(json);
+  for (const file of ['main.js', 'style.css']) hash.update(readFileSync(join(SITE, file)));
+  const page = join(SITE, 'index.html');
+  const version = hash.digest('hex').slice(0, 8);
+  writeFileSync(page, readFileSync(page, 'utf8').replace(/\?v=\w+/g, `?v=${version}`));
+
+  console.log(`docs/mrp.json: ${GROUPS.map((group) => `${categories[group].length} ${group}`).join(', ')}`);
 }
 
 const [flag, app, ref = 'HEAD'] = process.argv.slice(2);
