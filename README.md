@@ -34,7 +34,7 @@ node scripts/icons.mjs
 - `currentColor` pour chaque trait ou remplissage, pour prendre la couleur du bouton.
 - Un trait de 2 dans le fichier : l'app le ramène à 1,5 à l'affichage, comme pour Lucide.
 - Aucun rectangle de fond, `clipPath` ni `defs`.
-- Pour un nouveau dessin, les [règles de Lucide](https://lucide.dev/contribute/icons/design-principles) : 1 px de marge, 2 px d'espace entre deux formes, bouts et angles arrondis, un poids proche du cercle et du carré de Lucide.
+- Pour un nouveau dessin, les [règles de Lucide](https://lucide.dev/contribute/icons/design-principles) : 1 px de marge, 2 px d'espace entre deux formes, bouts et angles arrondis, un poids proche du cercle et du carré de Lucide. Le skill `draw-icon` (`.claude/skills/`) les donne à Claude, avec un outil qui mesure et montre les icônes : `node .claude/skills/draw-icon/scripts/check.mjs docs/icons/elements --out planche.png`.
 
 Un orbe est un anneau de 10 px de rayon que son élément traverse ou brise. L'étoile de `orb-light` est celle de Lucide, et la flamme de `orb-fire` part de la sienne (licence ISC).
 

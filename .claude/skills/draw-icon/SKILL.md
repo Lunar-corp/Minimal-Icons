@@ -1,0 +1,86 @@
+---
+name: draw-icon
+description: Draw a new icon for Minimal Icons and Minimal Roleplay by Lucide's design rules, from the idea to the SVG in this repository. Use it whenever someone asks to draw, create, redo or correct an icon (« dessine une icône », « des icônes de jeu de rôle », « il me faut un picto pour… »), to add one to a family such as the elemental orbs, or to check an SVG against Lucide's rules, even when they do not name Lucide. Covers what Lucide already has, the rules, sketching in numbers, a script that measures and draws the candidates, shapes to avoid, names, and adding the icon to the site. Not for copying an app's export as it is.
+---
+
+# Draw an icon
+
+The icons sit beside Lucide's in the app, so they must look like the same hand drew them. The drawing is
+what gets judged, not the code. Talk to the team in French, in plain words.
+
+## 1. Decide what to draw
+
+Look at what Lucide has first: `https://lucide.dev/api/tags` gives every icon with its tags. When a Lucide icon already says it,
+say so. A copy of it with one line changed is worth less than the original. Draw when Lucide has no word for the thing, or when a
+family of ours says something more.
+
+Then look at `docs/icons/`: a new icon joins an existing family when there is one.
+
+**The orbs** (`docs/icons/elements/`): a ring of radius 10 centred on 12,12 that the element crosses, breaks or becomes. Where the
+ring is whole, what is inside stays within a radius of 6. A series shares one idea like this one, found before drawing its icons.
+
+## 2. The rules
+
+From https://lucide.dev/contribute/icons/design-principles (read it when a case is not covered here).
+
+- 24 × 24, strokes of 2, centred, round caps and joins. Ink at least 1 px from the edge: paths stay between 2 and 22.
+- At least 2 px of visible space between separate shapes, so 4 between their paths. Inside a shape too, where possible: a 2 px circle
+  should fit.
+- Right angles rounded by 2, by 1 on shapes under 8 px, by about 2.41 between two diagonals. Acute tips a little. Corners where
+  several lines meet stay sharp.
+- The weight of Lucide's `circle` and `square`, few details, visually centred.
+- Arcs and quadratic curves before cubic ones. Points on whole pixels when the shape allows it.
+- A shape that Lucide already has (star, flame, bolt) is reused as it is, not redrawn from memory. Keep the README's credit up to date.
+- Name in American English, kebab-case, for what is seen: `<family>-<variant>`, never a number to tell two versions apart.
+
+When two of these conflict, being recognized at 16 px wins. The app draws every stroke at 1.5: never count on two weights.
+
+## 3. Sketch, measure, look, again
+
+The first idea is rarely the good one. Sketch four to eight different ideas per icon, not eight settings of one idea. Write them in
+a file outside the repository, with the helpers for exact arcs, turns and rounded corners:
+
+```js
+import { arc, point, rounded, turn } from '<this skill>/scripts/shapes.mjs';
+export default {
+  'ring and bolt': ['M15 2L8 12h8L9 22', arc(10, 130, 258), arc(10, -50, 78)],
+  'dot in ring': [arc(10, 0, 300), '<circle cx="12" cy="12" r="3"/>'],
+};
+```
+
+```bash
+node <this skill>/scripts/check.mjs sketches.mjs lucide:flame,circle --out sheet.png
+```
+
+It takes sketches, SVG files, folders and Lucide's icons together. `to fix` names what breaks a rule. `weight` is the inked area:
+Lucide's go from about 105 to 215. `tight` is the space a 2 px circle cannot reach: compare it with a Lucide icon of the same kind,
+since every tip has some.
+
+Then open the picture, because numbers do not say whether it looks like anything. For each candidate:
+
+- At 16 px, what would someone who was not told see? If the answer is something else, change the idea, not the coordinates.
+- Blurred, is it as grey as the circle and the square beside it, without a dark spot?
+- Next to the rest of its family and to Lucide's icons, does it stand out?
+
+## 4. What a drawing can say by accident
+
+Look for a second reading before showing anything, above all with symmetrical shapes. Already met and dropped here:
+
+- two bolts side by side, or bent arms turning around a centre: hate symbols;
+- a triangle or an A in a circle: anarchy, or a famous film;
+- a pointed slit between two arcs: a sexual reading;
+- a circle on an upward crescent: a person. Facets meeting in a Y: a die or a box. A bat in a circle: a superhero.
+
+No logo or emblem of a brand, a game or a film.
+
+## 5. Add it
+
+1. One file per icon in the family's folder, `docs/icons/<family>/<name>.svg`, in the format of its neighbours. Never in
+   `docs/icons/app/`, which is copied from the app. A new family is one more entry in `GROUPS` (`scripts/icons.mjs`), one more
+   `<section>` in `docs/index.html` and one line in the README.
+2. `check.mjs` on the files themselves: they are not the sketches any more.
+3. `node scripts/icons.mjs`, then open the site (`python3 -m http.server -d docs`) and look at the section.
+4. Work on a branch. **Pushing `main` puts the site online**: only after the person's yes.
+
+Show the icons on one picture: large with their names, at 16, 20, 24 and 32 px with a stroke of 1.5, and mixed with Lucide's. Say
+which ones you are least sure of. A remark that would hold for the next icons goes into this skill, in the same commit.
