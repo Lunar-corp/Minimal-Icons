@@ -9,8 +9,8 @@ Les icônes dessinées pour [Minimal Roleplay](https://minimalroleplay.com), au 
 - `docs/icons/app/` : les icônes utilisées dans l'app, copiées depuis `client/app/assets/icons`. Ne pas les modifier ici, la prochaine copie les écraserait.
 - `docs/icons/elements/` : huit orbes élémentaires pour la magie (feu, glace, foudre, eau, air, terre, lumière, ténèbres). L'app ne les utilise pas encore.
 - Dix familles pour le jeu de rôle, tous genres confondus. L'app ne les utilise pas encore :
-  - `docs/icons/dice/` : les dés, et les résultats d'un jet sur un même d20 dont le contour change.
-  - `docs/icons/conditions/` : les états, sur un même visage dont le contour change.
+  - `docs/icons/dice/` : les dés, et les résultats d'un jet sur un même d20 : son contour ou son coin change.
+  - `docs/icons/conditions/` : les états, sur un même visage : son contour, ses yeux ou sa bouche changent.
   - `docs/icons/skills/` : les compétences.
   - `docs/icons/classes/` : les classes, une même tête reconnue à ce qu'elle porte.
   - `docs/icons/magic/` : les sorts, qui sortent d'un même cercle tracé au sol.
@@ -49,6 +49,6 @@ node scripts/icons.mjs
 
 Un orbe est un anneau de 10 px de rayon que son élément traverse ou brise. L'étoile de `orb-light` est celle de Lucide, et la flamme de `orb-fire` part de la sienne (licence ISC).
 
-Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `box`, `cloud-lightning`, `cone`, `file`, `ghost`, `heart`, `hourglass`, `house`, `lock-keyhole-open`, `skull`, `sprout` et `square-terminal`.
+Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `box`, `circle-dashed`, `cloud-lightning`, `cone`, `diamond`, `dices`, `file`, `ghost`, `heart`, `hourglass`, `house`, `lock`, `lock-keyhole-open`, `percent`, `rotate-cw`, `shield`, `skull`, `sprout`, `square-terminal` et `virus`. Les petits signes ajoutés (coche, plus, flèche) suivent la place de `image-plus`.
 
 Pour utiliser une de ces icônes dans l'app, copier son fichier dans `client/app/assets/icons` : `potion-mana.svg` devient `<Icon name="mrp:potion-mana" />`.
