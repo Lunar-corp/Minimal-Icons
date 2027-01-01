@@ -2756,6 +2756,11 @@
       "width": 24,
       "height": 24
     },
+    "wood-log": {
+      "body": "<ellipse cx=\"6\" cy=\"16\" rx=\"4\" ry=\"5.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M6 10.5h12q4 0 4 5.5t-4 5.5H6\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M6 16h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M14.5 14.5H18\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M13.5 17.5H16\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M14 10.5V7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M14.02 6.449Q14.298 2.737 18.455 2.514A.5 .5 0 0 1 18.98 3.051Q18.702 6.763 14.545 6.986A.5 .5 0 0 1 14.02 6.449z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
     "alien": {
       "body": "<path d=\"M12 2Q21 2 21 10Q21 15.5 16 19.5Q14 22 12 22Q10 22 8 19.5Q3 15.5 3 10Q3 2 12 2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M7.355 10.021Q10.753 10.288 10.983 13.949A.5 .5 0 0 1 10.445 14.479Q7.047 14.212 6.817 10.551A.5 .5 0 0 1 7.355 10.021z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M16.645 10.021Q13.247 10.288 13.017 13.949A.5 .5 0 0 0 13.555 14.479Q16.953 14.212 17.183 10.551A.5 .5 0 0 0 16.645 10.021z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
       "width": 24,
@@ -4789,7 +4794,8 @@
       "spring-coil",
       "starfish",
       "tooth",
-      "tree-stump"
+      "tree-stump",
+      "wood-log"
     ],
     "creatures": [
       "alien",
