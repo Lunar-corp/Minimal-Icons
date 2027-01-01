@@ -1856,6 +1856,16 @@
       "width": 24,
       "height": 24
     },
+    "hand-bell": {
+      "body": "<path d=\"M16.873 2.726L17.779 3.148A1 1 0 0 1 18.263 4.477L16.573 8.102A1 1 0 0 1 15.244 8.586L14.337 8.163A1 1 0 0 1 13.854 6.835L15.544 3.209A1 1 0 0 1 16.873 2.726z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M5.95 14.131Q7.627 13.089 8.599 11.005Q10.712 6.473 14.79 8.375Q18.869 10.277 16.756 14.808Q15.784 16.893 16.064 18.847A1 1 0 0 1 14.652 19.895L6.054 15.887A1 1 0 0 1 5.95 14.131z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M7.726 19.976L10.445 21.244\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "hand-saw": {
+      "body": "<path d=\"M10.932 7.155L21.332 8.889A.8 .8 0 0 1 22 9.678L22 12.423A.8 .8 0 0 1 21.453 13.182L11.053 16.649A.8 .8 0 0 1 10 15.89L10 7.944A.8 .8 0 0 1 10.932 7.155z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M10 6L10 18A1 1 0 0 1 9 19L5.646 19A1 1 0 0 1 5.349 18.955Q2 17.912 2 14L2 9Q2 5 5.5 5L9 5A1 1 0 0 1 10 6z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M6 10v4\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M13 17v2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M16.5 15.8v2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M20 14.7v2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
     "handcuffs": {
       "body": "<path d=\"M10.397 5.75A4.5 4.5 0 1 1 4.961 3.771\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <circle cx=\"17.5\" cy=\"16\" r=\"4.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M10.5 10.5l3 2.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
       "width": 24,
@@ -1946,8 +1956,33 @@
       "width": 24,
       "height": 24
     },
+    "potion-arrow-up": {
+      "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 18.5v-7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M9 14.5l3-3 3 3\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
     "potion-bolt": {
       "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12.5 11.5l-2.3 3.3h3.6l-2.3 3.3\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "potion-bubbles": {
+      "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <circle cx=\"10\" cy=\"16.5\" r=\"1.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M14.2 14.5h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M11.5 12.2h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "potion-exclamation-point": {
+      "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 11.5v3.8\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 18.5h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "potion-eye": {
+      "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.3 15q3.7-5 7.4 0-3.7 5-7.4 0z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 15h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "potion-flame": {
+      "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 11.2q0.4 1.6 1.6 2.6t1.2 2.2a0.4 0.4 0 0 1 -5.6 0 2 2 0 0 1 0.4 -1.2 0.4 0.4 0 0 0 2 0c0 -0.8 -0.6 -1.2 -0.6 -2q0 -0.8 1 -1.6\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
       "width": 24,
       "height": 24
     },
@@ -1956,8 +1991,48 @@
       "width": 24,
       "height": 24
     },
+    "potion-leaf": {
+      "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M11.62 18.04a3.8 3.8 0 0 0 3.8 -3.8 9.842 9.842 0 0 0 -0.395 -2.767 0.38 0.38 0 0 0 -0.667 -0.124C13.457 12.53 12.38 12.53 11.164 12.758A2.66 2.66 0 0 0 11.62 18.04\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.2 18.42a1.9 1.9 0 0 1 1.106 -1.727C10.333 16.221 10.613 16.231 11.62 15.38\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "potion-lock": {
+      "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <rect width=\"6\" height=\"4.5\" x=\"9\" y=\"14\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M10.3 14v-1a1.7 1.7 0 0 1 3.4 0v1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "potion-moon": {
+      "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M15.414 15.185a3.42 3.42 0 1 1 -3.6 -3.599c0.154 -0.008 0.234 0.175 0.153 0.305a2.28 2.28 0 0 0 3.142 3.142c0.131 -0.082 0.314 -0.002 0.305 0.152\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "potion-note": {
+      "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <circle cx=\"10.7\" cy=\"17\" r=\"1.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12.2 17v-5.5l2.3 1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "potion-plus": {
+      "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 11.8v6.4\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.8 15h6.4\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "potion-question-mark": {
+      "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M10.2 12.8a1.9 1.9 0 1 1 2.7 1.8q-.9.4-.9 1.1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 18.5h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
     "potion-skull": {
       "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <circle cx=\"9.25\" cy=\"14.5\" r=\"0.75\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <circle cx=\"14.75\" cy=\"14.5\" r=\"0.75\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M10 21.7v-2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M14 21.7v-2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "potion-star": {
+      "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M11.829 11.506a0.191 0.191 0 0 1 0.342 0l0.832 1.684a0.763 0.763 0 0 0 0.574 0.418l1.86 0.272a0.191 0.191 0 0 1 0.106 0.325l-1.345 1.31a0.763 0.763 0 0 0 -0.22 0.676l0.318 1.85a0.191 0.191 0 0 1 -0.278 0.202l-1.662 -0.874a0.763 0.763 0 0 0 -0.71 0L9.983 18.244a0.191 0.191 0 0 1 -0.277 -0.202l0.317 -1.85a0.763 0.763 0 0 0 -0.22 -0.676L8.458 14.206a0.191 0.191 0 0 1 0.106 -0.326l1.859 -0.272a0.763 0.763 0 0 0 0.575 -0.418z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "potion-x": {
+      "body": "<path d=\"M10 2v6.292a7 7 0 1 0 4 0V2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 2h7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M9.5 12.5l5 5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M14.5 12.5l-5 5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
       "width": 24,
       "height": 24
     },
@@ -4042,6 +4117,8 @@
       "gold-bars",
       "gramophone",
       "grimoire",
+      "hand-bell",
+      "hand-saw",
       "handcuffs",
       "harp",
       "jack-o-lantern",
@@ -4060,9 +4137,22 @@
       "pirate-flag",
       "pocket-watch",
       "poker-chip",
+      "potion-arrow-up",
       "potion-bolt",
+      "potion-bubbles",
+      "potion-exclamation-point",
+      "potion-eye",
+      "potion-flame",
       "potion-heart",
+      "potion-leaf",
+      "potion-lock",
+      "potion-moon",
+      "potion-note",
+      "potion-plus",
+      "potion-question-mark",
       "potion-skull",
+      "potion-star",
+      "potion-x",
       "quest-board",
       "rocking-horse",
       "rotary-phone",
