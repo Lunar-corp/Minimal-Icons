@@ -2,5 +2,5 @@
   <path d="M5.063 14L18.937 14A1 1 0 0 1 19.928 15.133Q19.401 19.06 15 19.5L9 19.5Q4.599 19.06 4.072 15.133A1 1 0 0 1 5.063 14z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M8.5 19.5 7 22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M15.5 19.5 17 22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 2q0.46 1.84 1.84 2.99t1.38 2.53a0.46 0.46 0 0 1 -6.44 0 2.3 2.3 0 0 1 0.46 -1.38 0.46 0.46 0 0 0 2.3 0c0 -0.92 -0.69 -1.38 -0.69 -2.3q0 -0.92 1.15 -1.84" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M12 2q0.48 1.92 1.92 3.12t1.44 2.64a0.48 0.48 0 0 1 -6.72 0 2.4 2.4 0 0 1 0.48 -1.44 0.48 0.48 0 0 0 2.4 0c0 -0.96 -0.72 -1.44 -0.72 -2.4q0 -0.96 1.2 -1.92" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 </svg>
