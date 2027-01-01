@@ -13,7 +13,7 @@ Les icônes dessinées pour [Minimal Roleplay](https://minimalroleplay.com), au 
   - `docs/icons/races/` : les races, une même tête de face : ses oreilles, ses cornes ou sa bouche changent.
   - `docs/icons/classes/` : les classes, une même tête reconnue à ce qu'elle porte.
   - `docs/icons/roles/` : les rôles et les métiers, un personnage et le signe de ce qu'il fait.
-  - `docs/icons/skills/` : les compétences : un geste, un objet, ou ce qui occupe une tête de profil.
+  - `docs/icons/skills/` : les compétences : un geste, un objet, un personnage en action, ou ce qui occupe une tête de profil.
   - `docs/icons/conditions/` : les états, sur un même visage : son contour, ses yeux ou sa bouche changent. Seule la chute montre quelqu'un en entier.
   - `docs/icons/magic/` : les sorts, qui sortent d'un même cercle tracé au sol ou d'une paume tendue.
   - `docs/icons/weapons/` : les armes et les armures, et une même épée avec le signe de son enchantement.
