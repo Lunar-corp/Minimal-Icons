@@ -2,10 +2,10 @@
   <path d="M12 5Q15.5 5 16.5 7.5L15 12.5Q14.5 15.5 12 15.5Q9.5 15.5 9 12.5L7.5 7.5Q8.5 5 12 5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M15 5.5Q20.5 6.5 20.5 2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M9 5.5Q3.5 6.5 3.5 2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M17 9.5l3 .5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M7 9.5L4 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M10 8.7h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M14 8.7h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M11.5 12.5h1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M17.8 9.5l2.7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M6.2 9.5L3.5 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M10.55 8.3h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M13.45 8.3h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M12 12.3h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M18 22a6 4.5 0 0 0-12 0" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 </svg>
