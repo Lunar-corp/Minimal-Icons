@@ -33,7 +33,9 @@ Les icônes dessinées pour [Minimal Roleplay](https://minimalroleplay.com), au 
   - `docs/icons/terrain/` : les cases d'une carte à hexagones.
   - `docs/icons/pins/` : les repères d'une carte, avec le signe de ce qui s'y trouve.
 - `docs/icons/reserve/` : les dessins d'avant la 1.0, convertis au même format. L'app ne les utilise pas aujourd'hui.
+- `tags/` : ce qui fait retrouver une icône sur le site. `tags/icons.txt` donne à chacune son nom français, ses genres et ses idées, `tags/ideas.txt` donne à chaque idée ses autres mots, en français et en anglais.
 - `docs/mrp.json` : toutes les icônes dans un seul fichier, au format Iconify, préfixe `mrp`. Il est généré.
+- `docs/tags.json` : le nom français, les genres et les tags de chaque icône. Il est généré aussi.
 - `docs/` : le site, servi tel quel par GitHub Pages.
 
 Les autres icônes de l'app viennent de [Lucide](https://lucide.dev). Les logos d'autres marques (Apple, Discord, Google, Kickstarter, Revolut) restent dans l'app et ne sont pas repris ici.
@@ -51,6 +53,20 @@ Après avoir ajouté ou modifié un autre fichier, régénérer seulement :
 ```bash
 node scripts/icons.mjs
 ```
+
+Une icône sans tags arrête le script, qui donne son nom : voir ci-dessous.
+
+## Retrouver une icône
+
+Sur le site, une icône se cherche par son nom anglais, son nom français ou un de ses tags, dans les deux langues. Les majuscules, les accents oubliés, le pluriel et une petite faute ne gênent pas. Elle se filtre par catégorie (son dossier) et par genre : médiéval-fantastique, horreur, science-fiction, pirates, western, enquête, post-apocalyptique, steampunk, cyberpunk, super-héros.
+
+Chaque icône a sa ligne dans `tags/icons.txt` : son nom, son nom français, ses genres (`tous` si elle va partout), ses idées, et les mots qui ne valent que pour elle.
+
+```
+bread-slice | Pain | tous | objet, nourriture | tartine, tranche, toast, boulanger, boulangerie, baker, bakery
+```
+
+Une idée apporte tous ses mots d'un coup : `nourriture` fait aussi répondre l'icône à « manger », « repas » ou « food ». Ces mots se trouvent dans `tags/ideas.txt`. Un mot qui manque s'y ajoute une fois, et toutes les icônes de cette idée y répondent.
 
 ## Format d'une icône
 

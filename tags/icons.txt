@@ -1,0 +1,893 @@
+# One line per icon: name | French name | genres | ideas | other words.
+# Genres and ideas come from ideas.txt, which gives each its French and English words; "tous" suits every genre.
+# The other words, in French or in English, are only for this icon. The English name already counts.
+# After a change: node scripts/icons.mjs
+
+# app
+d20 | Dé à 20 faces | tous | dé, hasard, jeu | d20, vingt faces, twenty, jet de sauvegarde, test, saving throw, skill check, 20 naturel, nat 20
+fog-brush | Pinceau de brouillard | tous | brouillard, modifier | pinceau, peindre, effacer, révéler, masquer, paint
+fog-of-war | Brouillard de guerre | tous | brouillard, secret | brouillard de guerre, masquer, visibilité, visibility
+treasure-chest-open | Coffre au trésor ouvert | médiéval-fantastique, pirates | coffre, trésor, ouvrir | coffre au trésor, chasse au trésor, treasure hunt
+treasure-chest | Coffre au trésor | médiéval-fantastique, pirates | coffre, trésor | coffre au trésor, chasse au trésor, treasure hunt
+
+# elements
+orb-air | Air | médiéval-fantastique | orbe, élément, magie, air | tourbillon, whirlwind
+orb-darkness | Ténèbres | médiéval-fantastique | orbe, élément, magie, ténèbres, nuit, lune | éclipse, eclipse
+orb-earth | Terre | médiéval-fantastique | orbe, élément, magie, terre, roche, montagne
+orb-fire | Feu | médiéval-fantastique | orbe, élément, magie, feu | boule de feu, fireball
+orb-ice | Glace | médiéval-fantastique | orbe, élément, magie, glace
+orb-life | Vie | médiéval-fantastique | orbe, élément, magie, vie, soin | résurrection, ressusciter, revive, resurrect, pouls, battement de cœur, pulse, heartbeat
+orb-light | Lumière | médiéval-fantastique | orbe, élément, magie, lumière, étoile, sacré, étincelle
+orb-lightning | Foudre | médiéval-fantastique | orbe, élément, magie, foudre, énergie
+orb-mind | Esprit | médiéval-fantastique | orbe, élément, magie, esprit | spirale, hypnose, hypnosis, spiral
+orb-nature | Nature | médiéval-fantastique | orbe, élément, magie, nature, feuille, plante, pousse
+orb-poison | Poison, acide | médiéval-fantastique | orbe, élément, magie, poison
+orb-sound | Son | médiéval-fantastique | orbe, élément, magie, son | onde, wave
+orb-time | Temps | médiéval-fantastique | orbe, élément, magie, temps
+orb-water | Eau | médiéval-fantastique | orbe, élément, magie, eau, vague
+
+# dice
+coin-flip | Pile ou face | tous | hasard, argent, jeu | lancer une pièce, tirer au sort, heads or tails, toss
+dice-fate | Dés plus et moins | tous | dé, hasard, jeu | plus, moins, signe, minus
+dice-percent | Dé à 100 faces | tous | dé, hasard, jeu | d100, cent, pourcentage, pourcent, probabilité, percentage, probability, chances, chances de réussite
+dice-pool | Réserve de dés | tous | dé, hasard, jeu | poignée, plusieurs, groupe, handful, pool
+die-arrow-down | Désavantage | tous | dé, hasard, baisse | désavantage, disadvantage, pire jet
+die-arrow-up | Avantage | tous | dé, hasard, hausse | avantage, advantage, meilleur jet
+die-check | Réussite | tous | dé, hasard, réussite, valider
+die-crown | Réussite critique | tous | dé, hasard, réussite, critique, couronne | 20 naturel, nat 20
+die-d10 | Dé à 10 faces | tous | dé, hasard, jeu | d10, dix faces, ten
+die-d12 | Dé à 12 faces | tous | dé, hasard, jeu | d12, douze faces, dodécaèdre, twelve
+die-d20 | Dé à 20 faces | tous | dé, hasard, jeu | d20, vingt faces, twenty, jet de sauvegarde, test, saving throw, skill check, 20 naturel, nat 20
+die-d4 | Dé à 4 faces | tous | dé, hasard, jeu | d4, quatre faces, tétraèdre, four
+die-d8 | Dé à 8 faces | tous | dé, hasard, jeu | d8, huit faces, octaèdre, eight
+die-minus | Malus, dé en moins | tous | dé, hasard, baisse, retirer | modificateur, modifier
+die-plus | Bonus, dé en plus | tous | dé, hasard, hausse, ajouter | modificateur, modifier
+die-question-mark | Jet caché | tous | dé, hasard, inconnu, secret | jet secret, hidden roll
+die-rotate | Relance | tous | dé, hasard | relancer, recommencer, refaire, reroll, retry, redo
+die-skull | Échec critique | tous | dé, hasard, échec, critique, crâne, mort | fumble, maladresse, 1 naturel, nat 1
+die-x | Échec | tous | dé, hasard, échec, croix
+
+# races
+race-alien | Extraterrestre | science-fiction | race, personnage, tête, extraterrestre, espace
+race-angel | Ange | médiéval-fantastique | race, personnage, tête, ange, ailes, sacré | auréole, halo
+race-bear | Peuple ours | médiéval-fantastique | race, personnage, tête, homme-bête | ours
+race-bird | Peuple oiseau | médiéval-fantastique | race, personnage, tête, oiseau, homme-bête | aigle, bec, eagle, beak, birdfolk
+race-bull | Minotaure, peuple taureau | médiéval-fantastique | race, personnage, tête, taureau, cornes, homme-bête | minotaur
+race-cactus | Peuple cactus | médiéval-fantastique | race, personnage, tête, plante, désert
+race-cat | Peuple chat | médiéval-fantastique | race, personnage, tête, chat, homme-bête | catfolk
+race-deer | Peuple cerf | médiéval-fantastique | race, personnage, tête, cerf, homme-bête, druide | ramure, bois de cerf
+race-devil | Démon à cornes | médiéval-fantastique | race, personnage, tête, démon, cornes | diablotin, queue, imp, tail
+race-dinosaur | Peuple dinosaure, homme-lézard | médiéval-fantastique | race, personnage, tête, dinosaure, reptile, dragon, homme-bête | saurien, lizardfolk
+race-fairy | Fée | médiéval-fantastique | race, personnage, tête, fée, ailes | lutin, sprite, papillon, butterfly
+race-flame | Peuple de feu, génie | médiéval-fantastique | race, personnage, tête, feu, élément | djinn, genie
+race-fox | Peuple renard | médiéval-fantastique | race, personnage, tête, homme-bête | renard, queue, tail, ruse, rusé, cunning, sly
+race-frog | Peuple grenouille | médiéval-fantastique | race, personnage, tête, grenouille, homme-bête | frogfolk
+race-gnome | Gnome | médiéval-fantastique | race, personnage, tête, nain, barbe | lutin, bonnet pointu
+race-goat | Peuple bouc, faune | médiéval-fantastique | race, personnage, tête, chèvre, cornes, homme-bête | satyre, satyr, faun
+race-insect | Peuple insecte | science-fiction | race, personnage, tête, insecte, homme-bête | antennes, mante, mouche, antenna
+race-mushroom | Peuple champignon | médiéval-fantastique | race, personnage, tête, champignon, plante
+race-owl | Peuple chouette | médiéval-fantastique | race, personnage, tête, chouette, oiseau, homme-bête
+race-pumpkin | Peuple citrouille, épouvantail | médiéval-fantastique, horreur | race, personnage, tête, halloween | courge, scarecrow
+race-rabbit | Peuple lapin | médiéval-fantastique | race, personnage, tête, homme-bête | lapin, lièvre, bunny, hare, rabbitfolk
+race-robot | Robot, androïde | science-fiction, cyberpunk | race, personnage, tête, robot
+race-skeleton | Mort-vivant | médiéval-fantastique, horreur | race, personnage, tête, mort-vivant, crâne, mort, os | squelette, zombie
+race-squid | Peuple pieuvre, monstre des profondeurs | horreur | race, personnage, tête, pieuvre, tentacule, mer, créature | créature marine, animal marin, sea creature
+race-tv | Tête de télé | science-fiction, cyberpunk | race, personnage, tête, robot | télévision, écran, television, screen, monitor
+race-vampire | Vampire | médiéval-fantastique, horreur | race, personnage, tête, vampire, mort-vivant, sang | cape
+
+# classes
+class-aristocrat | Aristocrate | enquête, steampunk | classe, personnage, noblesse, chapeau | monocle, moustache, haut-de-forme, riche, bourgeois, gentleman, rich, top hat
+class-astronaut | Astronaute | science-fiction | classe, personnage, métier, espace, casque | cosmonaute, scaphandre, combinaison spatiale, spacesuit, space suit
+class-barbarian | Barbare | médiéval-fantastique | classe, personnage, guerrier, colère, cornes, casque, barbe | berserker, viking
+class-bard | Barde | médiéval-fantastique | classe, personnage, musicien, musique, chapeau | plume, feather
+class-builder | Bâtisseur | tous | classe, personnage, métier, construction, artisan, casque | maçon, ingénieur, engineer, hard hat
+class-butler | Majordome | enquête | classe, personnage, métier, serviteur | maître d'hôtel, nœud papillon, bow tie, waiter, serveur
+class-chef | Cuisinier | tous | classe, personnage, métier, cuisine, nourriture | toque
+class-clown | Clown | horreur | classe, personnage, cirque, joie | nez rouge
+class-cyborg | Cyborg | science-fiction, cyberpunk | classe, personnage, robot | cybernétique, implant, prothèse, cybernetic, prosthesis, augmented
+class-detective | Détective | enquête | classe, personnage, métier, enquête, indice, police, chercher, chapeau | inspecteur, inspector, sleuth
+class-druid | Druide | médiéval-fantastique | classe, personnage, druide, nature, forêt, cornes, cerf
+class-gladiator | Gladiateur | médiéval-fantastique | classe, personnage, guerrier, antiquité, casque | arène, spartiate, centurion, arena, spartan
+class-gunslinger | Pistolero | western | classe, personnage, arme à feu, bandit, chapeau | chasseur de primes, foulard, desperado, bounty hunter
+class-jester | Bouffon | médiéval-fantastique | classe, personnage, cirque, joie | fou, fou du roi, farceur, grelots, joker, fool, trickster
+class-king | Roi | médiéval-fantastique | classe, personnage, roi, noblesse, couronne
+class-knight | Chevalier | médiéval-fantastique | classe, personnage, chevalier, guerrier, casque, armure, noblesse
+class-luchador | Lutteur masqué | super-héros | classe, personnage, masque, combat | catcheur, catch, wrestler, wrestling
+class-miner | Mineur | western | classe, personnage, métier, mine, casque | lampe frontale, headlamp
+class-netrunner | Hacker | science-fiction, cyberpunk | classe, personnage, informatique, discrétion | capuche, hood, pirate informatique
+class-ninja | Ninja | tous | classe, personnage, ninja, discrétion, japon | bandeau, cagoule
+class-nurse | Infirmier, infirmière | tous | classe, personnage, métier, soigneur, soin | hôpital, hospital
+class-officer | Officier, capitaine, pilote | science-fiction | classe, personnage, métier, militaire, chef, police | casquette, pilot, cap, général, lieutenant, general
+class-operator | Opérateur radio | science-fiction, cyberpunk | classe, personnage, métier, radio | casque audio, micro, standard, assistance, headset, headphones, microphone, support
+class-pharaoh | Pharaon | tous | classe, personnage, égypte, roi, antiquité
+class-pirate | Pirate | pirates | classe, personnage, pirate, marin | cache-œil, bandeau, borgne, eyepatch, bandana
+class-queen | Reine | médiéval-fantastique | classe, personnage, reine, noblesse, couronne | princesse, princess
+class-samurai | Samouraï | médiéval-fantastique | classe, personnage, samouraï, guerrier, japon, casque
+class-scholar | Érudit, universitaire | enquête | classe, personnage, métier, savoir, école | érudit, diplômé, graduate, graduation, sage
+class-scientist | Scientifique | horreur, science-fiction, steampunk | classe, personnage, métier, scientifique, alchimie, folie | savant fou, inventeur, lunettes, mad scientist, inventor, glasses, artificier, artificer
+class-spy | Espion | enquête | classe, personnage, métier, espion, secret, discrétion, chapeau | agent secret, incognito, undercover
+class-viking | Viking | médiéval-fantastique | classe, personnage, viking, guerrier, cornes, casque, barbe | barbare, barbarian
+class-witch | Sorcière | médiéval-fantastique, horreur | classe, personnage, sorcière, mage, magie, chapeau, halloween | chapeau pointu, pointed hat
+class-wizard | Magicien | médiéval-fantastique | classe, personnage, mage, magie, chapeau | enchanteur, chapeau pointu, pointed hat
+
+# roles
+user-round-anchor | Marin | pirates | rôle, personnage, métier, marin, ancre, mer
+user-round-bolt | Électricien, mage de foudre | super-héros | rôle, personnage, métier, foudre, mage | pouvoir, super-pouvoir, superpower
+user-round-book | Érudit, bibliothécaire | tous | rôle, personnage, métier, livre, savoir, école | scholar, librarian
+user-round-die | Joueur, maître du jeu | tous | rôle, personnage, joueur, dé, jeu
+user-round-droplet | Donneur de sang, mage d'eau | tous | rôle, personnage, goutte, sang, eau, mage
+user-round-eye | Voyant, témoin, espion | enquête | rôle, personnage, œil, divination, espion, perception | witness, observateur, observer
+user-round-fish | Pêcheur | tous | rôle, personnage, métier, poisson, pêche | poissonnier, fishmonger
+user-round-flag | Chef de faction, capitaine | tous | rôle, personnage, drapeau, chef, guilde
+user-round-flame | Pyromane, mage de feu | super-héros | rôle, personnage, feu, mage | pompier, pyromancien, arsonist, firefighter
+user-round-flask | Alchimiste, chimiste | médiéval-fantastique | rôle, personnage, métier, alchimie, potion, scientifique
+user-round-ghost | Médium, possédé | horreur | rôle, personnage, fantôme, mort | exorciste, medium, exorcist
+user-round-gun | Hors-la-loi, garde armé | western, enquête | rôle, personnage, arme à feu, bandit, garde, police, tir | tueur, killer, gunman
+user-round-heart | Allié, amoureux | tous | rôle, personnage, cœur, ami, amour | conjoint, mari, époux, partner
+user-round-hourglass | Voyageur du temps, en attente | tous | rôle, personnage, temps | traveler, voyage dans le temps, time travel
+user-round-house | Habitant, noble local | tous | rôle, personnage, maison | villageois, citoyen, voisin, villager, citizen, résident, resident
+user-round-leaf | Herboriste, druide | médiéval-fantastique | rôle, personnage, métier, feuille, nature, plante, druide | herboristerie, cueillette, herbalism, rôdeur, ranger
+user-round-lock | Prisonnier, personnage verrouillé | tous | rôle, personnage, verrouillé, prisonnier | libérer, sauver, sauvetage, rescue
+user-round-mic | Chanteur, présentateur | tous | rôle, personnage, métier, chant, parler | micro, comédien, animateur, microphone, host, presenter, représentation, spectacle, performance
+user-round-moon | Veilleur de nuit, lycanthrope | médiéval-fantastique, horreur | rôle, personnage, lune, nuit, loup, garde, métamorphose, dormir, repos | absent, afk, away
+user-round-mug | Aubergiste | médiéval-fantastique | rôle, personnage, métier, chope, taverne, boisson | tavernier, barman, serveur, innkeeper, bartender, buveur, ivrogne, drinker
+user-round-note | Musicien, barde | tous | rôle, personnage, métier, musique, musicien
+user-round-scissors | Coiffeur, tailleur | tous | rôle, personnage, métier | ciseaux, couturier, barbier, barber, tailor, hairdresser
+user-round-sparkle | Lanceur de sorts, élu | médiéval-fantastique | rôle, personnage, étincelle, magie, mage | chosen one
+user-round-sprout | Fermier, jardinier | tous | rôle, personnage, métier, pousse, fermier, nature, plante | gardener, jardinier
+user-round-sword | Mercenaire, garde | médiéval-fantastique | rôle, personnage, métier, épée, guerrier, garde | aventurier, aventurière, adventurer, mercenary
+user-round-wrench | Mécanicien, artisan | post-apocalyptique | rôle, personnage, métier, outil, mécanique, artisan, bricolage | clé à molette, plombier, plumber, artificier, artificer
+
+# skills
+eye-moon | Vision nocturne | tous | compétence, œil, lune, nuit, perception | voir dans le noir, infravision, darkvision, night vision
+eye-rays | Perception | super-héros | compétence, œil, perception, lumière
+eye-star | Sixième sens | horreur | compétence, œil, étoile, divination, perception, magie | intuition, sixth sense, insight
+glasses-mustache | Fausse moustache, déguisement | enquête, super-héros | compétence, masque, discrétion | se déguiser, lunettes, moustache, disguise, identité secrète, secret identity
+head-bolt | Puissance mentale | super-héros | compétence, tête, foudre, esprit, force | télépathie, télékinésie, psi, telepathy, telekinesis, idée, idea, brainstorm
+head-book | Savoir | tous | compétence, tête, livre, savoir, intelligence | histoire, history, érudit
+head-exclamation-point | Alerte, idée soudaine | tous | compétence, tête, alerte | eureka, idea, intuition
+head-eye | Vision intérieure | médiéval-fantastique | compétence, tête, œil, divination, esprit, perception | troisième œil, third eye, clairvoyance, intuition, insight
+head-flame | Colère | tous | compétence, tête, feu, colère, émotion
+head-gear | Ingénierie | steampunk | compétence, tête, mécanique, intelligence | logique, logic
+head-heart | Empathie | tous | compétence, tête, cœur, émotion, amour | psychologie, empathy, psychology, charme, charm
+head-hourglass | Patience | tous | compétence, tête, temps | patient, patience
+head-key | Déduction | enquête | compétence, tête, clé, enquête, indice, intelligence, secret | solution, logique, deduction, logic
+head-leaf | Connaissance de la nature | médiéval-fantastique | compétence, tête, feuille, nature, savoir | écologie, ecology, herboristerie, cueillette, herbalism
+head-lock | Esprit fermé, secret | enquête | compétence, tête, verrouillé, secret, esprit | oubli, amnésie, amnesia
+head-moon | Rêve | tous | compétence, tête, lune, dormir, nuit | rêver, songe, dream
+head-note | Musique | tous | compétence, tête, musique, musicien
+head-question-mark | Énigme | enquête | compétence, tête, inconnu, énigme, confusion | doute, doubt
+head-sparkle | Inspiration | tous | compétence, tête, étincelle | idée, créativité, imagination, idea, creativity, intuition, insight
+head-spiral | Folie, hypnose | horreur | compétence, tête, spirale, folie, hypnose, confusion
+head-sprout | Apprentissage | tous | compétence, tête, pousse, savoir
+head-star | Talent | tous | compétence, tête, étoile, talent | génie, genius
+head-target | Concentration | tous | compétence, tête, cible | se concentrer, focus
+horseshoe | Fer à cheval, équitation | western | compétence, cheval, chance | fer à cheval, porte-bonheur, maréchal-ferrant, lucky charm
+lock-picked | Crochetage | médiéval-fantastique, enquête | compétence, crochetage, ouvrir, voleur | cadenas, padlock
+lock-terminal-open | Piratage | cyberpunk | compétence, informatique, ouvrir | cadenas, padlock
+lungs | Poumons, endurance | tous | compétence, endurance, air | poumon, respiration, respirer, breath, breathing
+lyre | Lyre, musique | médiéval-fantastique | compétence, instrument, musique, antiquité | représentation, spectacle, performance, barde, bard
+paw-claws | Pistage | médiéval-fantastique | compétence, patte, griffes, pistage, indice, animal, chasse, survie
+paw-heart | Dressage | médiéval-fantastique | compétence, patte, cœur, familier, animal | soins aux animaux, animal handling
+person-archer | Tir | médiéval-fantastique | compétence, action, arc, tir, flèche, chasse
+person-balancing | Acrobatie | tous | compétence, action, équilibre | acrobate, funambule, acrobatics, tightrope
+person-campfire | Feu de camp | médiéval-fantastique, western, post-apocalyptique | compétence, action, campement, feu, repos, survie | se réchauffer, warm up, assis, s'asseoir, sit, sitting
+person-cape | Héroïsme, super-pouvoir | super-héros | compétence, action | voler, courage, hero, identité secrète, secret identity, cloak
+person-climbing | Escalade | tous | compétence, action, grimper, montagne | varappe, falaise, athlétisme, cliff, athletics
+person-digging | Creuser | tous | compétence, action, outil, survie | pelle, fouiller, déterrer, dig, shovel, excavate
+person-exit | Fuir, sortir | tous | compétence, action, partir, porte
+person-fencing | Escrime | pirates | compétence, action, épée, combat, duel | escrimeur, fencer
+person-fishing | Pêche | tous | compétence, action, pêche, survie | canne à pêche, fishing rod
+person-flag | Porte-drapeau | tous | compétence, action, drapeau, territoire
+person-hammer | Forge | médiéval-fantastique | compétence, action, marteau, forge, artisan
+person-hiking | Voyage | tous | compétence, action, voyage | randonneur, marcher, marche, bâton, walk, déplacement, mouvement, movement
+person-jumping | Saut | tous | compétence, action | sauter, bondir, athlétisme, jump, leap
+person-kicking | Combat à mains nues | tous | compétence, action, combat | coup de pied, arts martiaux, karaté, moine, kick, martial arts, monk, unarmed
+person-kneeling | S'agenouiller | médiéval-fantastique | compétence, action, sacré | genou, se soumettre, serment, adoubement, kneel, oath
+person-ladder | Grimper à l'échelle | tous | compétence, action, grimper
+person-lifting | Force | tous | compétence, action, force | haltère, soulever, porter, athlétisme, lift, weight, haltérophilie, musculation, weightlifting
+person-meditating | Volonté | tous | compétence, action, repos, esprit | méditation, méditer, sagesse, zen, yoga, moine, will, wisdom, meditate, monk, assis, s'asseoir, sit, sitting
+person-painting | Peindre, dessiner | tous | compétence, action | peintre, peinture, dessin, artiste, chevalet, art, artist, paint, draw, easel, tableau, painting
+person-parachute | Sauter en parachute | tous | compétence, action, chute | parachutiste, saut
+person-pickaxe | Miner | western | compétence, action, mine, outil
+person-pushing | Pousser | tous | compétence, action, roche | bloc, block, push
+person-rowing | Ramer | pirates | compétence, action, bateau, eau | rame, pagaie, canoë, paddle, canoe, row, barque
+person-shield | Parade | médiéval-fantastique | compétence, action, bouclier, parade, protection
+person-skiing | Skier | tous | compétence, action, glace, montagne | ski, skieur
+person-sleeping | Dormir | tous | compétence, action, dormir, repos
+person-surrendering | Se rendre | tous | compétence, action | reddition, mains en l'air, capituler, abandonner, surrender, hands up, give up
+person-telescope | Guetter | pirates | compétence, action, perception | longue-vue, télescope, guetteur, éclaireur, astronome, spyglass, scout, lookout, astronomie, observer les étoiles, stargazing, astronomer
+person-throwing | Lancer | tous | compétence, action, lancer | balle, ball
+person-trumpet | Sonner l'alerte | médiéval-fantastique | compétence, action, alerte, instrument, musique | trompette, héraut, annoncer, herald, fanfare, clairon, bugle
+person-wheelbarrow | Pousser une brouette | tous | compétence, action, fermier, construction | transporter, carry
+persons-dueling | Duel | médiéval-fantastique | compétence, action, duel, combat, épée
+persons-talking | Dialogue, négociation | tous | compétence, action, parler, persuasion, ami
+quill-inkwell | Plume et encrier, écriture | médiéval-fantastique | compétence, écrire | plume, encre, encrier, scribe, poète, calligraphie, ink, poet, feather
+search-eye | Enquête | enquête | compétence, chercher, œil, enquête, indice, perception | détective, detective
+speech-crown | Commandement | tous | compétence, parler, meneur, couronne | ordre, ordonner, order
+speech-horns | Tentation | horreur | compétence, parler, démon, cornes, persuasion, charme | tenter, pacte, tromperie, temptation, pact, supercherie, deception
+speech-skull | Intimidation | tous | compétence, parler, intimidation, crâne, mort | insulte, threat
+target-arrow | Précision | tous | compétence, cible, flèche, arc, tir
+war-banner | Bannière, tactique | médiéval-fantastique | compétence, drapeau, combat, militaire, cœur | stratégie, strategy, tactics
+
+# stats
+biceps-arrow-down | Force en baisse | tous | caractéristique, force, baisse, faiblesse
+biceps-arrow-up | Force en hausse | tous | caractéristique, force, hausse
+droplet-arrow-down | Mana en baisse | tous | caractéristique, mana, goutte, baisse
+droplet-arrow-up | Mana en hausse | tous | caractéristique, mana, goutte, hausse
+eye-arrow-down | Perception en baisse | tous | caractéristique, perception, œil, baisse | aveuglé, aveugle, cécité, blind, blinded, aveuglement, blindness
+eye-arrow-up | Perception en hausse | tous | caractéristique, perception, œil, hausse
+head-arrow-down | Intelligence en baisse | tous | caractéristique, intelligence, esprit, tête, baisse
+head-arrow-up | Intelligence en hausse | tous | caractéristique, intelligence, esprit, tête, hausse
+heart-arrow-down | Vie en baisse | tous | caractéristique, points de vie, cœur, baisse, blessure
+heart-arrow-up | Vie en hausse | tous | caractéristique, points de vie, cœur, hausse, soin
+heart-half | Moitié des points de vie | tous | caractéristique, points de vie, cœur | demi, half
+heart-shield | Points de vie temporaires | tous | caractéristique, points de vie, cœur, bouclier, protection | temporary
+shield-arrow-down | Armure en baisse | tous | caractéristique, armure, bouclier, baisse
+shield-arrow-up | Armure en hausse | tous | caractéristique, armure, bouclier, hausse
+star-arrow-down | Expérience perdue | tous | caractéristique, expérience, étoile, baisse | réputation, renommée, reputation, fame
+star-arrow-up | Expérience gagnée | tous | caractéristique, expérience, étoile, hausse | réputation, renommée, reputation, fame, montée de niveau, level up
+trophy-check | Succès obtenu | tous | trophée, réussite, valider
+trophy-lock | Succès verrouillé | tous | trophée, verrouillé
+trophy-plus | Nouveau succès | tous | trophée, ajouter
+trophy-star | Succès rare | tous | trophée, étoile, rare | réputation, renommée, reputation, fame
+user-round-arrow-down | Niveau perdu | tous | caractéristique, niveau, personnage, baisse | niveau inférieur, perdre un niveau, level down
+user-round-arrow-up | Niveau gagné | tous | caractéristique, niveau, personnage, hausse | niveau supérieur, monter de niveau, level up, promotion
+zap-arrow-down | Vitesse en baisse | tous | caractéristique, vitesse, énergie, foudre, baisse, lenteur
+zap-arrow-up | Vitesse en hausse | tous | caractéristique, vitesse, énergie, foudre, hausse
+
+# conditions
+face-asleep | Endormi | tous | état, visage, dormir
+face-bleeding | Saignement | horreur | état, visage, sang, goutte, blessure
+face-blessed | Béni | médiéval-fantastique | état, visage, sacré, ange | auréole, halo
+face-burning | En feu | tous | état, visage, feu
+face-charmed | Charmé | médiéval-fantastique | état, visage, charme, amour, cœur, émotion
+face-confused | Confus | tous | état, visage, confusion, inconnu, émotion
+face-crying | Triste | tous | état, visage, émotion, tristesse
+face-drunk | Ivre | tous | état, visage, ivresse, alcool, chope
+face-enlarged | Agrandi | médiéval-fantastique | état, visage, agrandir
+face-enraged | Enragé | tous | état, visage, émotion, colère
+face-exhausted | Épuisement | tous | état, visage, fatigue, goutte
+face-frightened | Effrayé | horreur | état, visage, émotion, peur
+face-frozen | Gelé | tous | état, visage, glace
+face-hasted | Accéléré | tous | état, visage, vitesse
+face-hidden | À couvert | tous | état, visage, discrétion, mur | abri, cover
+face-infected | Infecté | horreur, post-apocalyptique | état, visage, maladie | microbe, zombie
+face-inspired | Inspiré | tous | état, visage, étincelle, joie | inspiration, idée, idea
+face-invisible | Invisible | tous | état, visage, invisible, discrétion
+face-mad | Folie | horreur | état, visage, folie
+face-marked | Marqué, ciblé | tous | état, visage, cible
+face-mutated | Muté | science-fiction, post-apocalyptique, super-héros | état, visage, mutation, radiation | trois yeux, three eyes
+face-petrified | Pétrifié | médiéval-fantastique | état, visage, roche | pétrification, statue, petrify, turned to stone, moai
+face-poisoned | Empoisonné | tous | état, visage, poison, potion | nausée, nausea, sick
+face-possessed | Possédé | horreur | état, visage, démon, cornes | possession, exorcisme, exorcism, diablotin, imp
+face-restrained | Entravé | tous | état, visage, paralysie, verrouillé, prisonnier | agrippé, empoigné, grappled
+face-shielded | Protégé | tous | état, visage, bouclier, protection
+face-shocked | Électrocuté | tous | état, visage, foudre
+face-shrunk | Rétréci | médiéval-fantastique | état, visage, rétrécir
+face-silenced | Réduit au silence | tous | état, visage, silence | bouche cousue
+face-slowed | Ralenti | tous | état, visage, lenteur, temps
+face-starstruck | Émerveillé | tous | état, visage, émotion, surprise, étoile, joie | fan
+face-strengthened | Renforcé | tous | état, visage, force, hausse
+face-stunned | Étourdi | tous | état, visage, étourdi | neutralisé, incapacitated, nausée, mal de tête, nausea, headache
+face-sweating | Stressé | tous | état, visage, émotion, stress, peur, goutte
+face-taunting | Provocateur | tous | état, visage, émotion, provocation, joie | moqueur, langue
+face-unconscious | Inconscient | tous | état, visage, inconscient, mort
+face-weakened | Affaibli | tous | état, visage, faiblesse, baisse
+face-wounded | Blessé | tous | état, visage, blessure | pansement, bandage
+person-slipping | À terre | tous | état, action, chute | prone
+
+# magic
+hand-bolt | Main de foudre | médiéval-fantastique | main, sort, magie, foudre, énergie
+hand-cloud | Appel des nuages | médiéval-fantastique | main, sort, magie, nuage, pluie | météo, weather
+hand-die | Main du destin | médiéval-fantastique | main, sort, magie, dé, hasard, chance | destin, fate, destiny
+hand-droplet | Main d'eau, soin | médiéval-fantastique | main, sort, magie, goutte, eau, soin
+hand-eye | Main de vision | médiéval-fantastique | main, sort, magie, œil, divination, perception | intuition, insight
+hand-flame | Main de feu | médiéval-fantastique | main, sort, magie, feu
+hand-gem | Offrir une gemme | médiéval-fantastique | main, gemme, donner, trésor | payer, pay, soudoyer, corrompre, pot-de-vin, bribe, escamotage, pickpocket, sleight of hand
+hand-hourglass | Main du temps | médiéval-fantastique | main, sort, magie, temps
+hand-key | Donner la clé | tous | main, clé, donner
+hand-leaf | Main de la nature | médiéval-fantastique | main, sort, magie, feuille, nature, druide, plante | herboriste, herboristerie, cueillette, herbalism
+hand-moon | Main de la nuit | médiéval-fantastique | main, sort, magie, lune, nuit, ténèbres
+hand-note | Main du barde | médiéval-fantastique | main, sort, magie, musique, musicien
+hand-sparkle | Main de mage | médiéval-fantastique | main, sort, magie, étincelle, mage
+hand-spiral | Main du chaos | médiéval-fantastique | main, sort, magie, spirale, chaos
+hand-sprout | Croissance | médiéval-fantastique | main, sort, magie, pousse, nature, plante, druide
+hand-star | Bénédiction | médiéval-fantastique | main, sort, magie, étoile, sacré | récompense, reward
+hand-sun | Main de lumière | médiéval-fantastique | main, sort, magie, soleil, lumière, sacré | espoir, hope, météo, weather
+hand-wind | Main du vent | médiéval-fantastique | main, sort, magie, air | météo, weather
+spell-apple | Festin | médiéval-fantastique | sort, magie, nourriture | pomme, apple, feast
+spell-arrow-up | Lévitation | médiéval-fantastique | sort, magie, lévitation, hausse
+spell-barrier | Barrière | médiéval-fantastique | sort, magie, protection | champ de force, dôme, force field, dome
+spell-book | Savoir | médiéval-fantastique | sort, magie, livre, savoir | spellbook
+spell-crown | Domination | médiéval-fantastique | sort, magie, couronne, meneur | contrôler, dominer, contrôle mental, control, mind control
+spell-curse | Malédiction | médiéval-fantastique, horreur | sort, magie, malédiction, mort, crâne
+spell-door | Porte dimensionnelle | médiéval-fantastique | sort, magie, porte, portail, téléportation | dimension
+spell-enchanting | Enchantement d'arme | médiéval-fantastique | sort, magie, enchantement, épée
+spell-exclamation-point | Avertissement | médiéval-fantastique | sort, magie, alerte
+spell-fire | Feu | médiéval-fantastique | sort, magie, feu | boule de feu, fireball, feu de camp, foyer, campfire
+spell-growth | Croissance | médiéval-fantastique | sort, magie, pousse, nature, plante
+spell-healing | Soin | médiéval-fantastique | sort, magie, soin, sacré, cœur, amour
+spell-house | Abri | médiéval-fantastique | sort, magie, maison, abri, protection
+spell-ice | Glace | médiéval-fantastique | sort, magie, glace
+spell-light | Lumière | médiéval-fantastique | sort, magie, lumière, sacré, étincelle | espoir, hope
+spell-lightning | Foudre | médiéval-fantastique | sort, magie, foudre
+spell-lock | Verrou magique | médiéval-fantastique | sort, magie, verrouillé
+spell-map-pin | Localisation | médiéval-fantastique | sort, magie, repère, chercher | destination
+spell-meteor | Météore | médiéval-fantastique | sort, magie, feu, roche, espace | météorite, comète, boule de feu, fireball
+spell-moon | Nuit | médiéval-fantastique | sort, magie, lune, nuit, ténèbres
+spell-necromancy | Nécromancie | médiéval-fantastique, horreur | sort, magie, nécromancie, mort-vivant, mort, crâne, main
+spell-polymorph | Métamorphose | médiéval-fantastique | sort, magie, métamorphose, patte, animal
+spell-protection | Protection | médiéval-fantastique | sort, magie, protection, bouclier
+spell-question-mark | Divination | médiéval-fantastique | sort, magie, inconnu, divination
+spell-scrying | Clairvoyance | médiéval-fantastique | sort, magie, divination, œil, perception
+spell-sleep | Sommeil | médiéval-fantastique | sort, magie, dormir
+spell-song | Chant | médiéval-fantastique | sort, magie, musique, chant
+spell-spirit | Esprit | médiéval-fantastique, horreur | sort, magie, fantôme, mort | apparition, apparaître, appear
+spell-star | Vœu | médiéval-fantastique | sort, magie, étoile | souhait, wish
+spell-summoning | Invocation | médiéval-fantastique | sort, magie, invocation | pentacle, apparition, apparaître, appear
+spell-sun | Jour | médiéval-fantastique | sort, magie, soleil, jour, lumière
+spell-swarm | Nuée | horreur | sort, magie, insecte | essaim, horde
+spell-teleportation | Téléportation | médiéval-fantastique, science-fiction | sort, magie, téléportation, portail | apparition, apparaître, appear
+spell-time | Temps | médiéval-fantastique | sort, magie, temps | voyage dans le temps, time travel
+spell-unlocking | Ouverture | médiéval-fantastique | sort, magie, ouvrir, clé, crochetage
+spell-water | Eau | médiéval-fantastique | sort, magie, eau, goutte
+spell-wind | Vent | médiéval-fantastique | sort, magie, air
+spell-x | Contresort | médiéval-fantastique | sort, magie, croix | contre-sort, dissiper, dissipation, counterspell, dispel
+
+# weapons
+armor | Cuirasse | médiéval-fantastique | armure, protection, chevalier | plastron, breastplate, torse
+arrow-fletched | Flèche empennée | médiéval-fantastique | arme, flèche, arc, munitions | perforant, piercing
+barbed-wire | Barbelés | western, post-apocalyptique | piège, protection, métal | fil de fer barbelé, clôture, fence, frontière, tranchée, border, trench
+battle-axe | Hache de guerre | médiéval-fantastique | arme, hache, guerrier | tranchant, slashing, barbare, barbarian
+bloody-knife | Couteau ensanglanté | horreur, enquête | arme, couteau, sang, mort, indice | meurtre, assassinat, trahison, trahir, murder, betrayal
+blunderbuss | Tromblon | pirates, steampunk | arme, arme à feu, tir, pirate | espingole
+brass-knuckles | Poing américain | enquête | arme, combat | coup de poing, punch
+bullets | Munitions | tous | munitions, arme à feu
+cannon | Canon | médiéval-fantastique, pirates | arme, explosif, siège, pirate | boulet, artillerie, artillery
+catapult | Catapulte | médiéval-fantastique | arme, siège, lancer | trébuchet, trebuchet
+chainsaw | Tronçonneuse | horreur, post-apocalyptique | arme, outil, bois | scie, saw, bûcheron, lumberjack
+cleaver | Hachoir | horreur | arme, couteau, cuisine | boucher, butcher
+crossbow | Arbalète | médiéval-fantastique | arme, arc, tir, flèche | carreau
+dagger | Dague | médiéval-fantastique | arme, couteau, voleur, épée | épée courte, dague empoisonnée, short sword
+detonator | Détonateur | western | explosif, foudre | bouton, button
+dynamite | Dynamite | western | arme, explosif | mèche, tnt, fuse
+energy-sword | Épée à énergie | science-fiction, cyberpunk | arme, épée, laser, foudre, énergie | sabre laser, épée laser
+flail | Fléau d'armes | médiéval-fantastique | arme, marteau | chaîne, boulet, pointes, chain, spikes, contondant, bludgeoning
+flintlock | Pistolet à silex | pirates, steampunk | arme, arme à feu, tir, pirate | mousquet, musket
+folding-fan | Éventail | médiéval-fantastique | arme, japon, air | geisha
+gauntlet | Gantelet | médiéval-fantastique | gant, armure, chevalier | main
+great-helm | Heaume | médiéval-fantastique | casque, armure, chevalier | croisade
+grenade | Grenade | science-fiction, post-apocalyptique | arme, explosif, lancer, militaire
+halberd | Hallebarde | médiéval-fantastique | arme, hache, lance
+katana | Katana | tous | arme, épée, japon, samouraï | sabre, saber
+kunai | Kunai | tous | arme, couteau, lancer, japon, ninja
+morning-star | Étoile du matin | médiéval-fantastique | arme, marteau | masse d'armes, pointes, spikes, contondant, bludgeoning
+nunchucks | Nunchaku | tous | arme, combat, japon | arts martiaux, nunchaku, martial arts
+pistol | Pistolet | science-fiction, enquête, post-apocalyptique, cyberpunk | arme, arme à feu, tir
+ray-gun | Pistolet à rayons | science-fiction | arme, arme à feu, tir, laser, foudre
+revolver | Revolver | western, enquête | arme, arme à feu, tir | six-coups, barillet, six-shooter
+scimitar | Cimeterre, sabre d'abordage | médiéval-fantastique, pirates | arme, épée, pirate | sabre, cutlass, saber, tranchant, slashing
+scythe | Faux | médiéval-fantastique, horreur | arme, mort, fermier | faucheuse, moisson, reaper, faucille, sickle
+shotgun | Fusil à pompe | horreur, western, post-apocalyptique | arme, arme à feu, tir, chasse
+shuriken | Shuriken | tous | arme, lancer, japon, ninja | étoile de ninja, throwing star
+spear | Lance | médiéval-fantastique | arme, lance | javelot, javelin, perforant, piercing, lancier
+sword-arrow-down | Attaque réduite | médiéval-fantastique | arme, épée, baisse, faiblesse
+sword-arrow-up | Épée améliorée, bonus d'attaque | médiéval-fantastique | arme, épée, hausse
+sword-bolt | Lame de foudre | médiéval-fantastique | arme, épée, foudre, enchantement
+sword-droplet | Lame empoisonnée ou sanglante | médiéval-fantastique | arme, épée, goutte, sang, poison, enchantement
+sword-flame | Lame de feu | médiéval-fantastique | arme, épée, feu, enchantement
+sword-heart | Lame vampirique | médiéval-fantastique | arme, épée, cœur, vie, sang, enchantement | drain, vampire
+sword-leaf | Lame de la nature | médiéval-fantastique | arme, épée, feuille, nature, enchantement, elfe
+sword-plus | Épée +1, arme à prendre | médiéval-fantastique | arme, épée, ajouter, hausse
+sword-sparkle | Lame magique | médiéval-fantastique | arme, épée, étincelle, magie, enchantement
+trident | Trident | médiéval-fantastique | arme, lance, mer | fourche, fork, poséidon, neptune
+warhammer | Marteau de guerre | médiéval-fantastique | arme, marteau, guerrier | contondant, bludgeoning, maillet, mallet
+
+# equipment
+backpack-arrow-down | Ranger dans l'inventaire | tous | équipement, inventaire, objet | déposer, stocker, recevoir, store, stash, butin, loot
+backpack-arrow-up | Sortir de l'inventaire | tous | équipement, inventaire, objet | prendre, équiper, utiliser, take out, equip
+backpack-check | Inventaire complet | tous | équipement, inventaire, objet, valider
+backpack-minus | Retirer de l'inventaire | tous | équipement, inventaire, objet, retirer | jeter, drop
+backpack-plus | Ajouter à l'inventaire | tous | équipement, inventaire, objet, ajouter | ramasser, pick up, loot, butin
+backpack-x | Inventaire plein, interdit | tous | équipement, inventaire, objet, croix, plein | encombré, surchargé, encumbered, supprimer, remove
+coat | Manteau | enquête | équipement, vêtement | veste, pardessus, imperméable, jacket, trench coat
+combat-boot | Bottes de marche | science-fiction, post-apocalyptique | équipement, chaussure, vêtement, militaire | marcher, déplacement, mouvement, movement
+cowboy-hat | Chapeau de cow-boy | western | équipement, chapeau, vêtement
+crest-helmet | Casque à cimier | médiéval-fantastique | équipement, casque, antiquité, guerrier | spartiate, centurion, spartan
+earrings | Boucles d'oreilles | tous | équipement, bijou | pendants, oreille
+eyepatch | Cache-œil | pirates | équipement, œil, pirate | bandeau, borgne
+fang-necklace | Collier de crocs | médiéval-fantastique | équipement, bijou, collier, crocs, dent | trophée de chasse
+feather-cap | Chapeau à plume | médiéval-fantastique | équipement, chapeau, vêtement | plume, archer, barde, voleur, feather, robin des bois, robin hood
+fox-mask | Masque de renard | médiéval-fantastique | équipement, masque, japon | kitsune, ruse, rusé, cunning, sly
+hoodie | Sweat à capuche | cyberpunk | équipement, vêtement | pull, sweater, sweatshirt
+hook-hand | Crochet de pirate | pirates | équipement, main, pirate | prothèse, prosthesis
+leather-glove | Gants | tous | équipement, gant, cuir, vêtement | voleur, thief
+leg-armor | Jambières | médiéval-fantastique | équipement, armure | pantalon, jambe, leggings, pants, trousers, leg
+mitten | Moufle, grand froid | tous | équipement, gant, glace, vêtement
+oni-mask | Masque de démon | médiéval-fantastique, horreur | équipement, masque, démon, japon, cornes | ogre
+parachute | Parachute | tous | équipement, chute, avion | saut, jump, ravitaillement, largage, supply drop, airdrop
+pirate-hat | Tricorne de pirate | pirates | équipement, chapeau, pirate, vêtement | tricorne, bicorne, tricorn
+propeller-cap | Casquette à hélice | tous | équipement, chapeau, jouet, vêtement
+ring-heart | Anneau de vie | médiéval-fantastique | équipement, bague, bijou, cœur, vie, amour | mariage, alliance, fiançailles, wedding, engagement
+santa-hat | Bonnet de Noël | tous | équipement, chapeau, noël, glace, vêtement | père noël
+satchel | Besace | médiéval-fantastique | équipement, sac, cuir
+shield-bolt | Résistance à la foudre | médiéval-fantastique | équipement, bouclier, résistance, foudre
+shield-droplet | Résistance à l'eau, au poison | médiéval-fantastique | équipement, bouclier, résistance, goutte, eau, poison
+shield-eye | Protection de l'esprit | médiéval-fantastique | équipement, bouclier, protection, œil, esprit
+shield-flame | Résistance au feu | médiéval-fantastique | équipement, bouclier, résistance, feu
+shield-leaf | Protection de la nature | médiéval-fantastique | équipement, bouclier, protection, feuille, nature
+shield-sparkle | Bouclier magique | médiéval-fantastique | équipement, bouclier, protection, étincelle, magie, enchantement
+tiara | Diadème | médiéval-fantastique | équipement, couronne, bijou, noblesse | princesse, princess
+viking-helmet | Casque à cornes | médiéval-fantastique | équipement, casque, cornes, viking | barbare, barbarian
+wings | Ailes | médiéval-fantastique | équipement, ailes, lévitation, ange | plume, feather
+witch-hat | Chapeau de sorcière | médiéval-fantastique, horreur | équipement, chapeau, sorcière, mage, magie, halloween, vêtement | chapeau pointu, pointed hat
+
+# items
+abacus | Boulier | tous | objet, argent | compter, calcul, calculer, comptable, calculate, count, maths
+amulet | Amulette | médiéval-fantastique | objet, bijou, collier, magie, protection, enchantement
+banjo | Banjo | western | objet, instrument, musique | guitare, country, guitar
+birdcage | Cage à oiseau | tous | objet, oiseau, prisonnier | cage
+bottle-message | Bouteille à la mer | pirates | objet, mer, lettre, pirate | bouteille, bottle, naufragé
+brazier | Brasero | médiéval-fantastique | objet, feu, lumière, décor | vasque, allumer, ignite
+bread-slice | Pain | tous | objet, nourriture | tartine, tranche, toast, boulanger, boulangerie, baker, bakery
+candle | Bougie | médiéval-fantastique, horreur | objet, bougie, lumière, feu | chandelier, rituel, espoir, ritual, hope, allumer, ignite
+cauldron | Chaudron | médiéval-fantastique, horreur | objet, alchimie, potion, sorcière, magie, cuisine | marmite
+chalice | Calice | médiéval-fantastique | objet, sacré, boisson | coupe, graal, goblet, grail, verre, vin, coupe de vin, wine
+coffin | Cercueil | médiéval-fantastique, horreur, western | objet, mort, tombe, vampire | croix, cross
+coin-pouch | Bourse | médiéval-fantastique | objet, argent, or, sac, trésor | purse, soudoyer, corrompre, pot-de-vin, bribe
+comic-burst | Bulle de choc | super-héros | objet, explosif, alerte, combat | boum, paf, bam, onomatopée, impact, choc, boom, pow
+cowboy-boot | Botte de cow-boy | western | objet, chaussure, vêtement | éperon, spur, déplacement, mouvement, movement
+crystal-ball | Boule de cristal | médiéval-fantastique, horreur | objet, divination, orbe, cristal, magie
+domino | Domino | tous | objet, jeu
+drinking-horn | Corne à boire | médiéval-fantastique | objet, boisson, alcool, cornes, viking | hydromel, mead, cor, cor de guerre, war horn
+fish-bone | Arête de poisson | tous | objet, poisson, os | déchet, squelette, leftovers, famine, faim, hunger
+gas-mask | Masque à gaz | horreur, post-apocalyptique, steampunk | objet, masque, poison, radiation, protection, survie | respirer
+gem-ring | Anneau magique | médiéval-fantastique | objet, bague, bijou, gemme, magie, enchantement
+genie-lamp | Lampe de génie | médiéval-fantastique | objet, magie, lampe | souhait, vœu, djinn, wish
+gingerbread-man | Bonhomme en pain d'épices | tous | objet, nourriture, noël | biscuit, gâteau, cookie
+goggles | Lunettes d'aviateur | post-apocalyptique, steampunk | objet, avion, mécanique | pilote, pilot, glasses
+gold-bars | Lingots | pirates, western | objet, or, trésor, argent, métal | banque, banquier, bank, ingot, ingots
+grimoire | Grimoire | médiéval-fantastique, horreur | objet, livre, magie, sort, œil | livre de sorts, spellbook
+hand-bell | Clochette | tous | objet, son, alerte, serviteur | cloche, sonner, sonnette, ring
+hand-saw | Scie | tous | objet, outil, bois, construction, bricolage | scier, menuisier, charpentier, carpenter
+handcuffs | Menottes | western, enquête | objet, prisonnier, police | enchaîner, arrêter, arrest, shackles
+handprint | Empreinte de main, indice | horreur, enquête | objet, main, sang, indice | empreinte, print
+harp | Harpe | médiéval-fantastique | objet, instrument, musique | barde, bard
+jack-o-lantern | Citrouille d'Halloween | horreur | objet, halloween, lumière | automne, autumn
+jerrycan | Jerrican | post-apocalyptique | objet, énergie | essence, carburant, bidon, pétrole, fuel, gasoline, petrol, gas, oil
+jetpack | Jetpack | science-fiction, steampunk | objet, lévitation, espace | réacteur, propulseur, sac à dos, thruster
+keg | Tonneau en perce | médiéval-fantastique, pirates, western | objet, alcool, boisson, taverne | fût, barrique, barrel, cask, cave à vin, cellier, cellar
+kite | Cerf-volant | tous | objet, jouet, air
+ladder | Échelle | tous | objet, grimper, outil | barreau
+lantern | Lanterne | médiéval-fantastique, horreur, pirates, western, enquête | objet, lampe, lumière
+letter-sealed | Lettre scellée | médiéval-fantastique, enquête | objet, lettre, secret, indice | sceau, cachet, seal
+lighter | Briquet | enquête | objet, feu, fumer, lumière | allumer, ignite
+match-lit | Allumette | post-apocalyptique | objet, feu, lumière, survie
+moonshine-jug | Cruche d'alcool de contrebande | western | objet, alcool, boisson | whisky, jarre, poison, moonshine, gnôle, gnole, hooch
+mushroom | Champignon | médiéval-fantastique | objet, champignon, nature, nourriture | cueillette, foraging
+onigiri | Boule de riz | tous | objet, nourriture, japon | rice, sushi
+padlock-heart | Cadenas en cœur | tous | objet, verrouillé, cœur, amour, secret
+pan-flute | Flûte de Pan | médiéval-fantastique | objet, instrument, musique | barde, bard
+paper-boat | Bateau en papier | tous | objet, jouet, bateau | origami
+pirate-flag | Pavillon noir | pirates | objet, pirate, drapeau, crâne | jolly roger
+pocket-watch | Montre à gousset | western, enquête, steampunk | objet, temps, mécanique | watch, voyage dans le temps, time travel
+poker-chip | Jeton de poker | western | objet, casino, jeu, argent
+potion-arrow-up | Potion de force, de lévitation | médiéval-fantastique | objet, potion, hausse, force, lévitation
+potion-bolt | Potion d'énergie | médiéval-fantastique | objet, potion, foudre, énergie, vitesse
+potion-bubbles | Potion qui bout | médiéval-fantastique | objet, potion, alchimie | bulles, bouillir, boil, bubbling
+potion-exclamation-point | Potion dangereuse | médiéval-fantastique | objet, potion, alerte, danger
+potion-eye | Potion de vision | médiéval-fantastique | objet, potion, œil, perception
+potion-flame | Potion de feu | médiéval-fantastique | objet, potion, feu, explosif
+potion-heart | Potion de soin | médiéval-fantastique | objet, potion, soin, cœur, points de vie | philtre d'amour, love potion, potion de vie, health potion
+potion-leaf | Potion de nature | médiéval-fantastique | objet, potion, feuille, nature, plante, soin
+potion-lock | Potion scellée | médiéval-fantastique | objet, potion, verrouillé
+potion-moon | Potion de sommeil | médiéval-fantastique | objet, potion, lune, nuit, dormir | somnifère, sleeping pill
+potion-note | Potion de voix | médiéval-fantastique | objet, potion, musique, chant
+potion-plus | Potion de soin | médiéval-fantastique | objet, potion, ajouter, soin | potion de vie, health potion
+potion-question-mark | Potion inconnue | médiéval-fantastique | objet, potion, inconnu
+potion-skull | Poison | médiéval-fantastique | objet, potion, poison, crâne, mort
+potion-star | Potion de chance | médiéval-fantastique | objet, potion, étoile, chance
+potion-x | Antidote | médiéval-fantastique | objet, potion, croix, poison, soin | remède, antidote, contrepoison
+quest-board | Panneau d'affichage | médiéval-fantastique, western | objet, quête, panneau | annonce, avis de recherche, mise à prix, prime, wanted, poster, notice board, bounty, contrat, contract
+rocking-horse | Cheval à bascule | horreur | objet, jouet, cheval
+rotary-phone | Téléphone à cadran | enquête | objet, téléphone
+saxophone | Saxophone | enquête | objet, instrument, musique | jazz, sax
+sheriff-star | Étoile de shérif | western, enquête | objet, police, étoile | insigne, badge
+skateboard | Planche à roulettes | tous | objet, jouet, véhicule | skate
+skull-key | Clé à crâne | médiéval-fantastique, horreur, pirates | objet, clé, crâne, donjon
+smoking-pipe | Pipe | enquête | objet, fumer | détective, detective
+snow-globe | Boule à neige | tous | objet, glace, noël, orbe, jouet | souvenir
+spider-web | Toile d'araignée | médiéval-fantastique, horreur | objet, insecte, piège | web, toile, cobweb
+spinning-top | Toupie | tous | objet, jouet
+star-wand | Baguette étoilée | médiéval-fantastique | objet, magie, sort, étoile, mage, fée | baguette magique, bâton, bâton magique, magic wand, staff
+tape-roll | Ruban adhésif | post-apocalyptique | objet, bricolage, outil | scotch, duct tape
+tarot-card | Carte de tarot | horreur | objet, tarot, divination, carte à jouer, lune | lune, nuit
+teapot | Théière | tous | objet, boisson | thé, infusion, tea
+teddy-bear | Ours en peluche hanté | horreur | objet, jouet | nounours, doudou, peluche, plush
+tin-can | Boîte de conserve | post-apocalyptique | objet, nourriture, métal, survie | conserve, ration
+torch | Torche | médiéval-fantastique, horreur | objet, torche, feu, lumière, survie | allumer, ignite
+treasure-map | Carte au trésor | médiéval-fantastique, pirates | objet, carte, trésor, pirate, croix | chasse au trésor, treasure hunt
+trumpet | Trompette | tous | objet, instrument, musique | clairon, cor, bugle, fanfare
+typewriter | Machine à écrire | enquête, steampunk | objet, écrire | journaliste, écrivain, journalist
+violin | Violon | tous | objet, instrument, musique | archet, fiddle, barde, bard
+walkie-talkie | Talkie-walkie | horreur, enquête, post-apocalyptique | objet, radio, téléphone
+watering-can | Arrosoir | tous | objet, plante, eau, fermier, outil | arroser, jardinier, gardener
+winged-boot | Botte ailée | médiéval-fantastique | objet, chaussure, ailes, vitesse, lévitation, magie | déplacement, mouvement, movement
+
+# library
+book-bolt | Livre de foudre, manuel d'électricité | médiéval-fantastique | livre, magie, sort, foudre | spellbook
+book-droplet | Livre de l'eau, livre du sang | médiéval-fantastique | livre, magie, sort, goutte, eau, sang | spellbook
+book-flame | Livre du feu | médiéval-fantastique | livre, magie, sort, feu | spellbook
+book-leaf | Herbier | médiéval-fantastique | livre, feuille, nature, plante | herbal, herboristerie, cueillette, herbalism, herbarium
+book-paw | Bestiaire | médiéval-fantastique | livre, patte, créature, animal
+book-skull | Livre des morts | médiéval-fantastique, horreur | livre, crâne, mort, nécromancie | grimoire, magie noire, dark magic
+book-sparkle | Livre de magie | médiéval-fantastique | livre, étincelle, magie, sort | livre de sorts, spellbook, grimoire
+book-star | Livre rare, livre favori | tous | livre, étoile, favori, rare | grimoire
+scroll-bolt | Parchemin de foudre | médiéval-fantastique | parchemin, magie, sort, foudre | parchemin magique, magic scroll
+scroll-check | Quête terminée | médiéval-fantastique | parchemin, quête, valider, réussite
+scroll-exclamation-point | Nouvelle quête | médiéval-fantastique | parchemin, quête, alerte | new quest, contrat, contract
+scroll-flame | Parchemin de feu | médiéval-fantastique | parchemin, magie, sort, feu | parchemin magique, magic scroll
+scroll-question-mark | Parchemin non identifié | médiéval-fantastique | parchemin, inconnu, énigme | unidentified
+scroll-star | Quête principale | médiéval-fantastique | parchemin, quête, étoile, favori | main quest, parchemin magique, magic scroll
+scroll-x | Quête échouée | tous | parchemin, quête, croix, échec
+
+# tabletop
+card-arrow-up | Carte jouée | tous | carte à jouer, jeu | jouer une carte
+card-bolt | Carte de foudre, événement | tous | carte à jouer, jeu, foudre | event, carte de sort, spell card
+card-check | Carte réussie | tous | carte à jouer, jeu, valider, réussite
+card-club | Trèfle | western | carte à jouer, jeu, casino | clover
+card-crown | Roi, reine | tous | carte à jouer, jeu, casino, couronne, roi, reine | valet, figure
+card-deck | Paquet de cartes | tous | carte à jouer, jeu | pioche, pile, talon, mélanger, shuffle
+card-droplet | Carte de mana | tous | carte à jouer, jeu, goutte, mana, eau | carte de sort, spell card
+card-flame | Carte de feu | tous | carte à jouer, jeu, feu | carte de sort, spell card
+card-heart | Cœur | western | carte à jouer, jeu, casino, cœur
+card-leaf | Carte de nature | tous | carte à jouer, jeu, feuille, nature | carte de sort, spell card
+card-plus | Piocher une carte | tous | carte à jouer, jeu, ajouter | pioche, tirer, draw
+card-question-mark | Carte cachée | tous | carte à jouer, jeu, inconnu, secret | face cachée, face down
+card-skull | Arcane de la mort | médiéval-fantastique, horreur | carte à jouer, tarot, divination, crâne, mort | malédiction, curse
+card-spade | Pique | western | carte à jouer, jeu, casino | as, ace
+card-star | Arcane de l'étoile | médiéval-fantastique | carte à jouer, tarot, divination, étoile | atout, trump
+card-sun | Arcane du soleil | médiéval-fantastique | carte à jouer, tarot, divination, soleil
+card-x | Carte défaussée | tous | carte à jouer, jeu, croix, retirer | défausse, défausser, discard
+meeple | Pion de jeu | tous | jeu, personnage, joueur | figurine, pawn
+moon-crescent | Croissant de lune | tous | lune, nuit
+moon-face | Lune, arcane | médiéval-fantastique | lune, nuit, tarot, divination, visage
+moon-full | Pleine lune | médiéval-fantastique, horreur | lune, nuit, loup
+moon-half | Demi-lune | tous | lune, nuit
+sun-face | Soleil, arcane | médiéval-fantastique | soleil, jour, tarot, divination, visage | météo, weather, beau temps
+
+# music
+music-anchor | Musique de port, de pirates | pirates | musique, ambiance, ancre, mer, marin, pirate, port
+music-bolt | Musique d'orage, d'action | tous | musique, ambiance, foudre, combat | épique, epic, action
+music-droplet | Musique de pluie, de rivière | tous | musique, ambiance, goutte, pluie, eau, rivière
+music-eye | Musique d'enquête, de mystère | enquête | musique, ambiance, œil, enquête
+music-flame | Musique de feu de camp, d'incendie | tous | musique, ambiance, feu, campement
+music-ghost | Musique d'horreur | horreur | musique, ambiance, fantôme, peur
+music-heart | Musique romantique | tous | musique, ambiance, cœur, amour | sérénade, serenade
+music-hourglass | Musique de suspense | tous | musique, ambiance, temps, stress | tension
+music-house | Musique de ville, de foyer | tous | musique, ambiance, maison, ville, village
+music-leaf | Musique de forêt, de nature | tous | musique, ambiance, feuille, forêt, nature
+music-moon | Musique de nuit, calme | tous | musique, ambiance, lune, nuit, repos | berceuse, lullaby
+music-mug | Musique de taverne | médiéval-fantastique | musique, ambiance, chope, taverne, fête
+music-sparkle | Musique magique | médiéval-fantastique | musique, ambiance, étincelle, magie | envoûtant, enchanteur, enchanting
+music-sword | Musique de combat | médiéval-fantastique | musique, ambiance, épée, combat | épique, epic, boss
+
+# materials
+acorn | Gland de chêne | médiéval-fantastique | ressource, nature, arbre, forêt | noisette, graine, nut, oak, automne, autumn, cueillette, foraging
+crossbones | Os croisés | horreur, pirates | ressource, os, mort, pirate
+crystal-cluster | Cristaux | médiéval-fantastique | ressource, cristal, gemme, minerai, magie
+gem-emerald | Émeraude | médiéval-fantastique | ressource, gemme, trésor
+glass-shards | Éclats de verre | post-apocalyptique | ressource, verre | brisé, cassé, débris, tesson, broken
+hide | Peau de bête | médiéval-fantastique | ressource, cuir, animal, chasse, survie
+honey-pot | Pot de miel | tous | ressource, nourriture | honey, abeille, bee
+honeycomb | Alvéoles | tous | ressource, nourriture | ruche, abeille, miel, hive, honey, bee, hexagone, hexagon
+mushroom-pair | Champignons | médiéval-fantastique | ressource, champignon, nature, nourriture | automne, autumn, cueillette, foraging
+spring-coil | Ressort | steampunk | ressource, mécanique, métal
+starfish | Étoile de mer | tous | ressource, mer, animal | plage, beach, créature marine, animal marin, sea creature
+tooth | Dent | tous | ressource, dent, os | croc
+tree-stump | Souche | tous | ressource, bois, arbre, forêt | bûcheron, lumberjack
+wood-log | Bois, bûche | tous | ressource, bois, arbre | bûcheron, lumberjack
+
+# creatures
+alien | Alien | science-fiction | créature, extraterrestre, espace, tête
+angel | Ange | médiéval-fantastique | créature, ange, sacré, ailes
+anglerfish | Baudroie | pirates | créature, animal, poisson, mer, crocs | abysses, abyss, créature marine, animal marin, sea creature
+bat | Chauve-souris | médiéval-fantastique, horreur | créature, animal, ailes, nuit, vampire, tête, familier
+bear | Ours | tous | animal, tête, forêt | grizzly, sauvage, bête sauvage, wild, wild beast
+boar | Sanglier | tous | animal, tête, chasse, forêt | cochon, porc, pig, hog, sauvage, bête sauvage, wild, wild beast
+brachiosaurus | Brachiosaure | science-fiction | créature, dinosaure | diplodocus
+camel | Chameau | tous | animal, désert | dromadaire, monture, mount
+carnivorous-plant | Plante carnivore | médiéval-fantastique | créature, plante, crocs | fleur, flower
+cat-standing | Chat debout | tous | animal, chat, familier
+centaur | Centaure | médiéval-fantastique | créature, race, cheval, arc
+chicken | Poule | tous | animal, oiseau, bétail | coq, poulet, hen, rooster
+claw-marks | Griffures | médiéval-fantastique, horreur | griffes, blessure, animal | lacération, slash
+cow-skull | Crâne de vache | western | crâne, taureau, désert, mort, os, cornes, tête
+crab | Crabe | pirates | créature, animal, mer | pinces, claw, plage, beach, créature marine, animal marin, sea creature, crustacé, crustacean
+crocodile | Crocodile | tous | animal, reptile, marais, tête | alligator, sauvage, bête sauvage, wild, wild beast
+cyclops | Cyclope | médiéval-fantastique | créature, tête, œil, agrandir | ogre
+deer-skull | Crâne de cerf | horreur | créature, crâne, cerf, mort, os, tête, forêt
+demon | Démon | médiéval-fantastique, horreur | créature, démon, cornes, tête
+dire-wolf | Loup géant | médiéval-fantastique, horreur | créature, animal, loup, tête, forêt | sauvage, bête sauvage, wild, wild beast
+dolphin | Dauphin | tous | animal, mer | créature marine, animal marin, sea creature
+dragonfly | Libellule | tous | animal, insecte
+egg-flame | Œuf de dragon | médiéval-fantastique | créature, œuf, feu, dragon | phénix, phoenix
+egg-leaf | Œuf de la forêt | médiéval-fantastique | créature, œuf, feuille, nature
+egg-star | Œuf des étoiles | médiéval-fantastique | créature, œuf, étoile
+elf-ear | Elfe | médiéval-fantastique | race, elfe | oreille, oreilles pointues, pointed ear
+evil-computer | Ordinateur maléfique | science-fiction, cyberpunk | créature, informatique, robot | intelligence artificielle, ia, ai, virus, pirate informatique
+flamingo | Flamant rose | tous | animal, oiseau
+giraffe | Girafe | tous | animal | savane, savanna
+goat-standing | Chèvre | tous | animal, chèvre, bétail
+goblin | Gobelin | médiéval-fantastique | créature, race, tête | orc, orque, troll, kobold, gnoll
+goose | Oie | tous | animal, oiseau, bétail | canard, duck
+hippo | Hippopotame | tous | animal, tête | hippopotamus, savane, savanna
+horse-standing | Cheval | médiéval-fantastique, western | animal, cheval, familier
+jellyfish | Méduse | tous | animal, mer, tentacule | créature marine, animal marin, sea creature
+koala | Koala | tous | animal, tête
+kraken | Kraken | médiéval-fantastique, pirates | créature, pieuvre, tentacule, mer | créature marine, animal marin, sea creature
+ladybug | Coccinelle | tous | animal, insecte | chance, porte-bonheur, luck
+lich | Liche | médiéval-fantastique, horreur | créature, mort-vivant, crâne, couronne, nécromancie, mort | roi squelette, skeleton king
+lion | Lion | tous | animal, tête | crinière, sauvage, bête sauvage, wild, wild beast, savane, savanna
+lobster | Homard | tous | animal, mer, nourriture | écrevisse, pinces, claw, créature marine, animal marin, sea creature, crustacé, crustacean
+mammoth | Mammouth | tous | animal | éléphant, défenses, elephant, tusk
+mandrake | Mandragore | médiéval-fantastique | créature, plante | racine, root, navet, légume, turnip, vegetable
+manta-ray | Raie manta | tous | animal, mer, poisson | créature marine, animal marin, sea creature, stingray
+mimic | Mimique | médiéval-fantastique | créature, coffre, piège, crocs | mimic
+minotaur | Minotaure | médiéval-fantastique | créature, taureau, cornes, labyrinthe, tête
+mummy | Momie | médiéval-fantastique, horreur | créature, mort-vivant, égypte, tête, mort | bandage, bandelettes, bandages
+octopus | Pieuvre | pirates | créature, animal, mer, pieuvre, tentacule | créature marine, animal marin, sea creature, kraken
+ostrich | Autruche | tous | animal, oiseau | savane, savanna
+owl | Hibou | médiéval-fantastique | animal, oiseau, chouette, tête, familier, forêt | familiar
+parrot | Perroquet | pirates | animal, oiseau, pirate, familier
+pegasus | Cheval ailé, pégase | médiéval-fantastique | créature, cheval, ailes, lévitation
+piranha | Piranha | tous | créature, animal, poisson, crocs
+pufferfish | Poisson-globe | tous | animal, poisson, mer, poison | fugu, diodon, créature marine, animal marin, sea creature
+raccoon | Raton laveur | tous | animal, tête, forêt
+ram | Bélier | tous | animal, chèvre, cornes, bétail, tête | mouton, sheep
+raven | Corbeau | médiéval-fantastique, horreur | animal, oiseau, familier | corneille, messager, crow, messenger
+rhino-standing | Rhinocéros | tous | animal, cornes | rhinoceros, savane, savanna
+robot-dog | Chien robot | science-fiction, cyberpunk | créature, robot, chien, familier
+scorpion | Scorpion | western | animal, insecte, poison, désert | dard, sting
+sea-monster | Monstre marin | médiéval-fantastique, pirates | créature, mer | serpent de mer, léviathan, leviathan, créature marine, animal marin, sea creature
+shark-fin | Aileron de requin | pirates | créature, animal, poisson, mer, danger | créature marine, animal marin, sea creature
+sheep | Mouton | tous | animal, bétail | brebis, agneau, laine, lamb, wool
+skeleton | Squelette | médiéval-fantastique, horreur | créature, mort-vivant, os, crâne, mort
+slime | Slime, gelée | médiéval-fantastique | créature | gelée, blob, vase, gluant, ooze, jelly
+snake | Serpent | western | animal, reptile, poison | vipère, cobra, viper
+spider | Araignée | médiéval-fantastique, horreur | créature, animal, insecte, familier | arachnid
+stag-standing | Cerf | tous | animal, cerf, forêt, chasse | renne, élan, reindeer, moose, elk
+swan | Cygne | tous | animal, oiseau
+t-rex | Tyrannosaure | science-fiction | créature, dinosaure, dragon | tyrannosaurus
+toad | Crapaud géant | médiéval-fantastique | animal, créature, grenouille, tête, marais, familier
+unicorn | Licorne | médiéval-fantastique | créature, cheval, cornes, tête
+vampire-fangs | Vampire | médiéval-fantastique, horreur | vampire, crocs, sang | bouche, lèvres, mouth
+whale-tail | Queue de baleine | pirates | animal, mer | cachalot, whale, créature marine, animal marin, sea creature
+windup-robot | Robot mécanique | steampunk | créature, robot, jouet, mécanique | clé, remontoir
+zombie-hand | Zombie | médiéval-fantastique, horreur, post-apocalyptique | créature, mort-vivant, main, tombe, mort | goule, ghoul
+
+# places
+apothecary | Apothicaire | médiéval-fantastique | lieu, maison, boutique, potion, alchimie, soin | pharmacie, pharmacy
+bunker-hatch | Trappe de bunker | post-apocalyptique | lieu, abri, porte | échelle, sous-sol, ladder, basement
+cave | Grotte | médiéval-fantastique | lieu, grotte, montagne
+chicken-leg-hut | Cabane de Baba Yaga | médiéval-fantastique, horreur | lieu, maison, sorcière, magie | baba yaga, pattes de poule
+circus-tent | Chapiteau | horreur | lieu, cirque, fête | tente, tent
+comet | Comète | science-fiction | lieu, espace, étoile, feu | météorite, étoile filante, asteroid, shooting star, meteor, météore
+desert-island | Île déserte | pirates | lieu, île, mer, pirate, arbre | palmier, naufragé, palm tree, castaway, plage, beach
+desert | Désert | western | lieu, désert, plante, soleil
+dungeon | Donjon | médiéval-fantastique, horreur | lieu, donjon, grotte | escalier, crypte, stairs, crypt, entrée, entrance
+floating-island | Île volante | médiéval-fantastique | lieu, île, lévitation, ciel
+fountain | Fontaine | tous | lieu, eau, ville, décor
+graveyard | Cimetière | médiéval-fantastique, horreur | lieu, tombe, mort | croix, cross
+hacker-den | Repaire de hackers | cyberpunk | lieu, maison, informatique, secret, abri
+haunted-house | Maison hantée | horreur, enquête | lieu, maison, fantôme, peur | manoir, manor
+house-anchor | Capitainerie | pirates | lieu, maison, port, ancre, mer
+house-bell | École | tous | lieu, maison, école | cloche, église, church, alarme, sonnerie, alarm
+house-bone | Chenil | tous | lieu, maison, chien, os | niche, kennel
+house-book | Bibliothèque | tous | lieu, maison, bibliothèque, livre, savoir
+house-clock | Horloger | steampunk | lieu, maison, boutique, temps
+house-droplet | Bains | tous | lieu, maison, eau, goutte | thermes, laverie, bath, spa, laundry
+house-exclamation-point | Quête | tous | lieu, maison, alerte, quête
+house-eye | Voyante | médiéval-fantastique | lieu, maison, œil, divination | espion, espionnage, spy
+house-fish | Poissonnerie | tous | lieu, maison, boutique, poisson, pêche | poissonnier, fishmonger
+house-flame | Maison en feu | tous | lieu, maison, feu, danger | foyer, hearth
+house-key | Maison à louer | tous | lieu, maison, clé | location, louer, propriété, rent, property
+house-leaf | Herboriste | médiéval-fantastique | lieu, maison, boutique, feuille, plante, nature | herboristerie, cueillette, herbalism
+house-lock | Maison fermée | tous | lieu, maison, verrouillé | banque, coffre-fort, bank, vault
+house-mail | Poste | tous | lieu, maison, lettre | bureau de poste, post office
+house-note | Salle de musique | tous | lieu, maison, musique | concert, music hall, cabaret, théâtre, theater
+house-pickaxe | Maison des mineurs | tous | lieu, maison, mine, guilde
+house-question-mark | Maison inconnue | tous | lieu, maison, inconnu
+house-scissors | Tailleur | tous | lieu, maison, boutique, vêtement | ciseaux, coiffeur, barbier, hairdresser, barber
+house-shield | Marchand d'armures | médiéval-fantastique | lieu, maison, boutique, bouclier, armure, abri | caserne, barracks, armorer
+house-shirt | Vêtements | tous | lieu, maison, boutique, vêtement | chemise, tailleur, couturier, tailor
+house-sprout | Jardinerie | tous | lieu, maison, boutique, pousse, plante, fermier | serre, greenhouse
+house-star | Guilde | médiéval-fantastique | lieu, maison, guilde, étoile | quartier général, qg, headquarters, hq
+house-sword | Marchand d'armes | médiéval-fantastique | lieu, maison, boutique, épée, arme, guerrier | armurerie, armurier, armory, weaponsmith, caserne, barracks
+igloo | Igloo | tous | lieu, maison, glace, abri, survie | banquise
+inn | Auberge | médiéval-fantastique | lieu, maison, taverne, dormir, repos | hôtel, chambre, hotel, room
+labyrinth | Labyrinthe | médiéval-fantastique | lieu, labyrinthe, énigme, donjon
+magic-portal | Portail | médiéval-fantastique, science-fiction | lieu, portail, magie, téléportation, spirale
+megacity | Mégalopole | science-fiction, cyberpunk, super-héros | lieu, ville, bâtiment | gratte-ciel, immeuble, skyscraper
+moon-base | Base lunaire | science-fiction | lieu, base, espace, lune | colonie, colony
+mushroom-house | Maison champignon | médiéval-fantastique | lieu, maison, champignon, fée | lutin
+nuclear-plant | Centrale nucléaire | science-fiction, post-apocalyptique, cyberpunk | lieu, bâtiment, radiation, énergie | usine, cheminée, factory, power plant
+portcullis | Herse | médiéval-fantastique | lieu, porte, château, donjon, prisonnier | grille, barreaux, gate, bars
+pumpjack | Puits de pétrole | western | lieu, énergie | derrick, oil
+pyramid-sun | Pyramide | tous | lieu, égypte, désert, soleil, temple, antiquité, tombe
+ringed-planet | Planète à anneau | science-fiction | lieu, planète, espace | saturne, saturn
+rocky-island | Île rocheuse, iceberg | pirates | lieu, île, mer, roche, glace | récif, reef, montagne
+rooftops | Village | médiéval-fantastique | lieu, village, ville, maison | toit, quartier, roof
+ruins | Ruines | médiéval-fantastique, post-apocalyptique | lieu, ruine, temple, antiquité | colonne, column
+saloon | Saloon | western | lieu, taverne, porte, boisson | portes battantes, swinging doors
+shipwreck | Épave | pirates | lieu, bateau, mer, ruine | naufrage, sunken
+skull-cave | Grotte du crâne | médiéval-fantastique, horreur, pirates | lieu, grotte, crâne, pirate, secret, abri
+stable | Écurie | médiéval-fantastique, western | lieu, maison, cheval | fer à cheval
+stilt-house | Maison sur pilotis | tous | lieu, maison, eau, marais
+tavern | Taverne | médiéval-fantastique | lieu, maison, taverne, chope, boisson
+tent-moon | Campement de nuit, repos long | médiéval-fantastique | lieu, campement, lune, nuit, repos, survie | long rest
+throne | Trône | médiéval-fantastique | lieu, roi, reine, château, noblesse | fauteuil, siège, seat, chair, salle du trône, throne room
+torii-gate | Torii | médiéval-fantastique | lieu, temple, japon, porte
+watchtower | Tour de guet | médiéval-fantastique, post-apocalyptique | lieu, tour, garde | mirador, outpost
+water-tower | Château d'eau | western, post-apocalyptique | lieu, bâtiment, eau | réservoir, citerne, reservoir
+watermill | Moulin à eau | médiéval-fantastique | lieu, bâtiment, eau, rivière, fermier | farine, flour, mill, meunier, miller
+well | Puits | médiéval-fantastique | lieu, eau, village
+windmill | Moulin à vent | médiéval-fantastique | lieu, bâtiment, air, fermier | farine, flour, mill, meunier, miller
+witch-hut | Cabane de sorcière | médiéval-fantastique, horreur | lieu, maison, sorcière, magie, forêt
+
+# scenery
+bookshelf | Bibliothèque, rayonnage | médiéval-fantastique, enquête | décor, bibliothèque, livre, savoir | étagère, shelf
+dead-tree | Arbre mort | horreur | décor, arbre, mort, forêt
+double-door | Grande porte, portail | médiéval-fantastique | décor, porte, château, donjon
+fire-hydrant | Bouche d'incendie | tous | décor, eau, feu, ville | pompier
+fireplace | Cheminée, âtre | médiéval-fantastique | décor, feu, maison
+gate-iron | Grille en fer | horreur | décor, porte, tombe, métal | portail, grille, cemetery
+gong | Gong, alarme | enquête | décor, son, alerte, instrument
+hanging-sign | Enseigne | médiéval-fantastique | décor, panneau, boutique, taverne
+lever | Levier, mécanisme | médiéval-fantastique, steampunk | décor, mécanique | interrupteur, activer, actionner, switch
+park-bench | Banc public | tous | décor, ville, repos | s'asseoir, siège, seat, parc, jardin public, park, assis, sit, sitting
+pillar | Pilier, temple | médiéval-fantastique | décor, temple, antiquité, roche | colonne, column
+training-target | Cible d'entraînement | médiéval-fantastique | décor, cible, tir, flèche, arc | s'entraîner, training
+valve | Vanne, tuyau | steampunk | décor, mécanique, vapeur | robinet, plomberie, pipe
+wall-broken | Mur écroulé, brèche | post-apocalyptique | décor, mur, ruine | brèche, cassé, brique, brick, breach
+water-pump | Pompe à eau | western, post-apocalyptique | décor, eau, outil
+
+# hazards
+hazard-bug | Insectes | tous | danger, panneau, insecte | infestation
+hazard-claw | Bêtes sauvages | tous | danger, panneau, griffes, animal, créature
+hazard-droplet | Liquide dangereux | tous | danger, panneau, goutte, poison | glissant, slippery
+hazard-exclamation-point | Attention | tous | danger, panneau, alerte
+hazard-eye | On vous observe | horreur | danger, panneau, œil, perception | surveillance
+hazard-flame | Feu | tous | danger, panneau, feu | inflammable, flammable
+hazard-leaf | Plantes dangereuses | tous | danger, panneau, feuille, plante, poison
+hazard-question-mark | Danger inconnu | tous | danger, panneau, inconnu
+hazard-snowflake | Froid | tous | danger, panneau, glace | gelures, verglas, frostbite
+hazard-waves | Inondation | tous | danger, panneau, eau, mer, vague | noyade, flood, drown
+trap-boulder | Rocher qui roule | médiéval-fantastique | danger, piège, roche | rouler, pente, rolling
+trap-pit | Fosse | médiéval-fantastique | danger, piège, chute | trou, hole
+
+# vehicles
+airship | Dirigeable | médiéval-fantastique, steampunk | véhicule, avion, vapeur | zeppelin, montgolfière, ballon, balloon
+battle-tank | Char d'assaut | post-apocalyptique | véhicule, militaire, combat | blindé, tank
+biplane | Biplan | enquête, steampunk | véhicule, avion
+cart | Charrette | médiéval-fantastique, western | véhicule, chariot, fermier | marchand, marchand ambulant, merchant
+covered-wagon | Chariot bâché | médiéval-fantastique, western | véhicule, chariot, voyage | diligence, caravane, roulotte, pionnier, stagecoach, caravan
+escape-pod | Capsule de survie | science-fiction | véhicule, vaisseau, espace | évasion, atterrissage, capsule, landing
+flying-broom | Balai volant | médiéval-fantastique, horreur | véhicule, sorcière, magie, lévitation
+flying-car | Voiture volante | science-fiction, cyberpunk | véhicule, voiture, lévitation
+galleon | Galion | pirates | véhicule, bateau, pirate, mer
+hoverbike | Moto volante | science-fiction, cyberpunk | véhicule, moto, lévitation
+longship | Drakkar | médiéval-fantastique | véhicule, bateau, viking, mer
+lunar-lander | Module lunaire | science-fiction | véhicule, vaisseau, espace, lune | alunissage, atterrisseur, atterrissage, atterrir, landing
+mecha | Mecha | science-fiction, cyberpunk | véhicule, robot, combat, militaire | exosquelette, armure, exoskeleton
+minecart | Wagonnet | médiéval-fantastique, western | véhicule, chariot, mine, train, minerai | berline
+penny-farthing | Grand-bi | steampunk | véhicule, vélo
+planet-rover | Rover | science-fiction | véhicule, espace, planète, robot
+raft | Radeau | pirates | véhicule, bateau, mer, bois | naufragé, castaway
+rowboat | Barque | pirates | véhicule, bateau, pêche, eau | rame, canot, oar, ramer, rowing
+sleigh | Traîneau | médiéval-fantastique | véhicule, glace, noël | luge, sled
+snowmobile | Motoneige | tous | véhicule, moto, glace
+speedboat | Hors-bord | tous | véhicule, bateau, vitesse, mer | vedette
+starfighter | Chasseur spatial | science-fiction | véhicule, vaisseau, espace, combat
+steam-locomotive | Locomotive à vapeur | western, steampunk | véhicule, train, vapeur
+submarine | Sous-marin | steampunk | véhicule, bateau, mer | périscope, periscope
+walker | Marcheur mécanique | science-fiction | véhicule, robot, combat, militaire
+wheelbarrow | Brouette | tous | véhicule, chariot, outil, fermier, construction
+
+# factions
+crest-anchor | Flotte, port | pirates | blason, ancre, mer, marin, port | marine, navy
+crest-arrow | Archers, éclaireurs | médiéval-fantastique | blason, flèche, arc | scout, ranger, rôdeur
+crest-bolt | Ordre de la foudre | médiéval-fantastique | blason, foudre
+crest-book | Académie, ordre savant | médiéval-fantastique | blason, livre, savoir, école
+crest-chevrons | Chevrons, grade | médiéval-fantastique | blason, militaire, niveau
+crest-cracked | Faction brisée, maison déchue | médiéval-fantastique | blason, ruine | cassé, fissuré, trahison, déchu, broken, cracked, betrayal
+crest-crown | Maison royale | médiéval-fantastique | blason, couronne, roi, noblesse
+crest-droplet | Ordre de l'eau ou du sang | médiéval-fantastique | blason, goutte, eau, sang
+crest-eye | Ordre secret, surveillance | enquête | blason, œil, secret, espion, perception
+crest-flame | Ordre du feu | médiéval-fantastique | blason, feu
+crest-fox | Maison du renard | médiéval-fantastique | blason, animal | ruse, rusé, cunning, sly
+crest-gear | Guilde des ingénieurs | steampunk | blason, mécanique, artisan
+crest-goblet | Ordre du calice | médiéval-fantastique | blason, sacré | coupe, graal, grail, chalice
+crest-hammer | Guilde des forgerons | médiéval-fantastique | blason, marteau, forge, artisan
+crest-heart | Ordre des soigneurs | médiéval-fantastique | blason, cœur, soigneur, soin
+crest-horns | Clan des cornes | médiéval-fantastique | blason, cornes, taureau, démon
+crest-hourglass | Gardiens du temps | médiéval-fantastique | blason, temps
+crest-key | Guilde des voleurs, geôliers | médiéval-fantastique | blason, clé, voleur, secret | gardien, geôlier
+crest-leaf | Cercle des druides | médiéval-fantastique | blason, feuille, nature, druide
+crest-mountain | Clan des montagnes | médiéval-fantastique | blason, montagne, nain
+crest-note | Collège des bardes | médiéval-fantastique | blason, musique, musicien
+crest-skull | Nécromanciens, pirates | médiéval-fantastique, horreur, pirates | blason, crâne, mort, nécromancie, pirate
+crest-sparkle | Ordre des mages | médiéval-fantastique | blason, étincelle, magie, mage
+crest-spiral | Ordre du chaos | médiéval-fantastique | blason, spirale, chaos
+crest-star | Chevaliers de l'étoile, shérifs | western | blason, étoile, police, chevalier | insigne, badge
+crest-stripes | Maison aux bandes | médiéval-fantastique | blason | rayures, diagonale, diagonal
+crest-sword | Ordre des chevaliers | médiéval-fantastique | blason, épée, guerrier, chevalier
+crest-tower | Maison de la tour | médiéval-fantastique | blason, tour, château
+crest-tree | Maison de l'arbre | médiéval-fantastique | blason, arbre, forêt, nature, elfe
+crest-waves | Maison des mers | pirates | blason, mer, eau, rivière, vague
+
+# terrain
+hex-anchor | Port | pirates | case, carte, port, ancre, mer
+hex-bolt | Terre foudroyée, zone électrique | post-apocalyptique | case, carte, foudre, énergie
+hex-cactus | Désert à cactus | western | case, carte, désert, plante
+hex-castle | Château | médiéval-fantastique | case, carte, château, tour
+hex-cloud | Brume, ciel | tous | case, carte, nuage, brouillard, ciel | météo, weather
+hex-exclamation-point | Danger, événement | tous | case, carte, alerte, danger | event
+hex-eye | Point d'observation | tous | case, carte, œil, perception | panorama, viewpoint
+hex-flame | Terre brûlée | tous | case, carte, feu | volcan, lave, volcano, lava
+hex-forest | Forêt de sapins | tous | case, carte, forêt, arbre | pine
+hex-grove | Bois de feuillus | tous | case, carte, forêt, arbre | bosquet
+hex-hills | Collines | tous | case, carte, colline
+hex-house | Village | tous | case, carte, village, maison, ville
+hex-mountain | Montagne | tous | case, carte, montagne
+hex-mushroom | Forêt de champignons | médiéval-fantastique | case, carte, champignon, forêt
+hex-pickaxe | Mine | tous | case, carte, mine, minerai, ressource
+hex-question-mark | Terre inconnue | tous | case, carte, inconnu | inexploré, unexplored
+hex-snowflake | Toundra, glace | tous | case, carte, glace
+hex-sprout | Terre cultivée, plaine | tous | case, carte, pousse, plaine, fermier, plante, nature
+hex-tent | Campement | tous | case, carte, campement, survie
+hex-waves | Mer, lac | tous | case, carte, mer, eau, rivière, vague
+
+# pins
+map-pin-anchor | Port | pirates | repère, carte, port, ancre, mer
+map-pin-bolt | Borne, lieu électrique | science-fiction | repère, carte, foudre, énergie
+map-pin-exclamation-point | Quête, danger | tous | repère, carte, alerte, quête, danger
+map-pin-eye | Lieu surveillé | enquête | repère, carte, œil, espion, perception | point de vue, viewpoint, lookout
+map-pin-flag | Objectif, territoire | tous | repère, carte, drapeau, territoire, quête | départ, arrivée, destination, start, checkpoint
+map-pin-flame | Feu de camp, incendie | tous | repère, carte, feu, campement
+map-pin-gem | Trésor | médiéval-fantastique | repère, carte, gemme, trésor | chasse au trésor, treasure hunt
+map-pin-heart | Refuge, lieu aimé | tous | repère, carte, cœur, favori, abri | rendez-vous, date
+map-pin-key | Passage à ouvrir | médiéval-fantastique | repère, carte, clé, secret
+map-pin-lock | Lieu verrouillé | tous | repère, carte, verrouillé | interdit, zone interdite, restricted area
+map-pin-mug | Taverne | médiéval-fantastique | repère, carte, taverne, chope
+map-pin-question-mark | Lieu inconnu, rumeur | enquête | repère, carte, inconnu
+map-pin-star | Lieu important | tous | repère, carte, étoile, favori | point d'intérêt, poi, point of interest
+
+# reserve
+editor-end | Nœud de fin | tous | éditeur | fin, terminer, finish
+editor-event | Nœud d'événement | tous | éditeur | événement, étape, step
+editor-impact | Nœud d'impact | tous | éditeur | conséquence, effet, consequence
+editor-popup | Nœud de fenêtre | tous | éditeur | fenêtre, modale, window, modal
+editor-start | Nœud de départ | tous | éditeur | début, commencer, départ, beginning
+game-plus | Nouvelle partie | tous | jeu, ajouter | manette, créer une partie, gamepad, controller, lancer la partie, démarrer, new game, start game
+game-search | Chercher une partie | tous | jeu, chercher | manette, rejoindre, gamepad, controller, join
+message-circle-context | Bulle de contexte | tous | parler | message, contexte, pensée, chat
+mountain-pen | Modifier un décor | tous | montagne, modifier | décor, paysage, landscape, dessiner, éditeur de carte, draw, map editor
+mountain-plus | Ajouter un décor | tous | montagne, ajouter | décor, paysage, landscape
+pen-line-question | Écrire une question | tous | écrire, modifier, inconnu
+post-repost | Republier | tous | ajouter | partager, repartager, publication, article, share, échanger, échange, tour suivant, changer de tour, swap, turn order, next turn, tour de jeu
+potion-empty | Potion vide | médiéval-fantastique | potion, vide
+potion-full | Potion pleine | médiéval-fantastique | potion, plein
+potion-life | Potion de vie | médiéval-fantastique | potion, soin, vie, cœur, points de vie | résurrection, ressusciter, revive, resurrect, philtre d'amour, love potion, potion de vie, health potion
+potion-low | Potion presque vide | médiéval-fantastique | potion | presque vide, quart, nearly empty
+potion-mana | Potion de mana | médiéval-fantastique | potion, mana, goutte, magie
+potion-medium | Potion à moitié pleine | médiéval-fantastique | potion | moitié, demi, half
+potion-poison | Fiole de poison | médiéval-fantastique | potion, poison, crâne, mort
+save-close | Enregistrer et fermer | tous | partir, croix | sauvegarder, sauvegarde, disquette, save, floppy
+scroll-dashed | Parchemin en pointillés | tous | parchemin, vide | brouillon, emplacement, draft, placeholder
+scroll-eye | Voir la fiche | tous | parchemin, fiche, œil, perception | aperçu, preview, afficher, show
+scroll-heart | Fiche préférée | tous | parchemin, fiche, cœur, favori | lettre d'amour, poème, love letter, poem
+scroll-pen | Modifier la fiche | tous | parchemin, fiche, modifier, écrire | notes, prendre des notes, take notes
+scroll-plus | Ajouter une fiche | tous | parchemin, fiche, ajouter
+scroll-user | Fiche de personnage | tous | parchemin, fiche, personnage

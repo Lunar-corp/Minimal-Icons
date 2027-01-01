@@ -1,4 +1,4 @@
-// node scripts/icons.mjs                      rebuilds docs/mrp.json from docs/icons
+// node scripts/icons.mjs                      rebuilds docs/mrp.json from docs/icons, and docs/tags.json from tags
 // node scripts/icons.mjs --sync <app> [ref]   first copies the app's icons into docs/icons/app
 //                                             <app>: a clone of the Minimal Roleplay repository
 import { execFileSync } from 'node:child_process';
@@ -8,7 +8,7 @@ import { join } from 'node:path';
 
 const SITE = join(import.meta.dirname, '../docs');
 const ICONS = join(SITE, 'icons');
-const OUTPUT = join(SITE, 'mrp.json');
+const TAGS = join(import.meta.dirname, '../tags');
 // One folder of docs/icons and one section of the page each.
 const GROUPS = [
   'app',
@@ -16,6 +16,11 @@ const GROUPS = [
   'equipment', 'items', 'library', 'tabletop', 'music', 'materials', 'creatures', 'places', 'scenery',
   'hazards', 'vehicles', 'factions', 'terrain', 'pins',
   'reserve',
+];
+// The "Genre" list of the page. Each is also an idea of tags/ideas.txt.
+const GENRES = [
+  'médiéval-fantastique', 'horreur', 'science-fiction', 'pirates', 'western', 'enquête', 'post-apocalyptique',
+  'steampunk', 'cyberpunk', 'super-héros',
 ];
 const APP_DIR = 'client/app/assets/icons';
 // Other companies' marks: the app shows them, they are not ours to hand out.
@@ -54,6 +59,34 @@ function read(group, file) {
   return { body: body.trim().replace(/\s*\n\s*/g, ' '), width: +box[1], height: +box[2] };
 }
 
+/** What each icon is called in French, its genres, and every word that finds it. */
+function readTags(names) {
+  const rows = (file) => readFileSync(join(TAGS, file), 'utf8').split('\n').filter((row) => row.trim() && !row.startsWith('#'));
+  const words = (text = '') => text.split(',').map((word) => word.trim()).filter(Boolean);
+  const ideas = new Map(rows('ideas.txt').map((row) => {
+    const [idea, others] = row.split(':');
+    return [idea.trim(), [idea.trim(), ...words(others)]];
+  }));
+
+  const found = new Map();
+  const wrong = [];
+  for (const row of rows('icons.txt')) {
+    const [name, label, genre, about, others] = row.split('|').map((part) => part.trim());
+    const genres = genre === 'tous' ? [] : words(genre);
+    const known = [...genres, ...words(about)];
+    if (found.has(name)) wrong.push(`${name} has two lines`);
+    if (!names.includes(name)) wrong.push(`${name} is no icon`);
+    if (!label || !genre || !words(about).length) wrong.push(`${name} needs a French name, a genre (or "tous") and an idea`);
+    for (const one of genres) if (!GENRES.includes(one)) wrong.push(`${name}: no genre "${one}"`);
+    for (const one of known) if (!ideas.has(one)) wrong.push(`${name}: no idea "${one}" in ideas.txt`);
+    const tags = new Set([...known.flatMap((one) => ideas.get(one) ?? []), ...words(others)]);
+    found.set(name, { label: label?.replaceAll("'", '’'), genres, tags: [...tags] });
+  }
+  for (const name of names) if (!found.has(name)) wrong.push(`${name} has no line`);
+  if (wrong.length) throw new Error(`tags/icons.txt:\n  ${wrong.join('\n  ')}`);
+  return names.map((name) => [name, found.get(name)]);
+}
+
 function build() {
   const icons = {};
   const categories = {};
@@ -66,12 +99,14 @@ function build() {
       categories[group].push(name);
     }
   }
-  const json = `${JSON.stringify({ prefix: 'mrp', icons, categories }, null, 2)}\n`;
-  writeFileSync(OUTPUT, json);
+  // Iconify's format has no place for tags: they go to a file of their own, one line per icon.
+  const tags = readTags(Object.keys(icons)).map(([name, entry]) => `    ${JSON.stringify(name)}: ${JSON.stringify(entry)}`);
+  writeFileSync(join(SITE, 'mrp.json'), `${JSON.stringify({ prefix: 'mrp', icons, categories }, null, 2)}\n`);
+  writeFileSync(join(SITE, 'tags.json'), `{\n  "genres": ${JSON.stringify(GENRES)},\n  "icons": {\n${tags.join(',\n')}\n  }\n}\n`);
 
   // Cloudflare keeps scripts, styles and JSON for four hours: new content needs a new address.
-  const hash = createHash('sha256').update(json);
-  for (const file of ['main.js', 'style.css']) hash.update(readFileSync(join(SITE, file)));
+  const hash = createHash('sha256');
+  for (const file of ['mrp.json', 'tags.json', 'main.js', 'search.js', 'style.css']) hash.update(readFileSync(join(SITE, file)));
   const page = join(SITE, 'index.html');
   const version = hash.digest('hex').slice(0, 8);
   writeFileSync(page, readFileSync(page, 'utf8').replace(/\?v=\w+/g, `?v=${version}`));

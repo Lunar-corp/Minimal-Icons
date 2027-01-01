@@ -6,17 +6,20 @@
     <title>Minimal Icons</title>
     <meta name="description" content="Les icônes dessinées pour Minimal Roleplay." />
     <link rel="icon" href="./icons/app/d20.svg" />
-    <link rel="stylesheet" href="./style.css?v=1b9f4cbe" />
+    <link rel="stylesheet" href="./style.css?v=36e72aef" />
   </head>
   <body>
     <header>
       <h1><img src="./img/minimal-icons.png" width="490" height="140" alt="Minimal Icons" /></h1>
       <form class="settings">
-        <label class="search">Chercher <input type="search" name="search" placeholder="potion" autocomplete="off" /></label>
+        <label class="search">Chercher <input type="search" name="search" placeholder="feu, soin, pirate…" autocomplete="off" /></label>
+        <label>Catégorie <select name="category"><option value="">Toutes</option></select></label>
+        <label>Genre <select name="genre"><option value="">Tous</option></select></label>
         <label>Taille <input type="number" name="size" value="24" min="12" max="96" /></label>
         <label>Trait <input type="number" name="stroke" value="1.5" min="0.5" max="3" step="0.25" /></label>
         <label>Couleur <input type="color" name="colour" value="#ffffff" /></label>
       </form>
+      <p id="count" role="status"></p>
     </header>
     <main>
       <section data-group="app">
@@ -147,9 +150,9 @@
         <p>Dessinées avant la 1.0, au même format, pas utilisées aujourd’hui.</p>
         <ul></ul>
       </section>
-      <p id="empty" hidden>Aucune icône à ce nom.</p>
+      <p id="empty" hidden>Rien ici pour cette recherche. L’icône existe peut-être dans <a href="https://lucide.dev/icons/">Lucide</a>, que ces dessins complètent.</p>
     </main>
     <p id="status" role="status"></p>
-    <script type="module" src="./main.js?v=1b9f4cbe"></script>
+    <script type="module" src="./main.js?v=36e72aef"></script>
   </body>
 </html>

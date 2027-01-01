@@ -111,9 +111,13 @@ No logo or emblem of a brand, a game or a film.
 1. One file per icon in the family's folder, `docs/icons/<family>/<name>.svg`, in the format of its neighbours. Never in
    `docs/icons/app/`, which is copied from the app. A new family is one more entry in `GROUPS` (`scripts/icons.mjs`), one more
    `<section>` in `docs/index.html` and one line in the README.
-2. `check.mjs` on the files themselves: they are not the sketches any more.
-3. `node scripts/icons.mjs`, then open the site (`python3 -m http.server -d docs`) and look at the section.
-4. Work on a branch. **Pushing `main` puts the site online**: only after the person's yes.
+2. Its line in `tags/icons.txt`, without which the script stops: French name, genres, ideas, and the words that hold for this icon
+   alone. Take the ideas from `tags/ideas.txt`, and add one there only when several icons share it. Tag what a person who needs the
+   icon would type, not each shape in it, and name no published game or film.
+3. `check.mjs` on the files themselves: they are not the sketches any more.
+4. `node scripts/icons.mjs`, then open the site (`python3 -m http.server -d docs`), look at the section, and search for the icon with
+   two or three words, in French and in English.
+5. Work on a branch. **Pushing `main` puts the site online**: only after the person's yes.
 
 Show the icons on one picture: large with their names, at 16, 20, 24 and 32 px with a stroke of 1.5, and mixed with Lucide's. Say
 which ones you are least sure of. A remark that would hold for the next icons goes into this skill, in the same commit.

@@ -23,7 +23,7 @@ section p { margin: 0; color: rgb(255 255 255 / 0.7); }
 
 .settings { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 label { display: grid; gap: 4px; font-size: 14px; font-weight: 700; }
-input {
+input, select {
   width: 84px;
   height: 44px;
   padding: 0 12px;
@@ -35,8 +35,19 @@ input {
 }
 input[type='search'] { width: 240px; }
 input[type='color'] { padding: 6px; }
+select { width: 200px; }
+option { background: #1f2336; }
+#count { margin: 0; color: rgb(255 255 255 / 0.7); text-align: center; }
+a { color: #fcc548; }
+@media (max-width: 640px) {
+  .settings { display: grid; grid-template-columns: repeat(6, 1fr); width: 100%; }
+  label { grid-column: span 2; }
+  label:has(select) { grid-column: span 3; }
+  .search { grid-column: 1 / -1; }
+  .settings :is(input, select) { width: 100%; }
+}
 
-ul {
+ul, .found {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   gap: 12px;
@@ -44,9 +55,14 @@ ul {
   padding: 0;
   list-style: none;
 }
+/* What a search finds stands side by side, whatever its sections. */
+.found { margin-top: 32px; }
+.found :is(section, ul) { display: contents; }
+.found :is(h2, section p) { display: none; }
 li { display: flex; flex-direction: column; border-radius: 14px; background: #1f2336; text-align: center; }
 .glyph { display: grid; flex: 1; place-items: center; min-height: 96px; padding: 16px 16px 8px; color: var(--icon, #fff); }
-.name { padding: 0 8px 12px; font-size: 13px; overflow-wrap: anywhere; }
+.name { padding: 0 8px; font-size: 13px; overflow-wrap: anywhere; }
+.label { padding: 2px 8px 12px; color: rgb(255 255 255 / 0.7); font-size: 12px; }
 .actions { display: flex; gap: 6px; padding: 0 8px 8px; }
 button {
   flex: 1;
@@ -61,7 +77,7 @@ button {
 button:hover { background: #6d3acb; }
 :focus-visible { outline: 2px solid #fcc548; outline-offset: 2px; }
 
-#empty { margin-top: 48px; text-align: center; }
+#empty { grid-column: 1 / -1; margin-top: 48px; text-align: center; }
 #status {
   position: fixed;
   bottom: 20px;

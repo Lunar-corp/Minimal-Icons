@@ -1,0 +1,415 @@
+# One idea per line: the idea, then the other words that must find it, in French and in English.
+# An icon is given ideas in icons.txt, and gets all their words.
+# Capitals and plurals do not matter. Write the accents: a search without them still works, but « ferme » is not « fermé ».
+# Words written together (« tête de mort ») are only found together.
+
+# Genres (third column of icons.txt)
+médiéval-fantastique: fantasy, fantastique, médiéval, moyen âge, medfan, med-fan, medieval, heroic fantasy
+horreur: horrible, épouvante, macabre, horror, creepy, spooky
+pirates: piraterie, piracy
+western: far west, wild west, cow-boy, cowboy
+science-fiction: sf, scifi, sci-fi, futuriste, futur, space opera, futuristic
+enquête: enquêter, enquêteur, investigation, mystère, polar, policier, investigate, mystery, crime
+post-apocalyptique: post-apo, postapo, apocalypse, apocalyptique, post-apocalyptic, wasteland
+steampunk: rétro, victorien, victorian
+cyberpunk: cyber
+super-héros: superhéros, héros, superhero, super-hero, hero, comics
+
+# Éléments
+élément: élémentaire, element, elemental
+orbe: sphère, boule, orb, sphere
+feu: flamme, brûler, brûlant, brûlure, incendie, enflammé, chaleur, chaud, fire, flame, burn, burning, heat, hot
+glace: glacé, gel, gelé, geler, givre, neige, flocon, froid, hiver, ice, icy, frost, frozen, freeze, cold, snow, snowflake, winter
+foudre: éclair, électricité, électrique, courant, tonnerre, orage, lightning, thunder, bolt, electric, electricity, shock, storm
+eau: aquatique, liquide, water, liquid
+goutte: liquide, drop, droplet, liquid
+vague: vagues, houle, marée, tsunami, wave, waves, tide
+pluie: averse, pleuvoir, rain, rainy
+air: vent, souffle, bourrasque, tempête, tornade, wind, gust, breeze, tornado
+terre: sol, terrestre, earth, ground, soil
+roche: rocher, pierre, caillou, rock, stone, boulder
+lumière: lumineux, éclairer, éclairage, clarté, briller, light, bright, glow, shine, radiant, rayonnant
+ténèbres: obscurité, obscur, ombre, noir, sombre, darkness, dark, shadow
+poison: venin, venimeux, toxique, toxine, acide, empoisonner, empoisonné, poisoned, toxic, venom, venomous, acid
+son: bruit, sonore, sound, noise
+temps: durée, heure, sablier, horloge, minuteur, attendre, attente, time, hour, hourglass, clock, timer, wait, duration, chronomètre, compte à rebours, stopwatch, countdown, tour de jeu
+esprit: mental, psychique, pensée, penser, mind, psychic, thought, think
+vie: vivant, vitalité, vital, life, alive, vitality
+mort: décès, mortel, mourir, tuer, death, dead, deadly, kill
+sang: sanglant, ensanglanté, saigner, saignement, hémorragie, blood, bloody, bleed, bleeding
+sacré: saint, sainte, divin, divine, béni, bénir, bénédiction, dieu, déesse, religion, religieux, prière, prier, holy, blessed, bless, blessing, god, goddess, pray, prayer, sacred
+
+# Nature et ciel
+nature: naturel, sauvage, végétal, natural, wild
+plante: végétal, herbe, botanique, jardin, plant, herb, garden
+feuille: feuillage, leaf, leaves, foliage
+pousse: pousser, croissance, grandir, germe, semis, graine, sprout, growth, grow, seed, printemps, spring
+arbre: tree, trees
+forêt: bois, sylvestre, forest, woods, woodland, jungle
+champignon: mushroom, fungus, spore
+nuit: nocturne, soir, night, nocturnal, evening, crépuscule, minuit, dusk, twilight, midnight
+jour: journée, matin, day, daytime, morning, aube, aurore, dawn, sunrise
+lune: lunaire, moon, lunar
+soleil: solaire, ensoleillé, sun, solar, sunny, été, summer
+étoile: astre, star
+nuage: nuageux, météo, cloud, cloudy, weather
+brouillard: brume, brumeux, fog, foggy, mist
+ciel: céleste, sky
+espace: cosmos, spatial, galaxie, univers, space, galaxy, cosmic, universe
+planète: monde, planet, world
+montagne: sommet, mont, pic, relief, mountain, peak
+colline: butte, hill, hills
+désert: dune, sable, oasis, desert, sand, dune
+mer: océan, maritime, naval, marin, vague, sea, ocean, wave, waves, nautical
+rivière: fleuve, ruisseau, lac, river, lake, stream
+marais: marécage, étang, swamp, marsh, pond
+plaine: champ, prairie, field, meadow, plain
+île: insulaire, island, isle
+
+# Magie
+magie: magique, sorcellerie, arcane, arcanes, magic, magical, wizardry, arcana
+sort: sortilège, incantation, jeter un sort, lancer un sort, spell, cast, incantation, pouvoir, pouvoir magique
+enchantement: enchanté, enchanter, rune, enchant, enchanted, enchantment
+malédiction: maudit, maudire, curse, cursed
+divination: prédiction, prophétie, oracle, voyance, voyant, voyante, avenir, futur, destin, prophecy, future, fate, destiny, seer, fortune telling
+invocation: invoquer, convoquer, summon, summoning, conjure
+nécromancie: nécromancien, necromancy, necromancer, nécrotique, necrotic
+téléportation: téléporter, teleport, teleportation, warp
+portail: passage, portal, gateway
+métamorphose: transformation, se transformer, changer de forme, polymorph, transform, shapeshift
+lévitation: léviter, voler, flotter, vol, levitate, levitation, fly, flying, float
+étincelle: scintiller, éclat, sparkle, glitter, spark
+spirale: tourbillon, vortex, spiral, swirl, whirl
+chaos: désordre, chaotique, chaotic
+hypnose: hypnotiser, hypnotique, contrôle mental, hypnosis, hypnotize, trance, mind control
+alchimie: alchimiste, chimie, chimiste, laboratoire, alchemy, alchemist, chemistry, laboratory
+potion: fiole, flacon, élixir, breuvage, flask, vial, elixir, alchimie, alchemy
+
+# États et émotions
+état: statut, condition, altération, status, effet de statut, status effect
+émotion: humeur, sentiment, emotion, feeling, mood
+dormir: sommeil, endormi, endormir, sieste, lit, zzz, sleep, asleep, sleeping, nap, bed
+repos: reposer, pause, récupérer, récupération, calme, rest, recover, calm
+peur: effrayé, effrayant, effroi, terreur, terrifié, fear, frightened, scared, scary, terror, fright, angoisse, angoissant
+colère: enragé, rage, furieux, fureur, énervé, fâché, anger, angry, fury, furious
+folie: fou, folle, dément, démence, santé mentale, madness, mad, insane, insanity, sanity, crazy
+charme: charmé, charmer, séduction, séduire, séduit, charmed, charm, seduce, seduction
+amour: amoureux, romance, romantique, aimer, love, romantic
+cœur: heart
+tristesse: triste, pleurer, larme, chagrin, sad, sadness, cry, crying, tears, deuil, grief
+joie: joyeux, heureux, content, sourire, rire, happy, joy, smile, laugh
+surprise: émerveillé, étonné, admiration, surpris, surprised, amazed, wow
+stress: stressé, anxieux, angoisse, nerveux, sueur, stressed, anxious, nervous, sweat, inquiet, inquiétude, worried, worry
+provocation: provoquer, narguer, moquerie, tirer la langue, taunt, tease, mock, tongue
+confusion: confus, désorienté, perplexe, confused, puzzled
+étourdi: sonné, assommé, vertige, stunned, dazed, dizzy
+inconscient: évanoui, coma, assommé, ko, unconscious, knocked out, fainted
+silence: muet, se taire, chut, silencieux, mute, silent, silenced, quiet
+maladie: malade, infecté, infection, virus, peste, contagion, épidémie, sick, ill, disease, infected, plague
+mutation: muté, mutant, mutated
+radiation: radioactif, nucléaire, atomique, irradié, radioactive, nuclear, atomic
+blessure: blessé, blesser, plaie, dégâts, cicatrice, wound, wounded, hurt, injured, injury, damage, scar, douleur, pain
+fatigue: fatigué, épuisé, épuisement, tired, exhausted, exhaustion
+faiblesse: affaibli, faible, weak, weakened, weakness
+ivresse: ivre, saoul, soûl, drunk, tipsy, gueule de bois, ivrogne, buveur, hangover, drinker
+paralysie: paralysé, entravé, immobilisé, attaché, ligoté, restrained, paralyzed, bound, tied
+invisible: invisibilité, disparaître, transparent, invisibility, vanish
+discrétion: discret, furtif, furtivité, se cacher, caché, cachette, dissimulé, stealth, sneak, hide, hidden, infiltration, infiltrer, infiltrate
+chute: tomber, tombé, renversé, glisser, fall, fallen, falling, slip
+rétrécir: rétréci, petit, rapetisser, shrink, shrunk, small, tiny
+agrandir: agrandi, grand, géant, taille, enlarge, enlarged, big, giant, large, size
+
+# Valeurs d'une fiche
+caractéristique: stat, stats, statistique, attribut, valeur, attribute, ability score
+force: fort, puissance, puissant, muscle, biceps, costaud, strength, strong, power, might
+mana: points de magie, pm, mp
+énergie: charge, vigueur, energy, power
+endurance: constitution, souffle, résistant, stamina
+perception: voir, vue, vision, regard, regarder, observer, surveiller, sight, see, look, watch, view, vigilance, guetter
+œil: yeux, eye, eyes
+intelligence: intelligent, intellect, cerveau, réfléchir, réflexion, smart, brain, penser, pensée, think, thinking
+points de vie: pv, vie, santé, hp, health, life, hit points
+armure: cuirasse, défense, classe d'armure, ca, blindage, armor, armour, defense, defence, armor class, ac
+expérience: xp, px, exp, experience, points d'expérience, experience points
+niveau: rang, progression, level, lvl, rank
+vitesse: rapide, rapidité, accélérer, accéléré, initiative, vite, agilité, speed, fast, quick, haste, swift, agility, déplacement, mouvement, movement
+lenteur: lent, ralenti, ralentir, slow, slowed
+équilibre: agilité, dextérité, souplesse, balance, agility, dexterity
+hausse: augmenter, augmentation, monter, bonus, améliorer, amélioration, renforcer, vers le haut, up, increase, raise, boost, buff, upgrade
+baisse: diminuer, diminution, descendre, malus, réduire, perdre, vers le bas, down, decrease, lower, reduce, debuff, penalty, downgrade
+réussite: réussi, réussir, succès, gagner, gagné, victoire, success, succeed, win, victory
+échec: échoué, échouer, raté, rater, perdu, défaite, fail, failed, failure, lose, defeat, miss
+trophée: succès, récompense, coupe, exploit, haut fait, accomplissement, victoire, trophy, achievement, award, reward, cup
+critique: coup critique, critical, crit
+talent: don, doué, expertise, maîtrise, gifted, mastery
+
+# Actions et signes de l'interface
+ajouter: ajout, plus, nouveau, nouvelle, créer, add, new, create
+retirer: enlever, supprimer, moins, ôter, remove, delete, minus
+valider: cocher, coche, ok, terminé, terminer, fait, fini, accepter, oui, check, done, complete, completed, validate, accept, yes
+croix: annuler, fermer, interdit, refuser, non, faux, cross, cancel, close, forbidden, refuse, wrong
+verrouillé: verrou, verrouiller, cadenas, fermé, bloqué, lock, locked, padlock, closed, blocked
+ouvrir: ouvert, ouverture, déverrouiller, déverrouillé, open, opening, unlock, unlocked
+crochetage: crocheter, crochet, passe-partout, lockpick, lockpicking, pick, serrure
+clé: clef, serrure, key, keyhole
+inconnu: question, interrogation, mystère, mystérieux, aide, unknown, help, mystery
+alerte: attention, avertissement, avertir, exclamation, important, alarme, warning, alert, caution, beware, alarm
+danger: dangereux, risque, menace, hazard, hazardous, dangerous, risk, threat
+favori: préféré, important, favorite, favourite, featured, bookmark
+rare: unique, épique, légendaire, rareté, epic, legendary, rarity
+chercher: recherche, rechercher, loupe, trouver, search, find, magnifier, magnifying glass, fouiller, fouille
+modifier: éditer, édition, crayon, stylo, edit, pen, pencil
+écrire: écriture, rédiger, write, writing, writer
+secret: confidentiel, confidential, hidden
+donner: offrir, cadeau, tendre, give, offer, gift
+partir: fuir, fuite, sortir, sortie, s'échapper, évasion, quitter, leave, exit, escape, flee, run away
+vide: empty, blank
+plein: rempli, full
+éditeur: nœud, scénario, narration, editor, node, scenario, story
+
+# Combat
+arme: armement, weapon
+épée: lame, épéiste, glaive, sword, blade
+couteau: lame, poignard, knife, knives, blade
+hache: cognée, axe
+marteau: masse, hammer, mace
+lance: pique, arme d'hast, spear, polearm, pike
+arc: archer, archerie, bow, archery
+flèche: arrow
+tir: tirer, tireur, projectile, shoot, shooting, ranged
+arme à feu: flingue, fusil, pistolet, gun, firearm, rifle, handgun, pistol
+laser: rayon, blaster, beam
+explosif: explosion, exploser, bombe, détonation, explosive, explode, bomb, blast
+munitions: balle, cartouche, ammo, ammunition, bullet
+combat: attaque, attaquer, bataille, se battre, guerre, affrontement, bagarre, fight, fighting, attack, battle, war
+duel: affrontement, adversaire, versus, opponent
+guerrier: combattant, soldat, fighter, warrior, soldier
+militaire: armée, soldat, troupe, military, army, soldier, troops
+bouclier: écu, pavois, shield
+protection: protéger, protégé, défense, défendre, protect, protected, defense, guard, ward
+résistance: résister, immunité, resist, immunity, resistance
+parade: parer, bloquer, esquive, esquiver, block, parry, dodge
+casque: heaume, helmet, helm
+lancer: jeter, throw, throwing, toss
+cible: viser, visée, objectif, précision, mire, target, aim, accuracy, precision
+siège: assiéger, siege
+
+# Personnages
+personnage: perso, personne, individu, pnj, character, npc
+visage: figure, tête, expression, smiley, face
+tête: profil, head, profile
+race: peuple, espèce, ascendance, origine, species, people, ancestry, folk
+homme-bête: hybride, anthropomorphe, animal, bête, beastfolk, hybrid
+classe: archétype, class, archetype
+rôle: fonction, role
+métier: profession, travail, emploi, job, trade, occupation, work
+compétence: capacité, aptitude, savoir-faire, skill, ability
+action: activité, geste, activity, pose
+noblesse: noble, royal, royauté, royaume, cour, nobility, royalty, kingdom
+roi: souverain, monarque, king, ruler, monarch
+reine: souveraine, queen
+chef: dirigeant, commandant, capitaine, commander, captain, boss, chief, leader
+meneur: diriger, commandement, autorité, charisme, lead, leadership, authority, charisma
+mage: magicien, sorcier, ensorceleur, wizard, sorcerer, spellcaster, occultiste, warlock
+sorcière: witch, hag
+druide: chaman, druid, shaman
+chevalier: paladin, croisé, knight, crusader
+viking: nordique, scandinave, norse, nordic
+ninja: shinobi, assassin
+samouraï: samurai, ronin
+voleur: roublard, cambrioleur, larcin, voler, rogue, thief, burglar, steal, cambriolage, braquage, heist, robbery
+soigneur: guérisseur, médecin, docteur, clerc, prêtre, healer, doctor, medic, cleric, priest
+soin: soigner, guérir, guérison, médical, médecine, premiers secours, heal, healing, cure, medical, medicine, first aid, remède, médicament, remedy
+marin: matelot, navigateur, équipage, sailor, seaman, crew
+pirate: corsaire, flibustier, boucanier, buccaneer, corsair
+bandit: hors-la-loi, brigand, criminel, outlaw, criminal
+police: policier, shérif, gendarme, sheriff, cop, marshal
+garde: gardien, sentinelle, soldat, guard, sentry, guardian, escorte, garde du corps, escort, bodyguard
+prisonnier: prison, captif, otage, détenu, prisoner, jail, captive
+serviteur: domestique, valet, servant
+musicien: barde, ménestrel, troubadour, musician, minstrel, bard
+joueur: joueuse, maître du jeu, mj, player, game master, gm
+scientifique: science, savant, chercheur, scientist, researcher
+espion: espionnage, espionne, agent, spy, espionage
+fermier: agriculteur, agriculture, paysan, paysanne, ferme, récolte, farmer, farm, farming, harvest, peasant
+pêche: pêcher, pêcheur, fishing, fisherman
+artisan: ouvrier, artisanat, fabriquer, fabrication, craftsman, craft, crafting, worker
+forge: forgeron, enclume, blacksmith, smith, anvil
+bricolage: réparer, réparation, bricoler, repair, fix, mend
+construction: bâtir, chantier, construire, build, builder
+ami: allié, amitié, compagnon, relation, friend, ally, friendship
+parler: dialogue, discussion, discuter, conversation, bulle, talk, speak, speech, speech bubble
+persuasion: persuader, convaincre, négocier, négociation, diplomatie, bluff, mensonge, mentir, persuade, convince, negotiate, negotiation, diplomacy, lie, deception, marchander, haggle, bargain
+intimidation: intimider, menacer, menace, intimidate, threaten
+
+# Corps
+main: paume, hand, palm
+barbe: barbu, beard, bearded
+cornes: corne, cornu, horn, horns, horned
+ailes: aile, ailé, wing, wings, winged
+griffes: griffe, griffure, griffer, claw, claws, scratch
+crocs: croc, canine, morsure, mordre, fang, fangs, bite
+dent: dentaire, tooth, teeth
+patte: empreinte, trace, paw, pawprint, footprint, track
+os: ossements, squelette, bone, bones
+crâne: tête de mort, skull
+
+# Savoir, livres et quêtes
+livre: bouquin, ouvrage, lire, lecture, book, tome, read, reading, lecteur, reader
+savoir: connaissance, connaissances, érudition, étude, étudier, apprendre, apprentissage, culture, knowledge, lore, study, learn, learning
+école: université, académie, élève, étudiant, professeur, prof, school, university, academy, student, teacher
+parchemin: rouleau, document, papyrus, scroll, parchment
+quête: mission, aventure, objectif, quest, adventure, objective, journal de quêtes, quest log
+fiche: feuille de personnage, character sheet, sheet
+lettre: courrier, poste, missive, enveloppe, message, letter, mail, envelope
+énigme: devinette, casse-tête, puzzle, riddle
+indice: preuve, piste, trace, clue, evidence, proof
+
+# Objets
+objet: item, object
+trésor: butin, richesse, fortune, treasure, loot, wealth
+coffre: malle, chest, trunk
+argent: monnaie, pièce, richesse, prix, money, coin, coins, cash, price
+or: doré, gold, golden
+gemme: pierre précieuse, joyau, diamant, gem, jewel, gemstone, diamond
+cristal: cristaux, crystal, crystals
+bijou: joyau, parure, jewelry, jewellery, jewel, bijoutier, bijouterie, jeweler
+bague: anneau, ring
+collier: pendentif, médaillon, talisman, necklace, pendant
+couronne: crown
+inventaire: sac à dos, sac, affaires, inventory, backpack, bag
+sac: sacoche, bag, pouch
+équipement: matériel, equipment
+vêtement: habit, tenue, mode, clothes, clothing, garment, outfit
+chapeau: couvre-chef, coiffe, hat
+masque: masqué, mask, masked
+chaussure: botte, boot, shoe, footwear
+gant: glove
+outil: tool
+mécanique: engrenage, mécanicien, mécanisme, rouage, machine, technologie, ingénieur, ingénierie, gear, mechanic, mechanical, mechanism, cog, engineer, engineering, technology, mécano
+ressource: matériau, matériaux, composant, ingrédient, récolte, resource, material, component, ingredient
+bois: bûche, planche, wood, log, timber
+verre: glass
+cuir: peau, fourrure, leather, fur, skin
+métal: métallique, acier, fer, ferraille, metal, steel, iron, scrap
+minerai: minéral, ore, mineral
+nourriture: manger, repas, aliment, ration, food, eat, meal, provisions, vivres, supplies
+cuisine: cuisiner, cuisinier, cook, cooking, kitchen
+boisson: boire, drink, beverage
+alcool: bière, vin, rhum, whisky, ale, beer, wine, rum, whiskey, booze, liquor
+chope: pinte, bière, trinquer, boire un coup, mug, tankard, pint, beer, cheers
+bougie: chandelle, cierge, candle
+torche: flambeau, torch
+lampe: lanterne, lamp, lantern
+fumer: tabac, fumée, smoke, tobacco, smoking
+piège: embuscade, trap, ambush
+téléphone: appeler, appel, phone, telephone, call
+radio: communication, communiquer, comms
+informatique: ordinateur, écran, hacker, pirater, piratage, computer, screen, hack, hacking, terminal, code
+robot: androïde, automate, android, automaton
+jouet: enfant, enfance, toy, toys, child, childhood
+fête: festival, festin, célébration, anniversaire, party, feast, celebration
+noël: christmas, xmas
+halloween: citrouille, pumpkin
+cirque: carnaval, fête foraine, circus, carnival
+
+# Jeu et musique
+jeu: jouer, partie, ludique, game, play
+dé: lancer de dé, jet de dé, dice, die, roll
+hasard: aléatoire, tirage, random, luck
+chance: chanceux, luck, lucky
+casino: parier, pari, poker, jeu d'argent, gambling, bet
+carte à jouer: carte, card, playing card
+tarot: arcane, arcanes, cartomancie
+musique: musical, mélodie, chanson, note, music, melody, song, tune
+instrument: instrument de musique, musicien, musician
+ambiance: bande-son, bande sonore, thème, soundtrack, playlist, mood, ambience
+chant: chanter, chanson, chanteur, chanteuse, voix, sing, singer, singing, voice
+
+# Lieux
+lieu: endroit, place, location, spot
+maison: habitation, logis, demeure, bâtiment, house, home, building
+bâtiment: édifice, building
+boutique: magasin, commerce, marchand, échoppe, vendre, acheter, shop, store, merchant, buy, sell, vendeur, vendeuse, commerçant, seller, vendor, trader
+taverne: auberge, bar, bistrot, pub, tavern, inn
+bibliothèque: archives, library, bookcase, librairie, bookshop, bookstore
+carte: plan, cartographie, map
+case: hexagone, tuile, terrain, hex, hexagon, tile
+repère: lieu, épingle, marqueur, position, emplacement, localisation, localiser, vous êtes ici, pin, marker, location, waypoint, point d'apparition, spawn point
+blason: armoiries, écusson, emblème, faction, guilde, ordre, clan, héraldique, crest, emblem, coat of arms, heraldry, guild, bouclier, écu, shield
+guilde: confrérie, association, guild, brotherhood
+ville: cité, urbain, city, town, urban
+village: hameau, bourg
+château: forteresse, fort, citadelle, castle, fortress, keep
+tour: donjon, tower
+donjon: souterrain, cachot, oubliettes, dungeon, underground
+labyrinthe: dédale, maze, labyrinth
+grotte: caverne, antre, tanière, cave, cavern, den, lair
+mine: mineur, minage, pioche, miner, mining, pickaxe
+port: quai, dock, capitainerie, harbor, harbour
+ancre: mouillage, anchor
+campement: camp, camper, bivouac, tente, camping, campfire, tent
+ruine: vestige, détruit, abandonné, ruin, ruins, abandoned, brèche, effondré, collapsed
+tombe: cimetière, tombeau, enterrement, sépulture, grave, graveyard, tomb, cemetery, burial, deuil, mourning
+temple: sanctuaire, autel, shrine
+porte: entrée, door, doorway, entrance
+antiquité: antique, romain, grec, ancient, roman, greek
+égypte: égyptien, egypt, egyptian
+japon: japonais, asie, nippon, japan, japanese, asia
+abri: refuge, cachette, se réfugier, shelter, refuge, haven, planque, repaire, safehouse, safe house, hideout
+base: avant-poste, station, outpost
+décor: mobilier, meuble, scenery, furniture
+mur: muraille, paroi, wall
+panneau: pancarte, affiche, sign, board
+voyage: voyager, randonnée, explorer, exploration, route, chemin, travel, hike, hiking, explore, journey, trip, voyageur, randonneur, traveler, traveller, hiker
+grimper: escalader, escalade, climb, climbing
+drapeau: bannière, étendard, fanion, flag, banner
+territoire: conquête, contrôler, territory, conquest
+
+# Créatures
+créature: monstre, bestiaire, ennemi, creature, monster, bestiary, enemy
+animal: animaux, bête, faune, beast, wildlife
+oiseau: volatile, bird
+poisson: fish
+insecte: bestiole, bug, insect
+reptile: lézard, lizard
+dinosaure: préhistoire, préhistorique, dinosaur, prehistoric, dino
+dragon: draconique, drake, wyvern
+mort-vivant: revenant, undead
+fantôme: spectre, revenant, hanté, esprit, ghost, spirit, specter, haunted
+vampire: vampirique, buveur de sang, vampiric, dracula
+démon: diable, enfer, démoniaque, demon, devil, hell, fiend
+ange: angélique, angel, angelic, céleste, celestial
+fée: féerie, fairy, fey, pixie
+elfe: elfique, elf, elven
+nain: dwarf, dwarven
+extraterrestre: alien, martien, ovni, ufo
+familier: compagnon, apprivoiser, dressage, dresser, pet, familiar, companion, tame, dompter, dompteur, tamer
+cheval: chevaux, monture, chevaucher, équitation, équestre, horse, mount, ride, riding, cavalier, cavalerie, rider
+bétail: élevage, ferme, farm, livestock
+chasse: chasser, chasseur, hunt, hunting, hunter
+pistage: pister, suivre, traquer, tracking, tracker
+survie: survivre, survivant, survival, survive, survivor
+tentacule: tentacle
+œuf: éclosion, éclore, egg, hatch
+loup: lycanthrope, loup-garou, wolf, wolves, werewolf
+chat: félin, cat, feline
+chien: canin, dog, canine
+taureau: bœuf, buffle, vache, bull, ox, cow
+cerf: biche, daim, deer, stag, antlers
+chèvre: bouc, goat
+chouette: hibou, owl
+grenouille: crapaud, frog, toad
+pieuvre: poulpe, calmar, octopus, squid
+
+# Véhicules
+véhicule: transport, se déplacer, conduire, vehicle, transportation, drive
+bateau: navire, voilier, embarcation, naviguer, navigation, boat, ship, vessel, sail, sailing
+avion: voler, vol, aérien, aviation, pilote, plane, aircraft, airplane, flying, pilot
+vaisseau: fusée, spaceship, spacecraft, starship, rocket
+train: rail, chemin de fer, railway, railroad, gare, station
+voiture: automobile, auto, car
+moto: motocyclette, motorbike, motorcycle
+vélo: bicyclette, bike, bicycle
+chariot: charrette, attelage, wagon, carriage, calèche, carrosse, roue, coach, wheel
+vapeur: steam

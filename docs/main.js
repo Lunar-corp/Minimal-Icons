@@ -1,7 +1,13 @@
 // The same ?v= as this script: scripts/icons.mjs changes it with the content.
-const { prefix, icons, categories } = await fetch(`./mrp.json${new URL(import.meta.url).search}`).then((r) => r.json());
+const version = new URL(import.meta.url).search;
+const load = (file) => fetch(`./${file}${version}`).then((r) => r.json());
+const [{ prefix, icons, categories }, { genres, icons: tags }, { createSearch }] = await Promise.all([
+  load('mrp.json'), load('tags.json'), import(`./search.js${version}`),
+]);
+const search = createSearch(Object.entries(tags).map(([name, entry]) => ({ name, ...entry })));
 const form = document.querySelector('form');
 const status = document.querySelector('#status');
+const items = [];
 let timer;
 
 /** The icon as the app draws it: every stroke at the chosen width. */
@@ -24,14 +30,19 @@ async function copy(text, message) {
   timer = setTimeout(() => (status.textContent = ''), 2000);
 }
 
+for (const genre of genres) form.genre.add(new Option(genre[0].toUpperCase() + genre.slice(1), genre));
+
 for (const [group, names] of Object.entries(categories)) {
-  const list = document.querySelector(`[data-group="${group}"] ul`);
+  const section = document.querySelector(`[data-group="${group}"]`);
+  const list = section.querySelector('ul');
+  form.category.add(new Option(section.querySelector('h2').textContent, group));
   for (const name of names) {
     const item = document.createElement('li');
     item.dataset.name = name;
-    item.innerHTML = `<span class="glyph"></span><span class="name">${name}</span>
+    item.innerHTML = `<span class="glyph"></span><span class="name">${name}</span><span class="label">${tags[name].label}</span>
       <span class="actions"><button type="button" data-copy="name">Nom</button><button type="button" data-copy="svg">SVG</button></span>`;
     list.append(item);
+    items.push({ item, name, group });
   }
   list.addEventListener('click', ({ target }) => {
     const kind = target.dataset.copy;
@@ -42,17 +53,31 @@ for (const [group, names] of Object.entries(categories)) {
   });
 }
 
-function render() {
-  const query = form.search.value.trim().toLowerCase();
+const plural = (count) => `${count} icône${count > 1 ? 's' : ''}`;
+
+function draw() {
   document.body.style.setProperty('--icon', form.colour.value);
-  for (const item of document.querySelectorAll('li')) {
-    item.hidden = !item.dataset.name.includes(query);
-    item.querySelector('.glyph').innerHTML = toSvg(item.dataset.name);
-  }
-  for (const section of document.querySelectorAll('section')) section.hidden = !section.querySelector('li:not([hidden])');
-  document.querySelector('#empty').hidden = !!document.querySelector('section:not([hidden])');
+  for (const { item, name } of items) item.querySelector('.glyph').innerHTML = toSvg(name);
 }
 
-form.addEventListener('input', render);
+function filter() {
+  const { names, all } = search(form.search.value);
+  const category = form.category.value;
+  const genre = form.genre.value;
+  const shown = items.filter(({ item, name, group }) => {
+    item.hidden = !names.has(name) || (category && category !== group) || (genre && !tags[name].genres.includes(genre));
+    return !item.hidden;
+  }).length;
+  for (const section of document.querySelectorAll('section')) section.hidden = !section.querySelector('li:not([hidden])');
+  document.querySelector('main').classList.toggle('found', Boolean(genre || form.search.value.trim()));
+  document.querySelector('#empty').hidden = names.size > 0;
+  let count = shown ? plural(shown) : 'Aucune icône';
+  if (!shown && names.size) count += ` avec ces filtres, ${plural(names.size)} sans eux`;
+  else if (!all && shown) count = `Aucune icône n’a tous ces mots. Les plus proches : ${count}`;
+  document.querySelector('#count').textContent = count;
+}
+
+form.addEventListener('input', ({ target }) => (['size', 'stroke', 'colour'].includes(target.name) ? draw() : filter()));
 form.addEventListener('submit', (event) => event.preventDefault());
-render();
+draw();
+filter();
