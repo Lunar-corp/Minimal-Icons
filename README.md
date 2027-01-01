@@ -21,6 +21,7 @@ Les icônes dessinées pour [Minimal Roleplay](https://minimalroleplay.com), au 
   - `docs/icons/items/` : les objets.
   - `docs/icons/library/` : les livres et les parchemins, avec le signe de ce qu'ils contiennent.
   - `docs/icons/tabletop/` : les cartes à jouer, avec le signe tiré.
+  - `docs/icons/materials/` : les ressources qu'on ramasse, qu'on fond ou qu'on échange.
   - `docs/icons/creatures/` : les créatures.
   - `docs/icons/places/` : les lieux, un même toit pour les maisons, une même arche pour les lieux sombres.
   - `docs/icons/vehicles/` : les véhicules.
@@ -57,6 +58,6 @@ node scripts/icons.mjs
 
 Un orbe est un anneau de 10 px de rayon que son élément traverse ou brise. L'étoile de `orb-light` est celle de Lucide, et la flamme de `orb-fire` part de la sienne (licence ISC).
 
-Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `book`, `box`, `car`, `circle-dashed`, `cloud-lightning`, `club`, `cone`, `crown`, `diamond`, `dices`, `droplet`, `eighth-note`, `eye`, `file`, `flame`, `flask-conical`, `flask-round`, `ghost`, `hand`, `hand-platter`, `heart`, `hexagon`, `hourglass`, `house`, `lock`, `lock-keyhole-open`, `map-pin`, `map-pin-house`, `message-square`, `moon`, `mountain`, `paw-print`, `percent`, `playing-card`, `rotate-cw`, `scroll`, `shell`, `shield`, `shield-cog-corner`, `skull`, `spade`, `sparkle`, `sprout`, `square-terminal`, `star`, `sun-snow`, `sword`, `tornado`, `tree-palm`, `user-round-plus`, `virus`, `wrench` et `zap`. Les petits signes ajoutés en bas à droite suivent la place de `image-plus` et de `map-pin-house`.
+Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `bone`, `book`, `box`, `car`, `circle-dashed`, `cloud-lightning`, `club`, `cone`, `crown`, `diamond`, `dices`, `droplet`, `eighth-note`, `eye`, `file`, `flame`, `flask-conical`, `flask-round`, `ghost`, `hand`, `hand-platter`, `heart`, `hexagon`, `hourglass`, `house`, `lock`, `lock-keyhole-open`, `map-pin`, `map-pin-house`, `message-square`, `moon`, `mountain`, `paw-print`, `percent`, `playing-card`, `rotate-cw`, `scroll`, `shell`, `shield`, `shield-cog-corner`, `skull`, `spade`, `sparkle`, `sprout`, `square-terminal`, `star`, `sun-snow`, `sword`, `tornado`, `tree-palm`, `user-round-plus`, `virus`, `wrench` et `zap`. Les petits signes ajoutés en bas à droite suivent la place de `image-plus` et de `map-pin-house`.
 
 Pour utiliser une de ces icônes dans l'app, copier son fichier dans `client/app/assets/icons` : `potion-mana.svg` devient `<Icon name="mrp:potion-mana" />`.
