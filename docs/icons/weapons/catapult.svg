@@ -4,5 +4,5 @@
   <path d="M3 15.5h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M9 15.5 12 8.5l3 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M17.5 15.5 7 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M8.5 3.5Q8 6.5 5 7Q2 5 4 2.5Q6.5 1 8.5 3.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M8.5 3.5Q8 6.5 5 7Q2 5 4 2.5Q6.5 1.1 8.5 3.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 </svg>
