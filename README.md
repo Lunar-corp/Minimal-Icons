@@ -10,7 +10,7 @@ Les icônes dessinées pour [Minimal Roleplay](https://minimalroleplay.com), au 
 - `docs/icons/elements/` : des orbes pour la magie (feu, glace, foudre, eau, air, terre, lumière, ténèbres, nature, poison, séisme, son, temps, esprit, vie). L'app ne les utilise pas encore.
 - Des familles pour le jeu de rôle, tous genres confondus. L'app ne les utilise pas encore :
   - `docs/icons/dice/` : les dés, et les résultats d'un jet sur un même d20 : son contour ou son coin change.
-  - `docs/icons/races/` : les races, une même tête de face : ses oreilles, ses cornes ou sa bouche changent.
+  - `docs/icons/races/` : les races, une tête posée sur les mêmes épaules : ses oreilles, ses cornes ou sa bouche changent.
   - `docs/icons/classes/` : les classes, une même tête reconnue à ce qu'elle porte.
   - `docs/icons/roles/` : les rôles et les métiers, un personnage et le signe de ce qu'il fait.
   - `docs/icons/skills/` : les compétences : un geste, un objet, un personnage en action, ou ce qui occupe une tête de profil.
