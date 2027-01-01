@@ -22,6 +22,7 @@ Les icônes dessinées pour [Minimal Roleplay](https://minimalroleplay.com), au 
   - `docs/icons/items/` : les objets, et une même fiole avec le signe de la potion.
   - `docs/icons/library/` : les livres et les parchemins, avec le signe de ce qu'ils contiennent.
   - `docs/icons/tabletop/` : la table de jeu : les cartes avec le signe tiré, le pion, les phases de la lune.
+  - `docs/icons/music/` : les ambiances musicales : une même note, et le signe de la scène.
   - `docs/icons/materials/` : les ressources qu'on ramasse, qu'on fond ou qu'on échange.
   - `docs/icons/creatures/` : les créatures, les animaux debout de profil, et les œufs avec le signe de ce qui va en sortir.
   - `docs/icons/places/` : les lieux : une même maison avec l'enseigne du métier, une même arche pour les lieux sombres.

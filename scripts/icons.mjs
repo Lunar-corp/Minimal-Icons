@@ -13,8 +13,8 @@ const OUTPUT = join(SITE, 'mrp.json');
 const GROUPS = [
   'app',
   'elements', 'dice', 'races', 'classes', 'roles', 'skills', 'stats', 'conditions', 'magic', 'weapons',
-  'equipment', 'items', 'library', 'tabletop', 'materials', 'creatures', 'places', 'scenery', 'hazards',
-  'vehicles', 'factions', 'terrain', 'pins',
+  'equipment', 'items', 'library', 'tabletop', 'music', 'materials', 'creatures', 'places', 'scenery',
+  'hazards', 'vehicles', 'factions', 'terrain', 'pins',
   'reserve',
 ];
 const APP_DIR = 'client/app/assets/icons';
