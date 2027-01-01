@@ -1,6 +1,6 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M12 2v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M8 6h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M10 6L10 14L11.501 16.251A.6 .6 0 0 0 12.499 16.251L14 14L14 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M6.5 16.625A9 3 0 1 0 17.5 16.625" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M9.887 7.072L14.284 2.675A0.6 0.6 0 0 1 14.591 2.511L17.066 2.016A0.6 0.6 0 0 1 17.771 2.722L17.277 5.197A0.6 0.6 0 0 1 17.112 5.504L12.716 9.901A0.6 0.6 0 0 1 11.867 9.901L9.887 7.921A0.6 0.6 0 0 1 9.887 7.072z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M8.049 6.082L13.706 11.739" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M10.877 8.911L7.483 12.305" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="12" cy="19" rx="9" ry="3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 </svg>

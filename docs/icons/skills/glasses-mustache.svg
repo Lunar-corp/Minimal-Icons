@@ -2,5 +2,5 @@
   <circle cx="6" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="18" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M10 7a2 2 0 0 1 4 0" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M11.606 15.632Q8.803 13.197 6 16Q4.777 17.223 2.888 17.116A.6 .6 0 0 0 2.296 17.935Q3.498 21 7 21Q10.425 21 11.651 18.8A.4 .4 0 0 1 12.349 18.8Q13.575 21 17 21Q20.502 21 21.704 17.935A.6 .6 0 0 0 21.112 17.116Q19.223 17.223 18 16Q15.197 13.197 12.394 15.632A.6 .6 0 0 1 11.606 15.632z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M11.621 15.668Q8.81 13.377 6 16Q4.777 17.223 2.888 17.116A.6 .6 0 0 0 2.296 17.935Q3.498 21 7 21Q10.425 21 11.651 18.8A.4 .4 0 0 1 12.349 18.8Q13.575 21 17 21Q20.502 21 21.704 17.935A.6 .6 0 0 0 21.112 17.116Q19.223 17.223 18 16Q15.19 13.377 12.379 15.668A.6 .6 0 0 1 11.621 15.668z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 </svg>

@@ -10,14 +10,14 @@ Les icônes dessinées pour [Minimal Roleplay](https://minimalroleplay.com), au 
 - `docs/icons/elements/` : huit orbes élémentaires pour la magie (feu, glace, foudre, eau, air, terre, lumière, ténèbres). L'app ne les utilise pas encore.
 - Dix familles pour le jeu de rôle, tous genres confondus. L'app ne les utilise pas encore :
   - `docs/icons/dice/` : les dés, et les résultats d'un jet sur un même d20 : son contour ou son coin change.
-  - `docs/icons/conditions/` : les états, sur un même visage : son contour, ses yeux ou sa bouche changent.
+  - `docs/icons/conditions/` : les états, sur un même visage : son contour, ses yeux ou sa bouche changent. Seule la chute montre quelqu'un en entier.
   - `docs/icons/skills/` : les compétences.
   - `docs/icons/classes/` : les classes, une même tête reconnue à ce qu'elle porte.
   - `docs/icons/magic/` : les sorts, qui sortent d'un même cercle tracé au sol.
   - `docs/icons/weapons/` : les armes et les armures.
   - `docs/icons/items/` : les objets.
   - `docs/icons/creatures/` : les créatures.
-  - `docs/icons/places/` : les lieux.
+  - `docs/icons/places/` : les lieux, un même toit pour les maisons, une même arche pour les lieux sombres.
   - `docs/icons/vehicles/` : les véhicules.
 - `docs/icons/reserve/` : les dessins d'avant la 1.0, convertis au même format. L'app ne les utilise pas aujourd'hui.
 - `docs/mrp.json` : toutes les icônes dans un seul fichier, au format Iconify, préfixe `mrp`. Il est généré.
@@ -49,6 +49,6 @@ node scripts/icons.mjs
 
 Un orbe est un anneau de 10 px de rayon que son élément traverse ou brise. L'étoile de `orb-light` est celle de Lucide, et la flamme de `orb-fire` part de la sienne (licence ISC).
 
-Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `book`, `box`, `car`, `chevrons-up`, `circle-dashed`, `cloud-lightning`, `cone`, `diamond`, `dices`, `eighth-note`, `eye`, `file`, `flame`, `flask-conical`, `flask-round`, `ghost`, `heart`, `hourglass`, `house`, `lock`, `lock-keyhole-open`, `message-square`, `moon`, `mountain`, `percent`, `rotate-cw`, `shield`, `skull`, `snowflake`, `sprout`, `square-terminal`, `sun-snow`, `tornado`, `tree-palm` et `virus`. Les petits signes ajoutés (coche, plus, flèche) suivent la place de `image-plus`.
+Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `book`, `box`, `car`, `circle-dashed`, `cloud-lightning`, `cone`, `diamond`, `dices`, `eighth-note`, `eye`, `file`, `flame`, `flask-conical`, `flask-round`, `ghost`, `hand`, `heart`, `hourglass`, `house`, `lock`, `lock-keyhole-open`, `message-square`, `moon`, `mountain`, `percent`, `rotate-cw`, `shield`, `skull`, `sprout`, `square-terminal`, `sun-snow`, `tornado`, `tree-palm` et `virus`. Les petits signes ajoutés (coche, plus, flèche) suivent la place de `image-plus`.
 
 Pour utiliser une de ces icônes dans l'app, copier son fichier dans `client/app/assets/icons` : `potion-mana.svg` devient `<Icon name="mrp:potion-mana" />`.

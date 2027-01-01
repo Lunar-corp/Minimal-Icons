@@ -3,5 +3,5 @@
   <path d="M7 13Q8 6 11 4Q13.036 2.643 15.532 2.207A1 1 0 0 1 16.539 3.742Q15.34 5.561 15.963 6.924A1 1 0 0 1 16.024 7.097L17.5 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M4 22q3-1.6 3-4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M20 22q-3-1.6-3-4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M10.5 20q1.5 1.2 3 0" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M10.7 20q1.3 1 2.6 0" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 </svg>

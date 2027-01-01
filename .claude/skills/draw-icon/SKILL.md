@@ -74,11 +74,15 @@ size, and let its outline change. The faces of `conditions` burn, melt or freeze
 roof, and what stands under it says the trade.
 
 Long guns lie flat, their barrel a single stroke. Blades are drawn upright, then turned by 45° to lie on the diagonal of Lucide's
-`sword`.
+`sword`. Short strokes around a disc make a gear, a sun or a virus: a spiked ball is a star. A ring in a rounded box makes a webcam,
+whatever the helmet.
 
 Then have the series read blind: a sub-agent gets one sheet, the icons at 16 and 24 px in a shuffled order among two or three of
 Lucide's, without a name or a word of context, and gives for each its first guess, how sure it is, and any other reading. Lucide's
-own objects get 50 to 95 % there. A miss calls for another idea; after two misses the subject is dropped and noted.
+own objects get 50 to 95 % there. At 16 px the first guess must name the subject, or a thing of the same kind. Under 60 %, ask a second
+reader: one icon in five failed then. A miss calls for another idea; after two misses the subject is dropped and noted. Drawing the whole
+instead of a part, or turning it, often saves it: a T. rex went from 35 to 80 % once its head got a body, and a walking robot seen from
+the front was a stool, from the side a robot.
 
 ## 4. What a drawing can say by accident
 
@@ -88,12 +92,14 @@ Look for a second reading before showing anything, above all with symmetrical sh
 - a triangle or an A in a circle: anarchy, or a famous film;
 - a pointed slit between two arcs: a sexual reading;
 - a circle on an upward crescent: a person. Facets meeting in a Y: a die or a box. A bat in a circle: a superhero;
-- a pointed hood with a slit, real runes, a disc on a hanging banner, crossed hammers, a straight raised arm: extremist signs;
-- a hooked or long nose, a brimmed hat over a long beard, a face or a mask under a pointed roof, an ape: racist caricature;
-- a shaft between two rounds, a domed tip, an oval split or nested in another, an oval with a tail, two rounds under a point: a
-  sexual reading, by far the most frequent one;
+- a pointed hood with a slit, a pointed head with two dots for eyes, real runes, a disc on a hanging banner, crossed hammers, a
+  straight raised arm: extremist signs;
+- a hooked or long nose, a brimmed hat over a long beard or a lock of hair beside the face, an ape: racist caricature. A face under a
+  pointed roof too, and two signs are enough to make one;
+- a shaft between two rounds, a domed tip, a ring in the middle of a dome, a rounded rod with short strokes around it, an oval split
+  or nested in another, an oval with a tail, two rounds under a point: a sexual reading, by far the most frequent one;
 - a cross above a ring, a star in an open crescent, a dome with a dot, a stick or a flag on top: a religion;
-- a post and its beam, a person behind bars, a band over the eyes: an execution, a prisoner;
+- a post and its beam, a person behind bars: an execution, a prisoner;
 - stacked rounded layers: a burger, or worse. Two dots above a line: a face, wherever they are.
 
 An uneven drawing breaks a false face or a false body: the floating island of `places` was a spinning top until its two sides differed.

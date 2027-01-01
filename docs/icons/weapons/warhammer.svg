@@ -1,4 +1,6 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M12 22V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M4.6 3L8.687 3A.6 .6 0 0 1 9.172 3.246Q10.086 4.5 11 4.5L12.5 4.5Q13.873 4.5 14.827 3.244A.6 .6 0 0 1 15.33 3.007Q18.988 3.162 20.562 6.79A.6 .6 0 0 1 19.897 7.617Q17.682 7.189 15.467 9.485A.6 .6 0 0 1 14.591 9.472Q13.708 8.5 12.5 8.5L11 8.5Q10.086 8.5 9.172 9.754A.6 .6 0 0 1 8.687 10L4.6 10A.6 .6 0 0 1 4 9.4L4 3.6A.6 .6 0 0 1 4.6 3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M13.202 2.595L21.405 10.798A1.2 1.2 0 0 1 21.405 12.495L17.798 16.101A1.2 1.2 0 0 1 16.101 16.101L7.899 7.899A1.2 1.2 0 0 1 7.899 6.202L11.505 2.595A1.2 1.2 0 0 1 13.202 2.595z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M15.182 4.575L9.879 9.879" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M19.425 8.818L14.121 14.121" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M12 12L2.454 21.546" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 </svg>
