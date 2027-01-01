@@ -3,7 +3,7 @@
   <path d="M7 10v5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M7 15l-3 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M7 15l3 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M7 10L10.52 10.391A1 1 0 0 0 11.622 9.521L12 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M7 10L10.495 10.388A1 1 0 0 0 11.601 9.494L12 5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M10 5.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M16.702 5.008L20.056 2.661A.6 .6 0 0 1 21 3.152L21 7.848A.6 .6 0 0 1 20.056 8.339L16.702 5.992A.6 .6 0 0 1 16.702 5.008z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 </svg>
