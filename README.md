@@ -24,6 +24,7 @@ Les icônes dessinées pour [Minimal Roleplay](https://minimalroleplay.com), au 
   - `docs/icons/materials/` : les ressources qu'on ramasse, qu'on fond ou qu'on échange.
   - `docs/icons/creatures/` : les créatures, les animaux debout de profil, et les œufs avec le signe de ce qui va en sortir.
   - `docs/icons/places/` : les lieux : une même maison avec l'enseigne du métier, une même arche pour les lieux sombres.
+  - `docs/icons/scenery/` : le décor qu'on pose sur le plan d'un donjon, d'une rue ou d'un manoir.
   - `docs/icons/hazards/` : les dangers et les pièges : un même panneau, et le signe de ce qui fait mal.
   - `docs/icons/vehicles/` : les véhicules.
   - `docs/icons/factions/` : les blasons des factions, un même bouclier et son emblème.
