@@ -1941,6 +1941,56 @@
       "width": 24,
       "height": 24
     },
+    "card-bolt": {
+      "body": "<path d=\"M7 2L17 2A2 2 0 0 1 19 4L19 20A2 2 0 0 1 17 22L7 22A2 2 0 0 1 5 20L5 4A2 2 0 0 1 7 2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M13.722 8.48a0.66 0.66 0 0 0 -1.089 -0.687l-3.96 3.96A0.66 0.66 0 0 0 9.14 12.88h1.761a0.22 0.22 0 0 1 0.207 0.293L10.278 15.52a0.66 0.66 0 0 0 1.089 0.686l3.96 -3.96A0.66 0.66 0 0 0 14.86 11.12h-1.759a0.22 0.22 0 0 1 -0.208 -0.293z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "card-club": {
+      "body": "<path d=\"M7 2L17 2A2 2 0 0 1 19 4L19 20A2 2 0 0 1 17 22L7 22A2 2 0 0 1 5 20L5 4A2 2 0 0 1 7 2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M14.112 10.82a2.2 2.2 0 1 0 -4.224 0A2.2 2.2 0 1 0 12 14.264a2.2 2.2 0 1 0 2.112 -3.44Z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 14.264V16\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "card-crown": {
+      "body": "<path d=\"M7 2L17 2A2 2 0 0 1 19 4L19 20A2 2 0 0 1 17 22L7 22A2 2 0 0 1 5 20L5 4A2 2 0 0 1 7 2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M11.825 8.506a0.2 0.2 0 0 1 0.35 0L13.356 10.748a0.4 0.4 0 0 0 0.606 0.118L15.673 9.4a0.2 0.2 0 0 1 0.319 0.208l-1.134 4.098a0.4 0.4 0 0 1 -0.382 0.294H9.524a0.4 0.4 0 0 1 -0.383 -0.294L8.008 9.608a0.2 0.2 0 0 1 0.319 -0.208l1.71 1.466a0.4 0.4 0 0 0 0.606 -0.118z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M9.2 15.6h5.6\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "card-flame": {
+      "body": "<path d=\"M7 2L17 2A2 2 0 0 1 19 4L19 20A2 2 0 0 1 17 22L7 22A2 2 0 0 1 5 20L5 4A2 2 0 0 1 7 2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 7.63q0.46 1.84 1.84 2.99t1.38 2.53a0.46 0.46 0 0 1 -6.44 0 2.3 2.3 0 0 1 0.46 -1.38 0.46 0.46 0 0 0 2.3 0c0 -0.92 -0.69 -1.38 -0.69 -2.3q0 -0.92 1.15 -1.84\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "card-heart": {
+      "body": "<path d=\"M7 2L17 2A2 2 0 0 1 19 4L19 20A2 2 0 0 1 17 22L7 22A2 2 0 0 1 5 20L5 4A2 2 0 0 1 7 2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8 10.88a2.2 2.2 0 0 1 3.836 -1.47 0.224 0.224 0 0 0 0.327 0A2.196 2.196 0 0 1 16 10.88c0 0.916 -0.6 1.6 -1.2 2.2l-2.197 2.125a0.8 0.8 0 0 1 -1.2 0.008L9.2 13.08c-0.6 -0.6 -1.2 -1.28 -1.2 -2.2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "card-question-mark": {
+      "body": "<path d=\"M7 2L17 2A2 2 0 0 1 19 4L19 20A2 2 0 0 1 17 22L7 22A2 2 0 0 1 5 20L5 4A2 2 0 0 1 7 2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M9.8 9.8a2.3 2.3 0 0 1 4.45.77c0 1.53-2.25 2.2-2.25 2.2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 16h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "card-skull": {
+      "body": "<path d=\"M7 2L17 2A2 2 0 0 1 19 4L19 20A2 2 0 0 1 17 22L7 22A2 2 0 0 1 5 20L5 4A2 2 0 0 1 7 2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M9.875 15.91L9.875 15.815A0.765 0.765 0 0 0 9.55 15.189Q7.75 13.922 7.75 11.575A4.25 4.25 0 0 1 16.25 11.575Q16.25 13.922 14.45 15.189A0.765 0.765 0 0 0 14.125 15.815L14.125 15.91A0.765 0.765 0 0 1 13.36 16.675L10.64 16.675A0.765 0.765 0 0 1 9.875 15.91z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M10.4 11.7h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M13.6 11.7h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "card-spade": {
+      "body": "<path d=\"M7 2L17 2A2 2 0 0 1 19 4L19 20A2 2 0 0 1 17 22L7 22A2 2 0 0 1 5 20L5 4A2 2 0 0 1 7 2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 14.4v1.6\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8 13a2.2 2.2 0 0 0 3.836 1.47 0.24 0.24 0 0 1 0.327 0A2.2 2.2 0 0 0 16 13c0 -0.916 -0.6 -1.6 -1.2 -2.2l-2.197 -2.125a0.8 0.8 0 0 0 -1.2 -0.008L9.2 10.8c-0.6 0.6 -1.2 1.28 -1.2 2.2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "card-star": {
+      "body": "<path d=\"M7 2L17 2A2 2 0 0 1 19 4L19 20A2 2 0 0 1 17 22L7 22A2 2 0 0 1 5 20L5 4A2 2 0 0 1 7 2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M11.81 8.038a0.212 0.212 0 0 1 0.38 0l0.924 1.872a0.848 0.848 0 0 0 0.638 0.464l2.066 0.302a0.212 0.212 0 0 1 0.118 0.362l-1.494 1.455a0.848 0.848 0 0 0 -0.244 0.751l0.353 2.056a0.212 0.212 0 0 1 -0.308 0.224l-1.847 -0.971a0.848 0.848 0 0 0 -0.789 0L9.758 15.524a0.212 0.212 0 0 1 -0.308 -0.224l0.352 -2.056a0.848 0.848 0 0 0 -0.244 -0.752L8.064 11.038a0.212 0.212 0 0 1 0.118 -0.362l2.066 -0.302a0.848 0.848 0 0 0 0.639 -0.464z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "card-sun": {
+      "body": "<path d=\"M7 2L17 2A2 2 0 0 1 19 4L19 20A2 2 0 0 1 17 22L7 22A2 2 0 0 1 5 20L5 4A2 2 0 0 1 7 2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <circle cx=\"12\" cy=\"12\" r=\"1.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 7.5v.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 16v.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.8 8.8l.3.3\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M14.9 14.9l.3.3\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M15.2 8.8l-.3.3\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M9.1 14.9l-.3.3\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
     "alien": {
       "body": "<path d=\"M12 2Q21 2 21 10Q21 15.5 16 19.5Q14 22 12 22Q10 22 8 19.5Q3 15.5 3 10Q3 2 12 2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M7.355 10.021Q10.753 10.288 10.983 13.949A.5 .5 0 0 1 10.445 14.479Q7.047 14.212 6.817 10.551A.5 .5 0 0 1 7.355 10.021z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M16.645 10.021Q13.247 10.288 13.017 13.949A.5 .5 0 0 0 13.555 14.479Q16.953 14.212 17.183 10.551A.5 .5 0 0 0 16.645 10.021z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
       "width": 24,
@@ -2956,6 +3006,18 @@
       "scroll-flame",
       "scroll-question-mark",
       "scroll-star"
+    ],
+    "tabletop": [
+      "card-bolt",
+      "card-club",
+      "card-crown",
+      "card-flame",
+      "card-heart",
+      "card-question-mark",
+      "card-skull",
+      "card-spade",
+      "card-star",
+      "card-sun"
     ],
     "creatures": [
       "alien",
