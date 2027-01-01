@@ -7,18 +7,26 @@ Les icônes dessinées pour [Minimal Roleplay](https://minimalroleplay.com), au 
 ## Contenu
 
 - `docs/icons/app/` : les icônes utilisées dans l'app, copiées depuis `client/app/assets/icons`. Ne pas les modifier ici, la prochaine copie les écraserait.
-- `docs/icons/elements/` : huit orbes élémentaires pour la magie (feu, glace, foudre, eau, air, terre, lumière, ténèbres). L'app ne les utilise pas encore.
-- Dix familles pour le jeu de rôle, tous genres confondus. L'app ne les utilise pas encore :
+- `docs/icons/elements/` : des orbes pour la magie (feu, glace, foudre, eau, air, terre, lumière, ténèbres, nature, poison, séisme, son, temps, esprit, vie). L'app ne les utilise pas encore.
+- Des familles pour le jeu de rôle, tous genres confondus. L'app ne les utilise pas encore :
   - `docs/icons/dice/` : les dés, et les résultats d'un jet sur un même d20 : son contour ou son coin change.
-  - `docs/icons/conditions/` : les états, sur un même visage : son contour, ses yeux ou sa bouche changent. Seule la chute montre quelqu'un en entier.
-  - `docs/icons/skills/` : les compétences.
+  - `docs/icons/races/` : les races, une même tête de face : ses oreilles, ses cornes ou sa bouche changent.
   - `docs/icons/classes/` : les classes, une même tête reconnue à ce qu'elle porte.
-  - `docs/icons/magic/` : les sorts, qui sortent d'un même cercle tracé au sol.
-  - `docs/icons/weapons/` : les armes et les armures.
+  - `docs/icons/roles/` : les rôles et les métiers, un personnage et le signe de ce qu'il fait.
+  - `docs/icons/skills/` : les compétences : un geste, un objet, ou ce qui occupe une tête de profil.
+  - `docs/icons/conditions/` : les états, sur un même visage : son contour, ses yeux ou sa bouche changent. Seule la chute montre quelqu'un en entier.
+  - `docs/icons/magic/` : les sorts, qui sortent d'un même cercle tracé au sol ou d'une paume tendue.
+  - `docs/icons/weapons/` : les armes et les armures, et une même épée avec le signe de son enchantement.
+  - `docs/icons/equipment/` : ce que le personnage porte, et un même bouclier avec le signe de ce à quoi il résiste.
   - `docs/icons/items/` : les objets.
+  - `docs/icons/library/` : les livres et les parchemins, avec le signe de ce qu'ils contiennent.
+  - `docs/icons/tabletop/` : les cartes à jouer, avec le signe tiré.
   - `docs/icons/creatures/` : les créatures.
   - `docs/icons/places/` : les lieux, un même toit pour les maisons, une même arche pour les lieux sombres.
   - `docs/icons/vehicles/` : les véhicules.
+  - `docs/icons/factions/` : les blasons des factions, un même bouclier et son emblème.
+  - `docs/icons/terrain/` : les cases d'une carte à hexagones.
+  - `docs/icons/pins/` : les repères d'une carte, avec le signe de ce qui s'y trouve.
 - `docs/icons/reserve/` : les dessins d'avant la 1.0, convertis au même format. L'app ne les utilise pas aujourd'hui.
 - `docs/mrp.json` : toutes les icônes dans un seul fichier, au format Iconify, préfixe `mrp`. Il est généré.
 - `docs/` : le site, servi tel quel par GitHub Pages.
@@ -49,6 +57,6 @@ node scripts/icons.mjs
 
 Un orbe est un anneau de 10 px de rayon que son élément traverse ou brise. L'étoile de `orb-light` est celle de Lucide, et la flamme de `orb-fire` part de la sienne (licence ISC).
 
-Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `book`, `box`, `car`, `circle-dashed`, `cloud-lightning`, `cone`, `diamond`, `dices`, `eighth-note`, `eye`, `file`, `flame`, `flask-conical`, `flask-round`, `ghost`, `hand`, `heart`, `hourglass`, `house`, `lock`, `lock-keyhole-open`, `message-square`, `moon`, `mountain`, `percent`, `rotate-cw`, `shell`, `shield`, `skull`, `sprout`, `square-terminal`, `sun-snow`, `tornado`, `tree-palm` et `virus`. Les petits signes ajoutés (coche, plus, flèche) suivent la place de `image-plus`.
+Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `book`, `box`, `car`, `circle-dashed`, `cloud-lightning`, `club`, `cone`, `crown`, `diamond`, `dices`, `droplet`, `eighth-note`, `eye`, `file`, `flame`, `flask-conical`, `flask-round`, `ghost`, `hand`, `hand-platter`, `heart`, `hexagon`, `hourglass`, `house`, `lock`, `lock-keyhole-open`, `map-pin`, `map-pin-house`, `message-square`, `moon`, `mountain`, `paw-print`, `percent`, `playing-card`, `rotate-cw`, `scroll`, `shell`, `shield`, `shield-cog-corner`, `skull`, `spade`, `sparkle`, `sprout`, `square-terminal`, `star`, `sun-snow`, `sword`, `tornado`, `tree-palm`, `user-round-plus`, `virus`, `wrench` et `zap`. Les petits signes ajoutés en bas à droite suivent la place de `image-plus` et de `map-pin-house`.
 
 Pour utiliser une de ces icônes dans l'app, copier son fichier dans `client/app/assets/icons` : `potion-mana.svg` devient `<Icon name="mrp:potion-mana" />`.
