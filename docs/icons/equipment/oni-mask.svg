@@ -2,8 +2,8 @@
   <path d="M12 7Q16.727 7 18.326 9.235A1 1 0 0 1 18.512 9.778Q18.898 19.798 12.305 21.908A1 1 0 0 1 11.695 21.908Q5.102 19.798 5.488 9.778A1 1 0 0 1 5.674 9.235Q7.273 7 12 7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M17 7.5Q20.5 7 20 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M7 7.5Q3.5 7 4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M8 12l2.5 1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M16 12L13.5 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M8.4 12l2.1.9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M15.6 12L13.5 12.9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M9 17.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M9.5 17.5v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M14.5 17.5v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
