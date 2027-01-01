@@ -14,6 +14,7 @@ Les icônes dessinées pour [Minimal Roleplay](https://minimalroleplay.com), au 
   - `docs/icons/classes/` : les classes, une même tête reconnue à ce qu'elle porte.
   - `docs/icons/roles/` : les rôles et les métiers, un personnage et le signe de ce qu'il fait.
   - `docs/icons/skills/` : les compétences : un geste, un objet, un personnage en action, ou ce qui occupe une tête de profil.
+  - `docs/icons/stats/` : les valeurs d'une fiche, avec la flèche qui les fait monter ou descendre, et le trophée des succès.
   - `docs/icons/conditions/` : les états, sur un même visage : son contour, ses yeux ou sa bouche changent. Seule la chute montre quelqu'un en entier.
   - `docs/icons/magic/` : les sorts, qui sortent d'un même cercle tracé au sol ou d'une paume tendue.
   - `docs/icons/weapons/` : les armes et les armures, et une même épée avec le signe de son enchantement.
@@ -60,6 +61,6 @@ node scripts/icons.mjs
 
 Un orbe est un anneau de 10 px de rayon que son élément traverse ou brise. L'étoile de `orb-light` est celle de Lucide, et la flamme de `orb-fire` part de la sienne (licence ISC).
 
-Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `bell`, `bone`, `book`, `box`, `car`, `circle-dashed`, `cloud`, `cloud-lightning`, `club`, `cone`, `crown`, `diamond`, `dices`, `droplet`, `egg`, `eighth-note`, `eye`, `file`, `flame`, `flask-conical`, `flask-round`, `ghost`, `hand`, `hand-platter`, `heart`, `hexagon`, `hourglass`, `house`, `leaf`, `lock`, `lock-keyhole-open`, `map-pin`, `map-pin-house`, `message-square`, `moon`, `mountain`, `paw-print`, `percent`, `playing-card`, `rotate-cw`, `scroll`, `shell`, `shield`, `shield-cog-corner`, `shirt`, `skull`, `spade`, `sparkle`, `sprout`, `square-terminal`, `star`, `sun-snow`, `sword`, `tornado`, `tree-palm`, `user-round-plus`, `virus`, `wrench` et `zap`. Les petits signes ajoutés en bas à droite suivent la place de `image-plus` et de `map-pin-house`.
+Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `bell`, `biceps-flexed`, `bone`, `book`, `box`, `car`, `circle-dashed`, `cloud`, `cloud-lightning`, `club`, `cone`, `crown`, `diamond`, `dices`, `droplet`, `egg`, `eighth-note`, `eye`, `file`, `flame`, `flask-conical`, `flask-round`, `ghost`, `hand`, `hand-platter`, `heart`, `hexagon`, `hourglass`, `house`, `leaf`, `lock`, `lock-keyhole-open`, `map-pin`, `map-pin-house`, `message-square`, `moon`, `mountain`, `paw-print`, `percent`, `playing-card`, `rotate-cw`, `scroll`, `shell`, `shield`, `shield-cog-corner`, `shirt`, `skull`, `spade`, `sparkle`, `sprout`, `square-terminal`, `star`, `sun-snow`, `sword`, `tornado`, `tree-palm`, `trophy`, `user-round`, `user-round-plus`, `virus`, `wrench` et `zap`. Les petits signes ajoutés en bas à droite suivent la place de `image-plus` et de `map-pin-house`.
 
 Pour utiliser une de ces icônes dans l'app, copier son fichier dans `client/app/assets/icons` : `potion-mana.svg` devient `<Icon name="mrp:potion-mana" />`.

@@ -12,9 +12,9 @@ const OUTPUT = join(SITE, 'mrp.json');
 // One folder of docs/icons and one section of the page each.
 const GROUPS = [
   'app',
-  'elements', 'dice', 'races', 'classes', 'roles', 'skills', 'conditions', 'magic', 'weapons', 'equipment',
-  'items', 'library', 'tabletop', 'materials', 'creatures', 'places', 'scenery', 'hazards', 'vehicles',
-  'factions', 'terrain', 'pins',
+  'elements', 'dice', 'races', 'classes', 'roles', 'skills', 'stats', 'conditions', 'magic', 'weapons',
+  'equipment', 'items', 'library', 'tabletop', 'materials', 'creatures', 'places', 'scenery', 'hazards',
+  'vehicles', 'factions', 'terrain', 'pins',
   'reserve',
 ];
 const APP_DIR = 'client/app/assets/icons';
