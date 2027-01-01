@@ -24,6 +24,7 @@ Les icônes dessinées pour [Minimal Roleplay](https://minimalroleplay.com), au 
   - `docs/icons/materials/` : les ressources qu'on ramasse, qu'on fond ou qu'on échange.
   - `docs/icons/creatures/` : les créatures.
   - `docs/icons/places/` : les lieux, un même toit pour les maisons, une même arche pour les lieux sombres.
+  - `docs/icons/hazards/` : les dangers et les pièges : un même panneau, et le signe de ce qui fait mal.
   - `docs/icons/vehicles/` : les véhicules.
   - `docs/icons/factions/` : les blasons des factions, un même bouclier et son emblème.
   - `docs/icons/terrain/` : les cases d'une carte à hexagones.
