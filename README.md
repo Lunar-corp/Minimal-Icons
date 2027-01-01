@@ -49,6 +49,6 @@ node scripts/icons.mjs
 
 Un orbe est un anneau de 10 px de rayon que son élément traverse ou brise. L'étoile de `orb-light` est celle de Lucide, et la flamme de `orb-fire` part de la sienne (licence ISC).
 
-Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `book`, `box`, `chevrons-up`, `circle-dashed`, `cloud-lightning`, `cone`, `diamond`, `dices`, `eighth-note`, `eye`, `file`, `flame`, `flask-conical`, `flask-round`, `ghost`, `heart`, `hourglass`, `house`, `lock`, `lock-keyhole-open`, `message-square`, `moon`, `mountain`, `percent`, `rotate-cw`, `shield`, `skull`, `snowflake`, `sprout`, `square-terminal`, `sun-snow`, `tornado`, `tree-palm` et `virus`. Les petits signes ajoutés (coche, plus, flèche) suivent la place de `image-plus`.
+Les familles du jeu de rôle reprennent aussi des formes de Lucide, telles quelles ou adaptées : `beer`, `book`, `box`, `car`, `chevrons-up`, `circle-dashed`, `cloud-lightning`, `cone`, `diamond`, `dices`, `eighth-note`, `eye`, `file`, `flame`, `flask-conical`, `flask-round`, `ghost`, `heart`, `hourglass`, `house`, `lock`, `lock-keyhole-open`, `message-square`, `moon`, `mountain`, `percent`, `rotate-cw`, `shield`, `skull`, `snowflake`, `sprout`, `square-terminal`, `sun-snow`, `tornado`, `tree-palm` et `virus`. Les petits signes ajoutés (coche, plus, flèche) suivent la place de `image-plus`.
 
 Pour utiliser une de ces icônes dans l'app, copier son fichier dans `client/app/assets/icons` : `potion-mana.svg` devient `<Icon name="mrp:potion-mana" />`.
