@@ -1,8 +1,9 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M8.559 2L15.441 2A1 1 0 0 1 16.293 2.476L21.828 11.476A1 1 0 0 1 21.828 12.524L16.293 21.524A1 1 0 0 1 15.441 22L8.559 22A1 1 0 0 1 7.707 21.524L2.172 12.524A1 1 0 0 1 2.172 11.476L7.707 2.476A1 1 0 0 1 8.559 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 8 5.5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 8l6.5-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 16l-6.5 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 16l6.5 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M12.309 2.1L17.569 3.809A1 1 0 0 1 18.069 4.173L21.32 8.647A1 1 0 0 1 21.511 9.235L21.511 14.765A1 1 0 0 1 21.32 15.353L18.069 19.827A1 1 0 0 1 17.569 20.191L12.309 21.9A1 1 0 0 1 11.691 21.9L6.431 20.191A1 1 0 0 1 5.931 19.827L2.68 15.353A1 1 0 0 1 2.489 14.765L2.489 9.235A1 1 0 0 1 2.68 8.647L5.931 4.173A1 1 0 0 1 6.431 3.809L11.691 2.1A1 1 0 0 1 12.309 2.1z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M12.588 6.127L17.404 9.626A1 1 0 0 1 17.767 10.744L15.928 16.406A1 1 0 0 1 14.977 17.097L9.023 17.097A1 1 0 0 1 8.072 16.406L6.233 10.744A1 1 0 0 1 6.596 9.626L11.412 6.127A1 1 0 0 1 12.588 6.127z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M12 5.9L12 2.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M17.801 10.115L21.32 8.972" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M15.585 16.935L17.76 19.928" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M8.415 16.935L6.24 19.928" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M6.199 10.115L2.68 8.972" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 </svg>
