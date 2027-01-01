@@ -20,7 +20,7 @@ Les icônes dessinées pour [Minimal Roleplay](https://minimalroleplay.com), au 
   - `docs/icons/equipment/` : ce que le personnage porte, et un même bouclier avec le signe de ce à quoi il résiste.
   - `docs/icons/items/` : les objets.
   - `docs/icons/library/` : les livres et les parchemins, avec le signe de ce qu'ils contiennent.
-  - `docs/icons/tabletop/` : les cartes à jouer, avec le signe tiré.
+  - `docs/icons/tabletop/` : la table de jeu : les cartes avec le signe tiré, le pion, les phases de la lune.
   - `docs/icons/materials/` : les ressources qu'on ramasse, qu'on fond ou qu'on échange.
   - `docs/icons/creatures/` : les créatures.
   - `docs/icons/places/` : les lieux, un même toit pour les maisons, une même arche pour les lieux sombres.
