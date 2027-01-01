@@ -1396,6 +1396,16 @@
       "width": 24,
       "height": 24
     },
+    "blunderbuss": {
+      "body": "<path d=\"M14 8.5 22 5.5v8l-8-2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M13 8L8.414 8A1 1 0 0 0 7.707 8.293L3.214 12.786A1 1 0 0 0 2.941 13.297L2.239 16.804A1 1 0 0 0 3.22 18L5.406 18A1 1 0 0 0 6.284 17.479L8.716 13.021A1 1 0 0 1 9.594 12.5L13 12.5A1 1 0 0 0 14 11.5L14 9A1 1 0 0 0 13 8z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M10 12.5v1.5q0 2 2.5 1.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M9 8V6\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "brass-knuckles": {
+      "body": "<circle cx=\"4.5\" cy=\"9\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <circle cx=\"9.5\" cy=\"7.5\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <circle cx=\"14.5\" cy=\"7.5\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <circle cx=\"19.5\" cy=\"9\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M4 11.5Q5 18 12 18Q19 18 20 11.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
     "bullets": {
       "body": "<path d=\"M3 21.2L3 10Q3 5.542 5.385 2.674A.8 .8 0 0 1 6.615 2.674Q9 5.542 9 10L9 21.2A.8 .8 0 0 1 8.2 22L3.8 22A.8 .8 0 0 1 3 21.2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M15 21.2L15 10Q15 5.542 17.385 2.674A.8 .8 0 0 1 18.615 2.674Q21 5.542 21 10L21 21.2A.8 .8 0 0 1 20.2 22L15.8 22A.8 .8 0 0 1 15 21.2z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M3 17h6\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M15 17h6\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
       "width": 24,
@@ -1403,6 +1413,16 @@
     },
     "cannon": {
       "body": "<path d=\"M4.5 9.5Q3.5 6 7.5 5L19.048 2.69A1 1 0 0 1 20.218 3.446L21.276 8.03A1 1 0 0 1 20.531 9.228L13 11\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <circle cx=\"9\" cy=\"16\" r=\"5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M9 16h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M17 21h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M21 21h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M19 17.5h.01\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "catapult": {
+      "body": "<circle cx=\"6\" cy=\"19.5\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <circle cx=\"18\" cy=\"19.5\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M3 15.5h18\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M9 15.5 12 8.5l3 7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M17.5 15.5 7 5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.5 3.5Q8 6.5 5 7Q2 5 4 2.5Q6.5 1 8.5 3.5z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "chainsaw": {
+      "body": "<rect width=\"10\" height=\"9\" x=\"12\" y=\"8\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 10L5.167 10A1 1 0 0 0 4.834 10.057Q2 11.056 2 13Q2 14.944 4.834 15.943A1 1 0 0 0 5.167 16L12 16\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M14 8V5h5v3\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M5 10V8.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M9 10V8.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M6.5 16v1.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M10 16v1.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
       "width": 24,
       "height": 24
     },
@@ -1486,6 +1506,11 @@
       "width": 24,
       "height": 24
     },
+    "nunchucks": {
+      "body": "<path d=\"M5.418 9.348L6.891 9.634Q8.363 9.92 8.077 11.393L6.455 19.736Q6.169 21.209 4.697 20.923L3.224 20.636Q1.752 20.35 2.038 18.878L3.66 10.534Q3.946 9.061 5.418 9.348z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M17.109 9.634L18.582 9.348Q20.054 9.061 20.34 10.534L21.962 18.878Q22.248 20.35 20.776 20.636L19.303 20.923Q17.831 21.209 17.545 19.736L15.923 11.393Q15.637 9.92 17.109 9.634z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M7 5.5Q8 3.5 10 3\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M14 3q2 .5 3 2.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
     "pistol": {
       "body": "<path d=\"M4 5L20 5A1 1 0 0 1 21 6L21 9A1 1 0 0 1 20 10L11.82 10A1 1 0 0 0 10.839 10.804L9.161 19.196A1 1 0 0 1 8.18 20L5.22 20A1 1 0 0 1 4.239 18.804L5.761 11.196A1 1 0 0 0 4.78 10L4 10A1 1 0 0 1 3 9L3 6A1 1 0 0 1 4 5z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M10 14.5h3a2 2 0 0 0 2-2V10\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M7 5V3.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M17 5V3.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
       "width": 24,
@@ -1523,6 +1548,11 @@
     },
     "spear": {
       "body": "<path d=\"M21.874 2.885L19.54 9.886A0.6 0.6 0 0 1 19.064 10.289L13.522 11.164A0.6 0.6 0 0 1 12.836 10.478L13.711 4.936A0.6 0.6 0 0 1 14.114 4.46L21.115 2.126A0.6 0.6 0 0 1 21.874 2.885z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12.707 11.293L2.454 21.546\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M8.111 11.646L12.354 15.889\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
+      "width": 24,
+      "height": 24
+    },
+    "spiked-bat": {
+      "body": "<path d=\"M3.603 18.797L12 9L16.867 3.647A1 1 0 0 1 17.202 3.405Q19.076 2.576 20.5 4Q21.924 5.424 21.095 7.298A1 1 0 0 1 20.853 7.633L15.5 12.5L5.196 20.462A1 1 0 0 1 3.878 20.378L3.655 20.155A1 1 0 0 1 3.603 18.797z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M12 9 10.5 6\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M15.5 5 14 2.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M15.5 12.5l3 1.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /> <path d=\"M19.5 9l2.5 1.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />",
       "width": 24,
       "height": 24
     },
@@ -4116,8 +4146,12 @@
       "barbed-wire",
       "battle-axe",
       "bloody-knife",
+      "blunderbuss",
+      "brass-knuckles",
       "bullets",
       "cannon",
+      "catapult",
+      "chainsaw",
       "cleaver",
       "crossbow",
       "dagger",
@@ -4134,6 +4168,7 @@
       "katana",
       "kunai",
       "morning-star",
+      "nunchucks",
       "pistol",
       "ray-gun",
       "revolver",
@@ -4142,6 +4177,7 @@
       "shotgun",
       "shuriken",
       "spear",
+      "spiked-bat",
       "submachine-gun",
       "sword-arrow-up",
       "sword-bolt",
