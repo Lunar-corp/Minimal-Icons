@@ -32,6 +32,7 @@ the letter: every rule kept, or the reason said when the icon is shown.
   several lines meet stay sharp.
 - The weight of Lucide's `circle` and `square`, few details, visually centred.
 - Arcs and quadratic curves before cubic ones. Points on whole pixels when the shape allows it.
+- A circle of radius 1 is filled (`fill="currentColor"`), as in Lucide's `skull`: at the app's stroke an empty one shows a hole.
 - A shape that Lucide already has (star, flame, bolt) is reused as it is, not redrawn from memory: same path, same place, same
   direction, changed only where the idea needs it. A small sign added to an icon (plus, check, arrow, lock) goes where Lucide puts it,
   at its size: see `image-plus`. Keep the README's credit up to date.
@@ -69,7 +70,15 @@ Then open the picture, because numbers do not say whether it looks like anything
 
 For a series, try the shared idea on five or six of its icons before drawing the others, side by side at 16 px. Spells coming out of an
 open book all looked like the book. A d20 made small to leave room for something else lost its facets: keep the shared shape at full
-size, and let its outline change.
+size, and let its outline change. The faces of `conditions` burn, melt or freeze by their outline. The houses of `places` keep one
+roof, and what stands under it says the trade.
+
+Long guns lie flat, their barrel a single stroke. Blades are drawn upright, then turned by 45° to lie on the diagonal of Lucide's
+`sword`.
+
+Then have the series read blind: a sub-agent gets one sheet, the icons at 16 and 24 px in a shuffled order among two or three of
+Lucide's, without a name or a word of context, and gives for each its first guess, how sure it is, and any other reading. Lucide's
+own objects get 50 to 95 % there. A miss calls for another idea; after two misses the subject is dropped and noted.
 
 ## 4. What a drawing can say by accident
 
@@ -78,7 +87,16 @@ Look for a second reading before showing anything, above all with symmetrical sh
 - two bolts side by side, or bent arms turning around a centre: hate symbols;
 - a triangle or an A in a circle: anarchy, or a famous film;
 - a pointed slit between two arcs: a sexual reading;
-- a circle on an upward crescent: a person. Facets meeting in a Y: a die or a box. A bat in a circle: a superhero.
+- a circle on an upward crescent: a person. Facets meeting in a Y: a die or a box. A bat in a circle: a superhero;
+- a pointed hood with a slit, real runes, a disc on a hanging banner, crossed hammers, a straight raised arm: extremist signs;
+- a hooked or long nose, a brimmed hat over a long beard, a face or a mask under a pointed roof, an ape: racist caricature;
+- a shaft between two rounds, a domed tip, an oval split or nested in another, an oval with a tail, two rounds under a point: a
+  sexual reading, by far the most frequent one;
+- a cross above a ring, a star in an open crescent, a dome with a dot, a stick or a flag on top: a religion;
+- a post and its beam, a person behind bars, a band over the eyes: an execution, a prisoner;
+- stacked rounded layers: a burger, or worse. Two dots above a line: a face, wherever they are.
+
+An uneven drawing breaks a false face or a false body: the floating island of `places` was a spinning top until its two sides differed.
 
 No logo or emblem of a brand, a game or a film.
 
