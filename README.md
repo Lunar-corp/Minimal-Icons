@@ -7,7 +7,7 @@ Les icônes dessinées pour [Minimal Roleplay](https://minimalroleplay.com), au 
 ## Contenu
 
 - `docs/icons/app/` : les icônes utilisées dans l'app, copiées depuis `client/app/assets/icons`. Ne pas les modifier ici, la prochaine copie les écraserait.
-- `docs/icons/elements/` : des orbes pour la magie (feu, glace, foudre, eau, air, terre, lumière, ténèbres, nature, poison, séisme, son, temps, esprit, vie). L'app ne les utilise pas encore.
+- `docs/icons/elements/` : des orbes pour la magie (feu, glace, foudre, eau, air, terre, lumière, ténèbres, nature, poison, son, temps, esprit, vie). L'app ne les utilise pas encore.
 - Des familles pour le jeu de rôle, tous genres confondus. L'app ne les utilise pas encore :
   - `docs/icons/dice/` : les dés, et les résultats d'un jet sur un même d20 : son contour ou son coin change.
   - `docs/icons/races/` : les races, une tête posée sur les mêmes épaules : ses oreilles, ses cornes ou sa bouche changent.
